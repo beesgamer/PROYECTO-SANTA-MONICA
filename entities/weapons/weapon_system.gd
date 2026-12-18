@@ -148,6 +148,9 @@ func _physics_process(delta: float) -> void:
 	if _fire_cooldown > 0.0 or (not weapon.automatic and _shot_this_press):
 		return
 	if _clip[_current] <= 0:
+		if not _shot_this_press and not is_reloading():
+			_shot_this_press = true
+			EventBus.weapon_dry_fired.emit(muzzle.global_position)
 		_start_reload()  # Recarga automática al apretar el gatillo sin balas.
 		return
 	_fire(weapon)
@@ -377,6 +380,7 @@ func _start_reload() -> void:
 	if _clip[_current] >= weapon.clip_size or _reserve[_current] <= 0:
 		return
 	_reload_timer = weapon.reload_time
+	EventBus.weapon_reload_started.emit(muzzle.global_position)
 
 
 func _finish_reload() -> void:

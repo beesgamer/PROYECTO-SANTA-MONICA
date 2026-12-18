@@ -312,6 +312,10 @@ func is_rising() -> bool:
 	return _fall_state == FallState.RISING
 
 
+func is_female() -> bool:
+	return _is_female
+
+
 func is_fallen() -> bool:
 	return _fall_state != FallState.NONE
 

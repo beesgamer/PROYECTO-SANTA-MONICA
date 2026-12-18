@@ -41,6 +41,7 @@ extends CanvasLayer
 ##       ├── Crosshair (Crosshair, centro)
 ##       ├── WeaponWheel (WeaponWheel, pantalla completa, oculta)
 ##       └── PauseMenu (PauseMenu, pantalla completa, oculto)
+##   └── SoundDirector (SoundDirector: motores, golpes y ambiente)
 
 const CANVAS_LAYER_INDEX: int = 20
 const SCREEN_MARGIN: Vector2 = Vector2(24.0, 14.0)
@@ -178,6 +179,10 @@ func _build_ui() -> void:
 	var pause_menu: PauseMenu = PauseMenu.new()
 	pause_menu.name = "PauseMenu"
 	root.add_child(pause_menu)
+
+	var sound: SoundDirector = SoundDirector.new()
+	sound.name = "SoundDirector"
+	add_child(sound)
 
 
 func _create_layer(node_name: String) -> Control:

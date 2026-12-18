@@ -8,7 +8,7 @@ extends Control
 ## Árbol creado en tiempo de ejecución (no crear a mano):
 ##   PauseMenu (Control, pantalla completa)
 ##   ├── Backdrop (ColorRect)
-##   ├── MainPage (VBoxContainer) → Title (Label), ResumeButton, GraphicsButton, ControlsButton, QuitButton (Button)
+##   ├── MainPage (VBoxContainer) → Title (Label), ResumeButton, GraphicsButton, SoundButton, ControlsButton, QuitButton (Button)
 ##   └── ControlsPage (VBoxContainer) → Title (Label), Table (GridContainer), BackButton (Button)
 
 const BACKDROP_COLOR: Color = Color(0.015, 0.018, 0.025, 0.68)
@@ -42,6 +42,8 @@ var _resume_button: Button
 var _controls_button: Button
 var _back_button: Button
 var _graphics_button: Button
+var _sound_button: Button
+var _volume: int = 100
 
 
 func _ready() -> void:
@@ -52,6 +54,7 @@ func _ready() -> void:
 	_build_ui()
 	EventBus.action_pause_pressed.connect(_on_action_pause_pressed)
 	EventBus.graphics_quality_changed.connect(_on_graphics_quality_changed)
+	EventBus.sound_volume_changed.connect(_on_sound_volume_changed)
 	var graphics: GraphicsSettings = GraphicsSettings.get_instance(get_tree())
 	if graphics:
 		_graphics_button.text = "GRÁFICOS: " + graphics.get_label()
@@ -103,6 +106,7 @@ func _build_ui() -> void:
 	_main_page = _create_page("MainPage", "PAUSA")
 	_resume_button = _create_button(_main_page, "ResumeButton", "REANUDAR", _set_paused.bind(false))
 	_graphics_button = _create_button(_main_page, "GraphicsButton", "GRÁFICOS: AUTO", _on_graphics_pressed)
+	_sound_button = _create_button(_main_page, "SoundButton", "SONIDO: 100 %", _on_sound_pressed)
 	_controls_button = _create_button(_main_page, "ControlsButton", "CONTROLES", _on_controls_pressed)
 	_create_button(_main_page, "QuitButton", "SALIR DEL JUEGO", _on_quit_pressed)
 
@@ -184,6 +188,17 @@ func _on_graphics_pressed() -> void:
 	var graphics: GraphicsSettings = GraphicsSettings.get_instance(get_tree())
 	var current: int = int(graphics.quality) if graphics else 0
 	EventBus.graphics_quality_requested.emit((current + 1) % GraphicsSettings.LABELS.size())
+
+
+## Recorre 100 → 70 → 40 → APAGADO (SoundDirector).
+func _on_sound_pressed() -> void:
+	var step: int = SoundDirector.VOLUME_STEPS.find(_volume)
+	EventBus.sound_volume_requested.emit(SoundDirector.VOLUME_STEPS[(step + 1) % SoundDirector.VOLUME_STEPS.size()])
+
+
+func _on_sound_volume_changed(percent: int) -> void:
+	_volume = percent
+	_sound_button.text = "SONIDO: APAGADO" if percent <= 0 else "SONIDO: %d %%" % percent
 
 
 func _on_graphics_quality_changed(_quality: int, label: String) -> void:

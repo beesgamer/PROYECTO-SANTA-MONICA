@@ -41,3 +41,11 @@ paint_parameters = Dictionary[StringName, Variant]({
 &"tail_z": 1.78,
 &"trunk": Vector2(99, 99)
 })
+mass = 990.0
+acceleration = 0.9
+top_speed = 0.92
+braking = 0.97
+steering = 1.08
+steering_speed = 1.15
+rear_grip = 0.96
+engine_pitch = 1.08

@@ -19,3 +19,41 @@ Todo es CC0 (no obliga a acreditar; se deja constancia del origen), salvo los mo
 Calles y edificios: OpenStreetMap y Overture Maps (ODbL), que sí hay que citar en el juego.
 
 **Arte propio (sin terceros):** sedán, compacto, taxi, camioneta y pickup (`tools/build_sedan.py`, `tools/build_vehiculos.py`), sin marcas reales; detalles del asfalto (`tools/detalle_calles/atlas.py`) y bolardos.
+
+## Sonidos (Freesound, todos CC0)
+
+Recortados y nivelados con `tools/preparar_sonidos.py` a partir de las versiones de escucha en alta calidad. Página de cada uno: `freesound.org/s/<número>`.
+
+| Sonido | Autor | Número |
+|---|---|---|
+| busy_mexican_street01.wav | jerry.berumen | 511679 |
+| busy_mexican_street02.wav | jerry.berumen | 511678 |
+| Church bell.wav | Audeption | 425172 |
+| Car Crash (with Glass) | magnuswaker | 592388 |
+| Collision | qubodup | 332058 |
+| Car Honking | MicktheMicGuy | 434878 |
+| JM_TRANSPORT_EXT_Horn 01a - Car_Short_Mini Countryman.wav | Julien_Matthey | 436589 |
+| Purchase Ka-Ching | Qvantor | 878619 |
+| Explosion_01.wav | tommccann | 235968 |
+| Ambiance_Fountain_Small_Loop_Stereo.wav | Nox_Sound | 676173 |
+| Layered Powerful Punch | Paul368 | 237982 |
+| Punch | danlucaz | 517744 |
+| Injury scream | joseppujol | 221543 |
+| Voice_AdultMale_PainGrunts_09.wav | MrFossy | 547209 |
+| Male Grunting In Pain | elynch0901 | 464486 |
+| gasp.wav | Reitanna | 242618 |
+| gasp HOH!.wav | Reitanna | 242606 |
+| AE0090 Volvo 740 GLE handbrake turn 01.flac | audible-edge | 76804 |
+| car_idle_loop.wav | AndrewAlexander | 369053 |
+| Car Engine Contact Recording-Mini Cooper S 2019_Gunning_it.wav | TheLittleCrow | 669622 |
+| Ford Mustang Engine (1985).wav | lmbubec | 119449 |
+| Crickets At Night - Clean sound | Defelozedd94 | 522298 |
+| Footsteps on concrete | florianreichelt | 459964 |
+| 9mm pistol shot | michorvath | 427592 |
+| car door close.wav | ninebilly | 173009 |
+| PistolReloadSound.wav | MaximBomba | 432139 |
+| 9mm Handgun Being Dry Fired | ser%C3%B8ut%C5%8Dnin--depriv%C9%99d | 674568 |
+| police siren.wav | vlammenos | 52906 |
+| AR15 pistol shot | michorvath | 427598 |
+| Splash | swordofkings128 | 398032 |
+| Basic Melee Swing / Miss / Whoosh | SypherZent | 420668 |

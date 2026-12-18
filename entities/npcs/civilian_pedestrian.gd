@@ -241,6 +241,11 @@ func can_witness() -> bool:
 	return is_active() and not is_dead() and _health > 0.0
 
 
+## Voz de mujer u hombre (SoundDirector).
+func is_female() -> bool:
+	return _humanoid != null and _humanoid.is_female()
+
+
 func is_active() -> bool:
 	return _state != State.INACTIVE
 

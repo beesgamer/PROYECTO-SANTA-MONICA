@@ -7,7 +7,7 @@ Fecha: 18 de diciembre de 2026. Quien lee esto no ve el código: este documento 
 - **Qué es:** un sandbox 3D en tercera persona al estilo GTA, ambientado en una versión ficticia de La Piedad, Michoacán. El mapa mide unas 21 hectáreas y parte de calles, manzanas, relieve y puentes reales.
 - **Plataformas:** PC y consola. Nació como juego móvil, pero eso se abandonó: los límites de iPhone ya no aplican.
 - **Motor:** Godot 4.7.2, Forward+, física Jolt. Se desarrolla en una Mac con chip M5, con Vulkan.
-- **Estado:** se puede jugar a pie y en coche, con tráfico, peatones, policía y una misión. No hay audio, historia ni contenido suficiente para una partida larga.
+- **Estado:** se puede jugar a pie y en coche, con tráfico, peatones, policía y una misión. Hay sonido básico (motores, pasos, disparos, choques, sirena y ambiente). No hay música, voces, historia ni contenido suficiente para una partida larga.
 - **Objetivo visual:** acercarse a GTA V y VI, con un estilo sobrio y cinematográfico.
 - **Equipo:** una persona dirige; Claude Code ejecuta.
 
@@ -68,13 +68,13 @@ Meta: 60 FPS a 1080p. Medido a 2912×1489 en la M5, recorriendo el circuito de l
 **Visual**
 1. Arbustos redondos de las jardineras de la plaza: siguen siendo bolas.
 2. Vidrios: el cuarto no coincide con el giro del letrero (una farmacia puede enseñar ropa).
-3. Variedad de vehículos: ya hay sedán, compacto, taxi, camioneta y pickup. Todos se conducen igual (misma física) y faltan moto y camión.
+3. Variedad de vehículos: ya hay sedán, compacto, taxi, camioneta y pickup. Cada uno tiene su manejo (peso, aceleración, frenos y volante). Faltan moto y camión.
 4. Animación: ya hay movimientos capturados y caída física. Falta captura propia de pistola, pies adaptados a las cuestas y animación de subir y bajar del coche.
 5. Calles: flechas, líneas gastadas, basura, cables y mobiliario.
 6. Iluminación nocturna.
 
 **Juego**
-1. Audio: no existe ningún archivo de sonido (motores, pasos, disparos, ambiente, voces, música).
+1. Audio: faltan música, voces con diálogo, radio y sonidos de interfaz. Lo básico ya existe (`SoundDirector`).
 2. Contenido: solo hay una misión, sin historia ni personajes.
 3. Tercer nivel de policía: reservado en el código, sin implementar.
 4. Economía: pocas cosas en las que gastar.
@@ -97,7 +97,7 @@ Meta: 60 FPS a 1080p. Medido a 2912×1489 en la M5, recorriendo el circuito de l
 - Texturas PBR de 2K, con niveles de detalle por distancia.
 
 **Proceso**
-- **No hay Git.** Antes de un cambio grande, pedir una copia de seguridad.
+- **Hay Git local** (rama `main`, sin copia en internet). Antes de un cambio grande, pedir un commit.
 - Los generadores `build_santa_monica.gd`, `place_plaza.gd` y `place_calle.gd` sobrescriben trabajo: preguntar antes de ejecutarlos.
 - Después de rehacer calles hay una secuencia de cierre obligatoria, descrita en `CLAUDE.md`.
 
@@ -144,10 +144,10 @@ Haz una copia de seguridad antes de empezar.
 
 ## 9. Orden sugerido
 
-1. Crear un repositorio Git: hoy no hay historial para deshacer cambios.
+1. (Hecho) Repositorio Git local. Falta una copia fuera de la computadora.
 2. Jugar una partida completa en AUTO y anotar fallos.
 3. Arbustos de la plaza y cuartos acordes con el letrero.
-4. Audio básico: motor, pasos, disparos y ambiente.
+4. (Hecho) Audio básico: motor, pasos, disparos y ambiente. Sigue: música y voces.
 5. Manejo propio para cada vehículo (la pickup más pesada, el compacto más ágil).
 6. Iluminación nocturna.
 7. Más misiones y una historia corta.

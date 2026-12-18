@@ -17,6 +17,14 @@ const COLORS: Dictionary[String, Array] = {
 	"taxi": [Color(0.90, 0.90, 0.87)],
 }
 
+## Manejo (VehicleModel): factores sobre el sedán.
+const HANDLING: Dictionary[String, Dictionary] = {
+	"compacto": {"mass": 950.0, "acceleration": 0.96, "top_speed": 0.95, "braking": 1.05, "steering": 1.12, "steering_speed": 1.3, "front_grip": 1.04, "rear_grip": 1.04, "engine_pitch": 1.14},
+	"taxi": {"mass": 990.0, "acceleration": 0.9, "top_speed": 0.92, "braking": 0.97, "steering": 1.08, "steering_speed": 1.15, "front_grip": 1.0, "rear_grip": 0.96, "engine_pitch": 1.08},
+	"suv": {"mass": 1650.0, "acceleration": 0.88, "top_speed": 1.0, "braking": 0.9, "steering": 0.92, "steering_speed": 0.8, "front_grip": 0.96, "rear_grip": 1.0, "engine_pitch": 0.9},
+	"pickup": {"mass": 1750.0, "acceleration": 0.94, "top_speed": 1.04, "braking": 0.84, "steering": 0.88, "steering_speed": 0.75, "front_grip": 0.96, "rear_grip": 0.86, "engine_pitch": 0.94, "engine_v8": true},
+}
+
 
 func _init() -> void:
 	_run.call_deferred()
@@ -72,6 +80,8 @@ func _save_model(model_name: String, mesh_name: String, size: Dictionary) -> voi
 		parameters[&"band_color"] = Color(0.05, 0.27, 0.15, 1.0)
 		parameters[&"band_y"] = Vector2(0.60, 0.645)
 	model.set("paint_parameters", parameters)
+	for key: String in HANDLING[model_name]:
+		model.set(key, HANDLING[model_name][key])
 	print("%s: %s" % [model_name, error_string(ResourceSaver.save(model, path))])
 
 

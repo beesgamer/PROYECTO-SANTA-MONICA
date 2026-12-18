@@ -129,6 +129,14 @@ signal weapon_changed(weapon_slot: int, weapon_name: String, clip_ammo: int, res
 @warning_ignore("unused_signal")
 signal ammo_updated(clip_ammo: int, reserve_ammo: int)
 
+## El jugador empezó a recargar en `position` (sonido).
+@warning_ignore("unused_signal")
+signal weapon_reload_started(position: Vector3)
+
+## El jugador apretó el gatillo sin balas (sonido).
+@warning_ignore("unused_signal")
+signal weapon_dry_fired(position: Vector3)
+
 ## Gatillo pulsado (clic izquierdo, R2 o botón táctil).
 @warning_ignore("unused_signal")
 signal action_fire_pressed()
@@ -329,3 +337,14 @@ signal graphics_quality_requested(quality: int)
 ## Se aplicó una calidad gráfica (GraphicsSettings.Quality) con su nombre para la interfaz.
 @warning_ignore("unused_signal")
 signal graphics_quality_changed(quality: int, label: String)
+
+
+# --- Sonido --------------------------------------------------------------------
+
+## Se pide otro volumen general (0 a 100); lo emite el menú de pausa.
+@warning_ignore("unused_signal")
+signal sound_volume_requested(percent: int)
+
+## SoundDirector aplicó un volumen general (0 a 100).
+@warning_ignore("unused_signal")
+signal sound_volume_changed(percent: int)

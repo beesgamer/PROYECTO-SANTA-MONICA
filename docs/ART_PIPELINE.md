@@ -29,7 +29,7 @@ No borres ni renombres `ArtRoot` ni los nodos de fuera.
 | `traffic_car.tscn` | `ArtRoot` | ninguno | `HeadlightSpot`, `TaillightOmni` |
 | `police_car.tscn` | `ArtRoot` | `SirenMount` (torreta) | `HeadlightSpot`, `TaillightOmni` |
 
-- **Variantes de coche:** `sedan_base` y `traffic_car` aceptan un recurso `VehicleModel` en `model` (`assets/models/vehicles/*.tres`): cambia mallas, caja de colisión, luces, colores y juntas de la pintura. Ruedas, masa, inercia y suspensión son siempre las del sedán. Sin `model` queda el sedán.
+- **Variantes de coche:** `sedan_base` y `traffic_car` aceptan un recurso `VehicleModel` en `model` (`assets/models/vehicles/*.tres`): cambia mallas, caja de colisión, luces, colores y juntas de la pintura. Ruedas y suspensión son siempre las del sedán; el manejo (masa, aceleración, frenos, volante, agarre) y el tono del motor son factores del propio recurso. Sin `model` queda el sedán.
 - El humo y el fuego salen de `hood_offset` en el nodo `VehicleHealth`: ajústalo al cofre del
   modelo.
 - `GunMesh` está asignado al `WeaponSystem`: conserva el nodo y cambia su `mesh`.

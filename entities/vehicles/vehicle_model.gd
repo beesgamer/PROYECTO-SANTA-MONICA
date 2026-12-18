@@ -3,8 +3,9 @@ extends Resource
 ## Aspecto y medidas de un vehículo civil (compacto, taxi, SUV, pickup). TrafficCar y SedanBase lo
 ## reciben en `model`; null = el sedán de la escena.
 ##
-## Solo cambia mallas, pintura, caja de colisión y posiciones de luces y humo. Ruedas, suspensión,
-## masa, centro de masas e inercia siguen siendo los del sedán: todos conducen igual.
+## Cambia mallas, pintura, caja de colisión, luces, sonido del motor y manejo. El manejo son factores
+## sobre los valores de SedanBase (1 = sedán); la suspensión y las ruedas no se tocan: la fuerza del
+## muelle de Godot ya va multiplicada por la masa, así que la altura es la misma.
 ##
 ## Los genera tools/importar_vehiculos.gd (assets/models/vehicles/<nombre>.tres).
 
@@ -29,6 +30,21 @@ extends Resource
 @export var colors: Array[Color] = []
 ## Parámetros de pintura_auto.gdshader propios de esta carrocería (juntas, franja).
 @export var paint_parameters: Dictionary[StringName, Variant] = {}
+
+@export_group("Manejo (1 = sedán)")
+@export var mass: float = 1200.0
+@export var acceleration: float = 1.0
+@export var top_speed: float = 1.0
+@export var braking: float = 1.0
+## Ángulo de las ruedas y rapidez del volante.
+@export var steering: float = 1.0
+@export var steering_speed: float = 1.0
+@export var front_grip: float = 1.0
+@export var rear_grip: float = 1.0
+
+@export_group("Motor (sonido)")
+@export var engine_pitch: float = 1.0
+@export var engine_v8: bool = false
 
 
 func get_color(index: int) -> Color:

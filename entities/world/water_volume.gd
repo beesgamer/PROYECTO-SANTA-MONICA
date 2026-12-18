@@ -7,6 +7,9 @@ extends Area3D
 ## - Salpicaduras: un único GPUParticles3D propio (sin crear nodos después), que se dispara al
 ##   entrar y, mientras el jugador se mueve dentro, cada cierto tiempo en sus pies.
 
+## Grupo en el que SoundDirector busca las fuentes.
+const GROUP: StringName = &"water_volumes"
+
 @export var radius: float = 2.0
 @export var depth: float = 0.6
 ## Altura local de la superficie del agua (el área va de surface_y - depth a surface_y + 0.3).
@@ -19,6 +22,7 @@ var _splash_timer: float = 0.0
 
 
 func _ready() -> void:
+	add_to_group(GROUP)
 	collision_layer = 0
 	collision_mask = PhysicsLayers.WORLD
 	monitorable = false

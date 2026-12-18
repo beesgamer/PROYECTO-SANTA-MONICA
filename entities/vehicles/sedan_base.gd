@@ -82,7 +82,7 @@ const WRECK_ROLL_SPEED: float = 0.9
 const SPARK_COUNT: int = 12
 const DUST_COLOR: Color = Color(0.72, 0.66, 0.56, 0.4)
 
-## Aspecto y medidas; null = sedán. Se asigna antes de entrar al árbol. No cambia la conducción.
+## Aspecto y medidas; null = sedán. Se asigna antes de entrar al árbol. Trae su propio manejo.
 @export var model: VehicleModel
 ## Arte alternativo (p. ej. PoliceArtRoot). Vacío = el nodo ArtRoot.
 @export var art_root_override: Node3D
@@ -420,11 +420,48 @@ func get_vehicle_health() -> VehicleHealth:
 ## Pinta la carrocería (material compartido por color: MaterialLibrary).
 func _fit_model() -> void:
 	model.fit_box($CollisionShape3D as CollisionShape3D, COLLISION_BOTTOM)
-	inertia = SEDAN_INERTIA
+	_apply_handling()
 	_headlight.position = Vector3(0.0, model.headlight_position.y + 0.53, -model.half_length - 0.1)
 	_taillight_omni.position.z = model.half_length + 0.6
 	_health.hood_offset = Vector3(0.0, model.hood_height, -1.5)
 	set_paint_color(model.get_color(0))
+
+
+## Manejo del modelo: factores sobre los valores del sedán. Fuerzas y frenos crecen con la masa para
+## que la aceleración la decida el factor y no el peso.
+func _apply_handling() -> void:
+	var weight: float = model.mass / mass
+	mass = model.mass
+	inertia = SEDAN_INERTIA * weight
+	engine_power *= weight * model.acceleration
+	reverse_power *= weight * model.acceleration
+	max_forward_speed *= model.top_speed
+	brake_force *= weight * model.braking
+	coast_brake *= weight
+	parked_brake *= weight
+	handbrake_force *= weight
+	brake_assist *= model.braking
+	max_steer_low_speed *= model.steering
+	max_steer_high_speed *= model.steering
+	steer_speed_low *= model.steering_speed
+	steer_speed_high *= model.steering_speed
+	handbrake_rear_friction *= model.rear_grip
+	_rear_default_friction *= model.rear_grip
+	_wheel_rl.wheel_friction_slip = _rear_default_friction
+	_wheel_rr.wheel_friction_slip = _rear_default_friction
+	_wheel_fl.wheel_friction_slip *= model.front_grip
+	_wheel_fr.wheel_friction_slip *= model.front_grip
+
+
+## Cuánto patinan las llantas, de 0 a 1 (rechinido de SoundDirector).
+func get_skid() -> float:
+	if not _is_driven or not _is_on_ground():
+		return 0.0
+	var slip: float = smoothstep(1.8, 6.0, absf(linear_velocity.dot(global_basis.x)))
+	var is_locked: bool = _touch_handbrake or Input.is_action_pressed(&"vehicle_handbrake")
+	if is_locked:
+		slip = maxf(slip, smoothstep(3.0, 9.0, absf(get_forward_speed())) * 0.8)
+	return slip
 
 
 func set_paint_color(color: Color) -> void:
