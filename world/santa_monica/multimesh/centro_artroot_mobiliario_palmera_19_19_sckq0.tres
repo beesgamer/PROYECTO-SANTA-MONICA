@@ -1,0 +1,9 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_palmera.res" id="158_rafem"]
+
+[resource]
+transform_format = 1
+instance_count = 2
+mesh = ExtResource("158_rafem")
+buffer = PackedFloat32Array(-0.6058442, 0, -0.7187161, 4.4845047, 0, 0.94, 0, -0.2665, 0.7187161, 0, -0.6058442, -7.9275, -0.7137052, 0, 0.64204746, -4.4845047, 0, 0.96, 0, 0.2665, -0.64204746, 0, -0.7137052, 7.9275007)

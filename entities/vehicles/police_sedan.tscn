@@ -1,0 +1,163 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://entities/vehicles/sedan_base.tscn" id="1_sedan"]
+[ext_resource type="Script" path="res://entities/vehicles/police_sedan.gd" id="2_script"]
+[ext_resource type="Script" path="res://entities/vehicles/siren_lights.gd" id="s_siren"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/dark_trim.tres" id="mat_dark_trim"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/light_red_unshaded.tres" id="mat_light_red_unshaded"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/light_blue_unshaded.tres" id="mat_light_blue_unshaded"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/vehicle_glass.tres" id="mat_vehicle_glass"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/vehicle_headlight.tres" id="mat_vehicle_headlight"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/vehicle_taillight.tres" id="mat_vehicle_taillight"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/vehicle_tire.tres" id="mat_vehicle_tire"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/vehicle_rim.tres" id="mat_vehicle_rim"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_tire.res" id="car_tire"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_rim.res" id="car_rim"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_shell.res" id="car_shell"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_greenhouse.res" id="car_glass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_roof.res" id="car_roof"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_trim.res" id="car_trim"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_doors.res" id="car_doors"]
+[ext_resource type="Shader" path="res://assets/materials/pintura_auto.gdshader" id="pintura_sh"]
+[ext_resource type="Texture2D" path="res://assets/textures/architecture/ruido_muros.png" id="pintura_ruido"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_headlight.res" id="car_headlight"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_taillight.res" id="car_taillight"]
+
+[sub_resource type="ShaderMaterial" id="Mat_car_paint"]
+shader = ExtResource("pintura_sh")
+shader_parameter/paint = Color(0.93, 0.93, 0.95, 1)
+shader_parameter/ruido = ExtResource("pintura_ruido")
+
+[sub_resource type="StandardMaterial3D" id="Mat_navy"]
+albedo_color = Color(0.07, 0.1, 0.22, 1)
+metallic = 0.25
+roughness = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_lightbar"]
+material = ExtResource("mat_dark_trim")
+size = Vector3(1.1, 0.1, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_light_red"]
+material = ExtResource("mat_light_red_unshaded")
+size = Vector3(0.52, 0.14, 0.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_light_blue"]
+material = ExtResource("mat_light_blue_unshaded")
+size = Vector3(0.52, 0.14, 0.32)
+
+[node name="PoliceSedan" node_paths=PackedStringArray("art_root_override") instance=ExtResource("1_sedan")]
+script = ExtResource("2_script")
+art_root_override = NodePath("PoliceArtRoot")
+
+[node name="ArtRoot" parent="."]
+visible = false
+
+[node name="PoliceArtRoot" type="Node3D" parent="."]
+
+[node name="BodyMesh" type="MeshInstance3D" parent="PoliceArtRoot"]
+material_override = SubResource("Mat_car_paint")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+mesh = ExtResource("car_shell")
+
+[node name="CabinMesh" type="MeshInstance3D" parent="PoliceArtRoot/BodyMesh"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("car_glass")
+
+[node name="PaintRoof" type="MeshInstance3D" parent="PoliceArtRoot/BodyMesh"]
+material_override = SubResource("Mat_car_paint")
+visibility_range_end = 150.0
+mesh = ExtResource("car_roof")
+
+[node name="TrimMesh" type="MeshInstance3D" parent="PoliceArtRoot/BodyMesh"]
+visibility_range_end = 90.0
+mesh = ExtResource("car_trim")
+
+[node name="HeadlightL" type="MeshInstance3D" parent="PoliceArtRoot/BodyMesh"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.07, -2.165)
+mesh = ExtResource("car_headlight")
+
+[node name="HeadlightR" type="MeshInstance3D" parent="PoliceArtRoot/BodyMesh"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.07, -2.165)
+mesh = ExtResource("car_headlight")
+
+[node name="TaillightL" type="MeshInstance3D" parent="PoliceArtRoot/BodyMesh"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.2, 2.165)
+mesh = ExtResource("car_taillight")
+
+[node name="TaillightR" type="MeshInstance3D" parent="PoliceArtRoot/BodyMesh"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.2, 2.165)
+mesh = ExtResource("car_taillight")
+
+[node name="LowerMesh" type="MeshInstance3D" parent="PoliceArtRoot/BodyMesh"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+visibility_range_end = 150.0
+mesh = ExtResource("car_doors")
+material_override = SubResource("Mat_navy")
+
+[node name="LightBar" type="MeshInstance3D" parent="PoliceArtRoot/BodyMesh"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0.3)
+visibility_range_end = 150.0
+mesh = SubResource("BoxMesh_lightbar")
+
+[node name="WheelFL" type="Node3D" parent="PoliceArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85, 0.36, -1.35)
+
+[node name="TireMesh" type="MeshInstance3D" parent="PoliceArtRoot/WheelFL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("car_tire")
+
+[node name="SpokeMesh" type="MeshInstance3D" parent="PoliceArtRoot/WheelFL"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("car_rim")
+
+[node name="WheelFR" type="Node3D" parent="PoliceArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 0.36, -1.35)
+
+[node name="TireMesh" type="MeshInstance3D" parent="PoliceArtRoot/WheelFR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("car_tire")
+
+[node name="SpokeMesh" type="MeshInstance3D" parent="PoliceArtRoot/WheelFR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("car_rim")
+
+[node name="WheelRL" type="Node3D" parent="PoliceArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85, 0.36, 1.35)
+
+[node name="TireMesh" type="MeshInstance3D" parent="PoliceArtRoot/WheelRL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("car_tire")
+
+[node name="SpokeMesh" type="MeshInstance3D" parent="PoliceArtRoot/WheelRL"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+mesh = ExtResource("car_rim")
+
+[node name="WheelRR" type="Node3D" parent="PoliceArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 0.36, 1.35)
+
+[node name="TireMesh" type="MeshInstance3D" parent="PoliceArtRoot/WheelRR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("car_tire")
+
+[node name="SpokeMesh" type="MeshInstance3D" parent="PoliceArtRoot/WheelRR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = ExtResource("car_rim")
+
+[node name="SirenMount" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.47, 0.35)
+script = ExtResource("s_siren")
+
+[node name="LightRed" type="MeshInstance3D" parent="SirenMount"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29, 0, 0)
+visible = false
+visibility_range_end = 200.0
+cast_shadow = 0
+mesh = SubResource("BoxMesh_light_red")
+
+[node name="LightBlue" type="MeshInstance3D" parent="SirenMount"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, 0, 0)
+visible = false
+visibility_range_end = 200.0
+cast_shadow = 0
+mesh = SubResource("BoxMesh_light_blue")

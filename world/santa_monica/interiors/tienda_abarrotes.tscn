@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/architecture/abarrotes_interior.glb" id="1_yimsm"]
+[ext_resource type="PackedScene" path="res://world/interior_zone.tscn" id="2_l842d"]
+[ext_resource type="PackedScene" path="res://world/shop_point.tscn" id="3_gqxag"]
+
+[node name="TiendaAbarrotes" type="Node3D" unique_id=409904187]
+
+[node name="ArtRoot" type="Node3D" parent="." unique_id=970068265]
+
+[node name="Local" parent="ArtRoot" unique_id=764391375 instance=ExtResource("1_yimsm")]
+
+[node name="InteriorZone" parent="." unique_id=124899440 instance=ExtResource("2_l842d")]
+interior_name = "Tienda de Abarrotes"
+zone_size = Vector3(8.6, 3.3, 5)
+
+[node name="LightA" parent="InteriorZone/Lights" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9, -0.4)
+
+[node name="LightB" parent="InteriorZone/Lights" index="1"]
+light_energy = 0.0
+
+[node name="CompraMunicion" parent="." unique_id=1185725639 instance=ExtResource("3_gqxag")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.75, 0.02, -0.35)
+
+[node name="CompraBotiquin" parent="." unique_id=2032320699 instance=ExtResource("3_gqxag")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 0.02, -0.35)
+item_type = "health"
+item_label = "BOTIQUÍN"
+amount = 50
+
+[editable path="InteriorZone"]

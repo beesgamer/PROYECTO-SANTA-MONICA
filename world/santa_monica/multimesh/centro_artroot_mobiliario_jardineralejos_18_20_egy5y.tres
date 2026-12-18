@@ -1,0 +1,9 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_jardinera_lejos.res" id="155_wd5i6"]
+
+[resource]
+transform_format = 1
+instance_count = 4
+mesh = ExtResource("155_wd5i6")
+buffer = PackedFloat32Array(0.8923369, 0, -0.45136997, 5.487999, 0, 1, 0, 0, 0.45136997, 0, 0.8923369, 2.776249, 0.8923369, 0, -0.45136997, 1.8290024, 0, 1, 0, 0, 0.45136997, 0, 0.8923369, 0.9252491, 0.8923369, 0, -0.45136997, -1.8290024, 0, 1, 0, 0, 0.45136997, 0, 0.8923369, -0.92575073, 0.8923369, 0, -0.45136997, -5.487999, 0, 1, 0, 0, 0.45136997, 0, 0.8923369, -2.7757502)

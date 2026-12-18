@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world/repair_point.gd" id="1_repair"]
+[ext_resource type="Shader" path="res://entities/world/mission_marker.gdshader" id="2_shader"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_repair"]
+size = Vector3(3, 2, 4)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ring"]
+render_priority = 0
+shader = ExtResource("2_shader")
+shader_parameter/half_size = Vector2(1.7, 2.7)
+shader_parameter/is_rectangle = true
+shader_parameter/band_width = 0.1
+
+[sub_resource type="BoxMesh" id="BoxMesh_pad"]
+material = SubResource("ShaderMaterial_ring")
+size = Vector3(3.4, 0.03, 5.4)
+
+[node name="RepairPoint" type="Area3D"]
+collision_layer = 0
+monitorable = false
+script = ExtResource("1_repair")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_repair")
+
+[node name="Pad" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.017, 0)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = SubResource("BoxMesh_pad")
+
+[node name="Label" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+visibility_range_end = 8.0
+billboard = 1
+modulate = Color(0.96, 0.96, 0.94, 0.9)
+outline_modulate = Color(0, 0, 0, 0.6)
+text = "REPARAR
+$100"
+font_size = 28
+outline_size = 6

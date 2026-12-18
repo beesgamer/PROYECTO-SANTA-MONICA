@@ -1,0 +1,1490 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_4_0.res" id="1_7eufa"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_4_-1.res" id="2_to7q1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_3_-2.res" id="3_2hgff"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_2_-3.res" id="4_k4hou"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_1_-2.res" id="5_smi6r"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_0_-2.res" id="6_crjtx"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_0_-3.res" id="7_djji8"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_0_-5.res" id="8_f75s8"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_0_-6.res" id="9_7orwb"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-1_-3.res" id="10_68eis"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-2_-2.res" id="11_8gwo4"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-1_-2.res" id="12_842p6"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_0_-1.res" id="13_j0had"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-1_-1.res" id="14_m54i0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-2_0.res" id="15_jqu66"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-2_1.res" id="16_45xg7"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-1_2.res" id="17_otb0s"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_0_3.res" id="18_pr6ph"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_1_3.res" id="19_8twou"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_1_2.res" id="20_1lby8"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_2_2.res" id="21_aebut"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_3_1.res" id="22_jmemp"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_4_1.res" id="23_2kpib"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-5_-4.res" id="24_0tuqs"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-2_-3.res" id="25_fxute"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_3_-3.res" id="26_nnbpi"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_2_-2.res" id="27_6uqid"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_1_-3.res" id="28_e4kv8"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-5_0.res" id="29_llwlx"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-6_0.res" id="30_qjj1a"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-5_-1.res" id="31_myoia"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-5_-3.res" id="32_d7cit"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-5_-2.res" id="33_kig6w"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-3_2.res" id="34_p8jkr"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-1_3.res" id="35_63xk5"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-1_1.res" id="36_31c01"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-4_1.res" id="37_ynjko"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_3_2.res" id="38_a5og5"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-1_0.res" id="39_dfacf"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_0_1.res" id="40_fjhmc"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_0_2.res" id="41_pci0r"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_1_-6.res" id="42_y7f8n"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-2_-6.res" id="43_s7tu1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-2_-7.res" id="44_hmwew"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_2_1.res" id="45_n6dte"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_1_1.res" id="46_q7inb"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_1_-1.res" id="47_ele12"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_1_0.res" id="48_iwpek"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_2_-1.res" id="49_1oml2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_1_-5.res" id="50_lde8s"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-3_-5.res" id="51_m5th5"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-4_-4.res" id="52_k5v3y"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-4_-3.res" id="53_c5o67"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-3_-3.res" id="54_q10dr"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_5_1.res" id="55_w5hw6"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_5_0.res" id="56_6iv84"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_4_-2.res" id="57_44pir"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-1_-4.res" id="58_6vr64"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-2_2.res" id="59_g03pq"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_0_4.res" id="60_kyy4e"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-3_1.res" id="61_05hsb"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-1_-6.res" id="62_0ullc"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_0_0.res" id="63_pocvp"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_4_-4.res" id="64_coqlf"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_3_-4.res" id="65_yuote"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-3_-4.res" id="66_ow2v5"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_3_-1.res" id="67_5fn71"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-4_-6.res" id="68_lud30"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-4_-5.res" id="69_wruou"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-3_-6.res" id="70_3x3hw"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_2_-5.res" id="71_84uko"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_2_-4.res" id="72_ajc4x"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_4_-3.res" id="73_cj2ni"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_5_-3.res" id="74_wywdl"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_5_-2.res" id="75_7dd2g"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_6_-1.res" id="76_drkgl"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_6_0.res" id="77_vxh7d"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_3_0.res" id="78_vfslk"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-5_1.res" id="79_3qjof"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-5_-5.res" id="80_4g46p"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-2_-5.res" id="81_umy7u"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_-1_-5.res" id="82_f3qfu"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/detalle_2_0.res" id="83_xxtng"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-5_-4.res" id="84_sh18r"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-2_-3.res" id="85_0hr4q"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_4_1.res" id="86_psfpd"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_3_-2.res" id="87_miwrw"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_2_-3.res" id="88_3ny8x"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_1_-2.res" id="89_5d5mg"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_0_-2.res" id="90_ldman"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-1_-3.res" id="91_2e011"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-5_0.res" id="92_v7swj"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-5_-1.res" id="93_a68pa"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-5_-3.res" id="94_hcr4o"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-3_2.res" id="95_0pagy"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-1_3.res" id="96_w54mc"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_0_3.res" id="97_dpxv1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-2_0.res" id="98_fh72h"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-2_1.res" id="99_u14l6"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-1_1.res" id="100_dp8n8"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-4_1.res" id="101_awvfh"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_1_3.res" id="102_8pidg"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_2_2.res" id="103_k7ei0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_3_2.res" id="104_heus7"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_3_1.res" id="105_hph1t"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-1_0.res" id="106_d6h3p"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_0_1.res" id="107_4uurj"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_1_2.res" id="108_g0wjx"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_0_-6.res" id="109_i4w8v"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_1_-6.res" id="110_tfat6"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-2_-6.res" id="111_gmy1p"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-1_-1.res" id="112_5opix"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_2_1.res" id="113_i30ry"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_1_-1.res" id="114_qirrg"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_2_-1.res" id="115_7npsg"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_0_-5.res" id="116_kxi0g"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_2_-2.res" id="117_edp21"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_-3_-5.res" id="118_xjdiq"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/detalle/guarnicion_0_-3.res" id="119_pdfuh"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_-3_-2.res" id="120_l4tt1"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_-1_-2.res" id="121_s7iib"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_2_0.res" id="122_nbog8"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_1_-1.res" id="123_alvsp"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_1_-2.res" id="124_5j500"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_0_-2.res" id="125_aipbh"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_0_-1.res" id="126_4hxr4"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_-3_0.res" id="127_kcwb6"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_-3_-1.res" id="128_s62lh"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_0_1.res" id="129_k1ko0"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_-1_0.res" id="130_doxva"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_0_0.res" id="131_vv0ul"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_0_-3.res" id="132_c5kkf"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_-1_-4.res" id="133_tl1bb"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/botes_-2_-2.res" id="134_jdx7k"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_-3_-2.res" id="135_0nuqc"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_-1_-2.res" id="136_hjem1"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_2_0.res" id="137_5pjwo"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_1_-1.res" id="138_5pq8y"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_1_-2.res" id="139_8frpv"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_0_-1.res" id="140_wirtl"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_-3_-1.res" id="141_23nan"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_-2_1.res" id="142_ub0hd"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_-1_1.res" id="143_g7pwt"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_0_1.res" id="144_defia"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_-1_0.res" id="145_cx62i"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_1_1.res" id="146_xw1c1"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_1_0.res" id="147_5rgxd"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_0_0.res" id="148_ey7lk"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_0_-3.res" id="149_wy2v1"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_-2_-2.res" id="150_rq8hi"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/meshes/detalle/bolardos_-1_-1.res" id="151_aggdw"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_7eufa"]
+height = 0.95
+radius = 0.29
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_to7q1"]
+height = 0.82
+radius = 0.09
+
+[node name="DetalleCalles" type="Node3D" unique_id=590108870]
+
+[node name="ArtRoot" type="Node3D" parent="." unique_id=265924115]
+
+[node name="Detalle_4_0" type="MeshInstance3D" parent="ArtRoot" unique_id=350481926]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("1_7eufa")
+
+[node name="Detalle_4_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=856061599]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("2_to7q1")
+
+[node name="Detalle_3_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=1359590423]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("3_2hgff")
+
+[node name="Detalle_2_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=573470102]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("4_k4hou")
+
+[node name="Detalle_1_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=1438531081]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("5_smi6r")
+
+[node name="Detalle_0_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=608001743]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("6_crjtx")
+
+[node name="Detalle_0_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=692362100]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("7_djji8")
+
+[node name="Detalle_0_-5" type="MeshInstance3D" parent="ArtRoot" unique_id=120916664]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("8_f75s8")
+
+[node name="Detalle_0_-6" type="MeshInstance3D" parent="ArtRoot" unique_id=1583356321]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("9_7orwb")
+
+[node name="Detalle_-1_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=1760785814]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("10_68eis")
+
+[node name="Detalle_-2_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=1733417986]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("11_8gwo4")
+
+[node name="Detalle_-1_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=284243239]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("12_842p6")
+
+[node name="Detalle_0_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=22287598]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("13_j0had")
+
+[node name="Detalle_-1_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=1644725984]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("14_m54i0")
+
+[node name="Detalle_-2_0" type="MeshInstance3D" parent="ArtRoot" unique_id=184789002]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("15_jqu66")
+
+[node name="Detalle_-2_1" type="MeshInstance3D" parent="ArtRoot" unique_id=1445199799]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("16_45xg7")
+
+[node name="Detalle_-1_2" type="MeshInstance3D" parent="ArtRoot" unique_id=759891878]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("17_otb0s")
+
+[node name="Detalle_0_3" type="MeshInstance3D" parent="ArtRoot" unique_id=1280433191]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("18_pr6ph")
+
+[node name="Detalle_1_3" type="MeshInstance3D" parent="ArtRoot" unique_id=473792996]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("19_8twou")
+
+[node name="Detalle_1_2" type="MeshInstance3D" parent="ArtRoot" unique_id=1353490231]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("20_1lby8")
+
+[node name="Detalle_2_2" type="MeshInstance3D" parent="ArtRoot" unique_id=598171986]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("21_aebut")
+
+[node name="Detalle_3_1" type="MeshInstance3D" parent="ArtRoot" unique_id=183000572]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("22_jmemp")
+
+[node name="Detalle_4_1" type="MeshInstance3D" parent="ArtRoot" unique_id=664843438]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("23_2kpib")
+
+[node name="Detalle_-5_-4" type="MeshInstance3D" parent="ArtRoot" unique_id=1364747200]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("24_0tuqs")
+
+[node name="Detalle_-2_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=2054567148]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("25_fxute")
+
+[node name="Detalle_3_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=761842292]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("26_nnbpi")
+
+[node name="Detalle_2_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=2135232223]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("27_6uqid")
+
+[node name="Detalle_1_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=17083443]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("28_e4kv8")
+
+[node name="Detalle_-5_0" type="MeshInstance3D" parent="ArtRoot" unique_id=1587305216]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("29_llwlx")
+
+[node name="Detalle_-6_0" type="MeshInstance3D" parent="ArtRoot" unique_id=703902013]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("30_qjj1a")
+
+[node name="Detalle_-5_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=682783614]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("31_myoia")
+
+[node name="Detalle_-5_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=2065268524]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("32_d7cit")
+
+[node name="Detalle_-5_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=1783556260]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("33_kig6w")
+
+[node name="Detalle_-3_2" type="MeshInstance3D" parent="ArtRoot" unique_id=90301311]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("34_p8jkr")
+
+[node name="Detalle_-1_3" type="MeshInstance3D" parent="ArtRoot" unique_id=471300669]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("35_63xk5")
+
+[node name="Detalle_-1_1" type="MeshInstance3D" parent="ArtRoot" unique_id=784563092]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("36_31c01")
+
+[node name="Detalle_-4_1" type="MeshInstance3D" parent="ArtRoot" unique_id=282684210]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("37_ynjko")
+
+[node name="Detalle_3_2" type="MeshInstance3D" parent="ArtRoot" unique_id=1109170666]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("38_a5og5")
+
+[node name="Detalle_-1_0" type="MeshInstance3D" parent="ArtRoot" unique_id=1686741165]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("39_dfacf")
+
+[node name="Detalle_0_1" type="MeshInstance3D" parent="ArtRoot" unique_id=297262573]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("40_fjhmc")
+
+[node name="Detalle_0_2" type="MeshInstance3D" parent="ArtRoot" unique_id=1766659391]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("41_pci0r")
+
+[node name="Detalle_1_-6" type="MeshInstance3D" parent="ArtRoot" unique_id=783657428]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("42_y7f8n")
+
+[node name="Detalle_-2_-6" type="MeshInstance3D" parent="ArtRoot" unique_id=484295773]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("43_s7tu1")
+
+[node name="Detalle_-2_-7" type="MeshInstance3D" parent="ArtRoot" unique_id=1904968653]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("44_hmwew")
+
+[node name="Detalle_2_1" type="MeshInstance3D" parent="ArtRoot" unique_id=1742189355]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("45_n6dte")
+
+[node name="Detalle_1_1" type="MeshInstance3D" parent="ArtRoot" unique_id=1289121143]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("46_q7inb")
+
+[node name="Detalle_1_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=273472649]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("47_ele12")
+
+[node name="Detalle_1_0" type="MeshInstance3D" parent="ArtRoot" unique_id=1650935752]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("48_iwpek")
+
+[node name="Detalle_2_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=1944591774]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("49_1oml2")
+
+[node name="Detalle_1_-5" type="MeshInstance3D" parent="ArtRoot" unique_id=291779308]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("50_lde8s")
+
+[node name="Detalle_-3_-5" type="MeshInstance3D" parent="ArtRoot" unique_id=2081427545]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("51_m5th5")
+
+[node name="Detalle_-4_-4" type="MeshInstance3D" parent="ArtRoot" unique_id=946654950]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("52_k5v3y")
+
+[node name="Detalle_-4_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=1174279354]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("53_c5o67")
+
+[node name="Detalle_-3_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=2074366696]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("54_q10dr")
+
+[node name="Detalle_5_1" type="MeshInstance3D" parent="ArtRoot" unique_id=1190237431]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("55_w5hw6")
+
+[node name="Detalle_5_0" type="MeshInstance3D" parent="ArtRoot" unique_id=970117330]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("56_6iv84")
+
+[node name="Detalle_4_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=475971131]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("57_44pir")
+
+[node name="Detalle_-1_-4" type="MeshInstance3D" parent="ArtRoot" unique_id=1173218204]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("58_6vr64")
+
+[node name="Detalle_-2_2" type="MeshInstance3D" parent="ArtRoot" unique_id=1544904196]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("59_g03pq")
+
+[node name="Detalle_0_4" type="MeshInstance3D" parent="ArtRoot" unique_id=557707250]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("60_kyy4e")
+
+[node name="Detalle_-3_1" type="MeshInstance3D" parent="ArtRoot" unique_id=468080568]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("61_05hsb")
+
+[node name="Detalle_-1_-6" type="MeshInstance3D" parent="ArtRoot" unique_id=820706886]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("62_0ullc")
+
+[node name="Detalle_0_0" type="MeshInstance3D" parent="ArtRoot" unique_id=386879618]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("63_pocvp")
+
+[node name="Detalle_4_-4" type="MeshInstance3D" parent="ArtRoot" unique_id=81737539]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("64_coqlf")
+
+[node name="Detalle_3_-4" type="MeshInstance3D" parent="ArtRoot" unique_id=219312296]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("65_yuote")
+
+[node name="Detalle_-3_-4" type="MeshInstance3D" parent="ArtRoot" unique_id=1742388967]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("66_ow2v5")
+
+[node name="Detalle_3_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=693752135]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("67_5fn71")
+
+[node name="Detalle_-4_-6" type="MeshInstance3D" parent="ArtRoot" unique_id=362649613]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("68_lud30")
+
+[node name="Detalle_-4_-5" type="MeshInstance3D" parent="ArtRoot" unique_id=1664600772]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("69_wruou")
+
+[node name="Detalle_-3_-6" type="MeshInstance3D" parent="ArtRoot" unique_id=440868073]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("70_3x3hw")
+
+[node name="Detalle_2_-5" type="MeshInstance3D" parent="ArtRoot" unique_id=718159838]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("71_84uko")
+
+[node name="Detalle_2_-4" type="MeshInstance3D" parent="ArtRoot" unique_id=869025823]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("72_ajc4x")
+
+[node name="Detalle_4_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=1101916480]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("73_cj2ni")
+
+[node name="Detalle_5_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=1447938177]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("74_wywdl")
+
+[node name="Detalle_5_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=328116225]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("75_7dd2g")
+
+[node name="Detalle_6_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=1489672523]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("76_drkgl")
+
+[node name="Detalle_6_0" type="MeshInstance3D" parent="ArtRoot" unique_id=1120186529]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("77_vxh7d")
+
+[node name="Detalle_3_0" type="MeshInstance3D" parent="ArtRoot" unique_id=755516392]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("78_vfslk")
+
+[node name="Detalle_-5_1" type="MeshInstance3D" parent="ArtRoot" unique_id=442771328]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("79_3qjof")
+
+[node name="Detalle_-5_-5" type="MeshInstance3D" parent="ArtRoot" unique_id=1094477183]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("80_4g46p")
+
+[node name="Detalle_-2_-5" type="MeshInstance3D" parent="ArtRoot" unique_id=759887946]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("81_umy7u")
+
+[node name="Detalle_-1_-5" type="MeshInstance3D" parent="ArtRoot" unique_id=1551967892]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("82_f3qfu")
+
+[node name="Detalle_2_0" type="MeshInstance3D" parent="ArtRoot" unique_id=1882122400]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("83_xxtng")
+
+[node name="Guarnicion_-5_-4" type="MeshInstance3D" parent="ArtRoot" unique_id=643559812]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("84_sh18r")
+
+[node name="Guarnicion_-2_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=2064642111]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("85_0hr4q")
+
+[node name="Guarnicion_4_1" type="MeshInstance3D" parent="ArtRoot" unique_id=1467642644]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("86_psfpd")
+
+[node name="Guarnicion_3_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=856030834]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("87_miwrw")
+
+[node name="Guarnicion_2_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=1399654493]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("88_3ny8x")
+
+[node name="Guarnicion_1_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=799969140]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("89_5d5mg")
+
+[node name="Guarnicion_0_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=1253698446]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("90_ldman")
+
+[node name="Guarnicion_-1_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=630453968]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("91_2e011")
+
+[node name="Guarnicion_-5_0" type="MeshInstance3D" parent="ArtRoot" unique_id=844987284]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("92_v7swj")
+
+[node name="Guarnicion_-5_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=1010020038]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("93_a68pa")
+
+[node name="Guarnicion_-5_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=363557137]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("94_hcr4o")
+
+[node name="Guarnicion_-3_2" type="MeshInstance3D" parent="ArtRoot" unique_id=1817183946]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("95_0pagy")
+
+[node name="Guarnicion_-1_3" type="MeshInstance3D" parent="ArtRoot" unique_id=1640118815]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("96_w54mc")
+
+[node name="Guarnicion_0_3" type="MeshInstance3D" parent="ArtRoot" unique_id=766331325]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("97_dpxv1")
+
+[node name="Guarnicion_-2_0" type="MeshInstance3D" parent="ArtRoot" unique_id=1019407002]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("98_fh72h")
+
+[node name="Guarnicion_-2_1" type="MeshInstance3D" parent="ArtRoot" unique_id=1530018064]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("99_u14l6")
+
+[node name="Guarnicion_-1_1" type="MeshInstance3D" parent="ArtRoot" unique_id=791362089]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("100_dp8n8")
+
+[node name="Guarnicion_-4_1" type="MeshInstance3D" parent="ArtRoot" unique_id=197512561]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("101_awvfh")
+
+[node name="Guarnicion_1_3" type="MeshInstance3D" parent="ArtRoot" unique_id=1453840761]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("102_8pidg")
+
+[node name="Guarnicion_2_2" type="MeshInstance3D" parent="ArtRoot" unique_id=610521963]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("103_k7ei0")
+
+[node name="Guarnicion_3_2" type="MeshInstance3D" parent="ArtRoot" unique_id=903670266]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("104_heus7")
+
+[node name="Guarnicion_3_1" type="MeshInstance3D" parent="ArtRoot" unique_id=971113216]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("105_hph1t")
+
+[node name="Guarnicion_-1_0" type="MeshInstance3D" parent="ArtRoot" unique_id=926737018]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("106_d6h3p")
+
+[node name="Guarnicion_0_1" type="MeshInstance3D" parent="ArtRoot" unique_id=1649404584]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("107_4uurj")
+
+[node name="Guarnicion_1_2" type="MeshInstance3D" parent="ArtRoot" unique_id=1294876874]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("108_g0wjx")
+
+[node name="Guarnicion_0_-6" type="MeshInstance3D" parent="ArtRoot" unique_id=1678677545]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("109_i4w8v")
+
+[node name="Guarnicion_1_-6" type="MeshInstance3D" parent="ArtRoot" unique_id=979564726]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("110_tfat6")
+
+[node name="Guarnicion_-2_-6" type="MeshInstance3D" parent="ArtRoot" unique_id=210952947]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("111_gmy1p")
+
+[node name="Guarnicion_-1_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=329277185]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("112_5opix")
+
+[node name="Guarnicion_2_1" type="MeshInstance3D" parent="ArtRoot" unique_id=512576400]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("113_i30ry")
+
+[node name="Guarnicion_1_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=1400842929]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("114_qirrg")
+
+[node name="Guarnicion_2_-1" type="MeshInstance3D" parent="ArtRoot" unique_id=11249941]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("115_7npsg")
+
+[node name="Guarnicion_0_-5" type="MeshInstance3D" parent="ArtRoot" unique_id=836941252]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("116_kxi0g")
+
+[node name="Guarnicion_2_-2" type="MeshInstance3D" parent="ArtRoot" unique_id=321993819]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("117_edp21")
+
+[node name="Guarnicion_-3_-5" type="MeshInstance3D" parent="ArtRoot" unique_id=2023268847]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("118_xjdiq")
+
+[node name="Guarnicion_0_-3" type="MeshInstance3D" parent="ArtRoot" unique_id=460755364]
+cast_shadow = 0
+visibility_range_end = 135.0
+mesh = ExtResource("119_pdfuh")
+
+[node name="Botes_-3_-2" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=736707071]
+visibility_range_end = 130.0
+multimesh = ExtResource("120_l4tt1")
+
+[node name="Botes_-1_-2" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1988669361]
+visibility_range_end = 130.0
+multimesh = ExtResource("121_s7iib")
+
+[node name="Botes_2_0" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1080949096]
+visibility_range_end = 130.0
+multimesh = ExtResource("122_nbog8")
+
+[node name="Botes_1_-1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1944531737]
+visibility_range_end = 130.0
+multimesh = ExtResource("123_alvsp")
+
+[node name="Botes_1_-2" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1886131861]
+visibility_range_end = 130.0
+multimesh = ExtResource("124_5j500")
+
+[node name="Botes_0_-2" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1365009021]
+visibility_range_end = 130.0
+multimesh = ExtResource("125_aipbh")
+
+[node name="Botes_0_-1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=15882484]
+visibility_range_end = 130.0
+multimesh = ExtResource("126_4hxr4")
+
+[node name="Botes_-3_0" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1232426248]
+visibility_range_end = 130.0
+multimesh = ExtResource("127_kcwb6")
+
+[node name="Botes_-3_-1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1891841902]
+visibility_range_end = 130.0
+multimesh = ExtResource("128_s62lh")
+
+[node name="Botes_0_1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=492201285]
+visibility_range_end = 130.0
+multimesh = ExtResource("129_k1ko0")
+
+[node name="Botes_-1_0" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=230875366]
+visibility_range_end = 130.0
+multimesh = ExtResource("130_doxva")
+
+[node name="Botes_0_0" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1601340801]
+visibility_range_end = 130.0
+multimesh = ExtResource("131_vv0ul")
+
+[node name="Botes_0_-3" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1856271435]
+visibility_range_end = 130.0
+multimesh = ExtResource("132_c5kkf")
+
+[node name="Botes_-1_-4" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=276918861]
+visibility_range_end = 130.0
+multimesh = ExtResource("133_tl1bb")
+
+[node name="Botes_-2_-2" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=19165908]
+visibility_range_end = 130.0
+multimesh = ExtResource("134_jdx7k")
+
+[node name="Bolardos_-3_-2" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1767331194]
+visibility_range_end = 140.0
+multimesh = ExtResource("135_0nuqc")
+
+[node name="Bolardos_-1_-2" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1187953447]
+visibility_range_end = 140.0
+multimesh = ExtResource("136_hjem1")
+
+[node name="Bolardos_2_0" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=527262704]
+visibility_range_end = 140.0
+multimesh = ExtResource("137_5pjwo")
+
+[node name="Bolardos_1_-1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=601420398]
+visibility_range_end = 140.0
+multimesh = ExtResource("138_5pq8y")
+
+[node name="Bolardos_1_-2" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=196658493]
+visibility_range_end = 140.0
+multimesh = ExtResource("139_8frpv")
+
+[node name="Bolardos_0_-1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1976119399]
+visibility_range_end = 140.0
+multimesh = ExtResource("140_wirtl")
+
+[node name="Bolardos_-3_-1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=650317973]
+visibility_range_end = 140.0
+multimesh = ExtResource("141_23nan")
+
+[node name="Bolardos_-2_1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1209890805]
+visibility_range_end = 140.0
+multimesh = ExtResource("142_ub0hd")
+
+[node name="Bolardos_-1_1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1779386740]
+visibility_range_end = 140.0
+multimesh = ExtResource("143_g7pwt")
+
+[node name="Bolardos_0_1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=958764365]
+visibility_range_end = 140.0
+multimesh = ExtResource("144_defia")
+
+[node name="Bolardos_-1_0" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1797161184]
+visibility_range_end = 140.0
+multimesh = ExtResource("145_cx62i")
+
+[node name="Bolardos_1_1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=557428889]
+visibility_range_end = 140.0
+multimesh = ExtResource("146_xw1c1")
+
+[node name="Bolardos_1_0" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=376007449]
+visibility_range_end = 140.0
+multimesh = ExtResource("147_5rgxd")
+
+[node name="Bolardos_0_0" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1878323132]
+visibility_range_end = 140.0
+multimesh = ExtResource("148_ey7lk")
+
+[node name="Bolardos_0_-3" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=824715079]
+visibility_range_end = 140.0
+multimesh = ExtResource("149_wy2v1")
+
+[node name="Bolardos_-2_-2" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=1362778579]
+visibility_range_end = 140.0
+multimesh = ExtResource("150_rq8hi")
+
+[node name="Bolardos_-1_-1" type="MultiMeshInstance3D" parent="ArtRoot" unique_id=120329099]
+visibility_range_end = 140.0
+multimesh = ExtResource("151_aggdw")
+
+[node name="Collision" type="StaticBody3D" parent="." unique_id=807153533]
+
+[node name="Bote_000" type="CollisionShape3D" parent="Collision" unique_id=1481483898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -260.93613, 7.012594, -222.29242)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_001" type="CollisionShape3D" parent="Collision" unique_id=1896383078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -245.05722, 7.4081397, -200.6733)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_002" type="CollisionShape3D" parent="Collision" unique_id=2021640891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -105.21166, 10.059923, -123.75301)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_003" type="CollisionShape3D" parent="Collision" unique_id=151046130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -78.45346, 9.5886545, -121.61505)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_004" type="CollisionShape3D" parent="Collision" unique_id=68608065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 305.54572, 5.8160834, 69.83133)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_005" type="CollisionShape3D" parent="Collision" unique_id=1695400255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 238.75763, 4.5922446, -84.26363)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_006" type="CollisionShape3D" parent="Collision" unique_id=408991933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.90779, 5.155297, -99.36797)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_007" type="CollisionShape3D" parent="Collision" unique_id=664380839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.19565, 5.331734, -125.2645)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_008" type="CollisionShape3D" parent="Collision" unique_id=576082581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116.568306, 7.1538076, -125.87662)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_009" type="CollisionShape3D" parent="Collision" unique_id=1496562870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72.42304, 8.75525, -97.81784)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_010" type="CollisionShape3D" parent="Collision" unique_id=694777280]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.84414, 9.351799, -76.17091)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_011" type="CollisionShape3D" parent="Collision" unique_id=1169641156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.954807, 8.466351, -147.68001)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_012" type="CollisionShape3D" parent="Collision" unique_id=499835416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -279.91928, 16.140533, 46.243496)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_013" type="CollisionShape3D" parent="Collision" unique_id=1551314394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -282.08185, 12.820782, -33.559063)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_014" type="CollisionShape3D" parent="Collision" unique_id=730162631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.833977, 16.252096, 238.8713)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_015" type="CollisionShape3D" parent="Collision" unique_id=1691017378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -103.44512, 14.32453, 43.231632)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_016" type="CollisionShape3D" parent="Collision" unique_id=1322475895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 93.23337, 13.329409, 202.25323)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_017" type="CollisionShape3D" parent="Collision" unique_id=40759196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 271.2498, 6.866693, 57.11808)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_018" type="CollisionShape3D" parent="Collision" unique_id=1488936584]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.424812, 12.855892, 111.21113)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_019" type="CollisionShape3D" parent="Collision" unique_id=1277500310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.111588, 5.278279, -297.7524)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_020" type="CollisionShape3D" parent="Collision" unique_id=1346040908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -75.87205, 4.8950863, -370.76883)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_021" type="CollisionShape3D" parent="Collision" unique_id=333696090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 73.06567, 5.834495, -314.90128)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_022" type="CollisionShape3D" parent="Collision" unique_id=2062417426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -121.19538, 9.490227, -145.6889)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_023" type="CollisionShape3D" parent="Collision" unique_id=319513632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 161.25633, 6.2997165, -117.328255)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_024" type="CollisionShape3D" parent="Collision" unique_id=1208605675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.06054, 9.453529, -88.514915)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_025" type="CollisionShape3D" parent="Collision" unique_id=508165971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.00109, 9.169683, -121.054375)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_026" type="CollisionShape3D" parent="Collision" unique_id=55613557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.509331, 4.520782, -251.20728)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bote_027" type="CollisionShape3D" parent="Collision" unique_id=2085359771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.153404, 4.8449197, -246.31076)
+shape = SubResource("CylinderShape3D_7eufa")
+
+[node name="Bolardo_000" type="CollisionShape3D" parent="Collision" unique_id=1030650035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -255.9306, 6.9774084, -218.45998)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_001" type="CollisionShape3D" parent="Collision" unique_id=1937858963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -257.0317, 6.970505, -219.24101)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_002" type="CollisionShape3D" parent="Collision" unique_id=800834032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -258.13284, 6.9640126, -220.02205)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_003" type="CollisionShape3D" parent="Collision" unique_id=1941717015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -259.23398, 6.9594545, -220.80309)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_004" type="CollisionShape3D" parent="Collision" unique_id=1942270986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -256.3884, 7.32292, -202.87749)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_005" type="CollisionShape3D" parent="Collision" unique_id=556154852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -83.08286, 9.565086, -123.38254)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_006" type="CollisionShape3D" parent="Collision" unique_id=1025849865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -81.84537, 9.555913, -122.842995)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_007" type="CollisionShape3D" parent="Collision" unique_id=1236094919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80.60787, 9.5466585, -122.30345)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_008" type="CollisionShape3D" parent="Collision" unique_id=1081207387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 289.6638, 6.180853, 56.208195)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_009" type="CollisionShape3D" parent="Collision" unique_id=581369913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 289.12695, 6.1850348, 54.96952)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_010" type="CollisionShape3D" parent="Collision" unique_id=206266935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 288.59015, 6.1889644, 53.730846)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_011" type="CollisionShape3D" parent="Collision" unique_id=550312817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 288.0533, 6.192468, 52.492176)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_012" type="CollisionShape3D" parent="Collision" unique_id=1049847868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 285.5713, 6.3728814, 60.600163)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_013" type="CollisionShape3D" parent="Collision" unique_id=631050855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 226.35965, 5.0123653, -86.54434)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_014" type="CollisionShape3D" parent="Collision" unique_id=1755692757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 224.11897, 5.142112, -85.02468)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_015" type="CollisionShape3D" parent="Collision" unique_id=1455542422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 183.42831, 5.6819296, -117.92614)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_016" type="CollisionShape3D" parent="Collision" unique_id=1078162348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 184.70453, 5.6603136, -117.48594)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_017" type="CollisionShape3D" parent="Collision" unique_id=155493394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 185.98074, 5.6386976, -117.045746)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_018" type="CollisionShape3D" parent="Collision" unique_id=242703545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 183.69882, 5.3160844, -130.64499)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_019" type="CollisionShape3D" parent="Collision" unique_id=998774418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 178.3883, 5.848155, -116.6212)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_020" type="CollisionShape3D" parent="Collision" unique_id=1486625560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 177.65938, 5.9372425, -114.01378)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_021" type="CollisionShape3D" parent="Collision" unique_id=370450743]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171.68452, 5.9854875, -117.60669)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_022" type="CollisionShape3D" parent="Collision" unique_id=393755364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99.27821, 7.7565866, -115.1724)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_023" type="CollisionShape3D" parent="Collision" unique_id=1409674239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.149666, 7.79943, -114.43154)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_024" type="CollisionShape3D" parent="Collision" unique_id=1103787846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.02112, 7.8420763, -113.69068)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_025" type="CollisionShape3D" parent="Collision" unique_id=1948120152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.2827, 8.847828, -94.16821)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_026" type="CollisionShape3D" parent="Collision" unique_id=435087701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68.41125, 8.814932, -94.90908)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_027" type="CollisionShape3D" parent="Collision" unique_id=1076655617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 69.539795, 8.782036, -95.64994)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_028" type="CollisionShape3D" parent="Collision" unique_id=531102626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 70.66835, 8.748314, -96.3908)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_029" type="CollisionShape3D" parent="Collision" unique_id=1148859645]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57.081078, 9.109531, -88.5001)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_030" type="CollisionShape3D" parent="Collision" unique_id=187892240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.855877, 9.137212, -87.93319)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_031" type="CollisionShape3D" parent="Collision" unique_id=392978651]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.985546, 9.18395, -87.70693)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_032" type="CollisionShape3D" parent="Collision" unique_id=737206646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62.02403, 9.129368, -79.986336)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_033" type="CollisionShape3D" parent="Collision" unique_id=154590476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -289.77863, 12.50735, -40.547813)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_034" type="CollisionShape3D" parent="Collision" unique_id=1601972382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -289.89487, 12.55071, -39.202827)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_035" type="CollisionShape3D" parent="Collision" unique_id=1946848148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -291.6617, 12.16147, -51.977512)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_036" type="CollisionShape3D" parent="Collision" unique_id=1752733467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -294.30206, 12.14394, -52.542034)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_037" type="CollisionShape3D" parent="Collision" unique_id=1216556560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -268.83786, 9.556801, -136.89186)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_038" type="CollisionShape3D" parent="Collision" unique_id=1318674817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -130.87491, 16.228413, 127.07296)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_039" type="CollisionShape3D" parent="Collision" unique_id=1689944889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -130.30031, 16.192375, 125.85134)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_040" type="CollisionShape3D" parent="Collision" unique_id=273893987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -141.50533, 16.415081, 123.84856)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_041" type="CollisionShape3D" parent="Collision" unique_id=1714030779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -142.6878, 16.43003, 123.19722)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_042" type="CollisionShape3D" parent="Collision" unique_id=297842275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.698001, 16.872284, 219.26396)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_043" type="CollisionShape3D" parent="Collision" unique_id=739617130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.685855, 16.916521, 220.1841)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_044" type="CollisionShape3D" parent="Collision" unique_id=1887369940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.730022, 16.059465, 236.73267)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_045" type="CollisionShape3D" parent="Collision" unique_id=2059081887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.770908, 16.104015, 237.70355)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_046" type="CollisionShape3D" parent="Collision" unique_id=1541134044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.71181, 14.292063, 48.668484)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_047" type="CollisionShape3D" parent="Collision" unique_id=83585500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -109.29133, 14.771389, 63.829056)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_048" type="CollisionShape3D" parent="Collision" unique_id=771972810]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.456074, 14.435298, 104.61415)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_049" type="CollisionShape3D" parent="Collision" unique_id=1236209431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -57.326195, 14.436028, 103.58198)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_050" type="CollisionShape3D" parent="Collision" unique_id=1949254449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.196316, 14.43681, 102.549805)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_051" type="CollisionShape3D" parent="Collision" unique_id=917161010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48.55649, 14.462525, 114.38957)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_052" type="CollisionShape3D" parent="Collision" unique_id=945937130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47.729942, 14.468974, 115.45696)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_053" type="CollisionShape3D" parent="Collision" unique_id=665942673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.165474, 15.231485, 230.36041)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_054" type="CollisionShape3D" parent="Collision" unique_id=1602583948]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75.46452, 13.536905, 195.0896)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_055" type="CollisionShape3D" parent="Collision" unique_id=2088865151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75.95224, 13.44378, 191.81602)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_056" type="CollisionShape3D" parent="Collision" unique_id=652445719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90.127594, 13.244019, 198.39194)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_057" type="CollisionShape3D" parent="Collision" unique_id=1067685522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90.92397, 13.251715, 199.48203)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_058" type="CollisionShape3D" parent="Collision" unique_id=1944310359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.80962, 10.960588, 156.39658)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_059" type="CollisionShape3D" parent="Collision" unique_id=185776557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150.11417, 10.549513, 149.02509)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_060" type="CollisionShape3D" parent="Collision" unique_id=1698719088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 151.22246, 10.510719, 148.25426)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_061" type="CollisionShape3D" parent="Collision" unique_id=2076845100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 152.33076, 10.472069, 147.48341)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_062" type="CollisionShape3D" parent="Collision" unique_id=47714727]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 194.08003, 9.359147, 127.74911)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_063" type="CollisionShape3D" parent="Collision" unique_id=1386408108]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 192.85754, 9.389714, 128.35576)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_064" type="CollisionShape3D" parent="Collision" unique_id=242219639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.74925, 9.421122, 129.12659)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_065" type="CollisionShape3D" parent="Collision" unique_id=1557734165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198.51585, 9.013701, 110.58559)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_066" type="CollisionShape3D" parent="Collision" unique_id=1919957281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 198.05731, 9.001092, 109.31585)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_067" type="CollisionShape3D" parent="Collision" unique_id=127230517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 287.46744, 6.250107, 60.01266)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_068" type="CollisionShape3D" parent="Collision" unique_id=797327761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 289.05328, 6.3205924, 67.20469)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_069" type="CollisionShape3D" parent="Collision" unique_id=1321642854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 290.296, 6.2717915, 66.67726)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_070" type="CollisionShape3D" parent="Collision" unique_id=732975952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 282.6041, 6.458068, 59.186794)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_071" type="CollisionShape3D" parent="Collision" unique_id=1825030882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 287.4316, 6.410423, 70.56775)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_072" type="CollisionShape3D" parent="Collision" unique_id=1186845853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.793274, 12.795886, 17.001488)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_073" type="CollisionShape3D" parent="Collision" unique_id=1211665152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55.982918, 12.812599, 18.081219)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_074" type="CollisionShape3D" parent="Collision" unique_id=1926546076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50.919056, 12.425541, 8.28787)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_075" type="CollisionShape3D" parent="Collision" unique_id=927551304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49.841034, 12.3814335, 7.4752374)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_076" type="CollisionShape3D" parent="Collision" unique_id=1002299531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2304754, 12.673664, 66.51462)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_077" type="CollisionShape3D" parent="Collision" unique_id=1011838342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1502905, 12.633977, 65.704865)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_078" type="CollisionShape3D" parent="Collision" unique_id=1285969734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62.06309, 13.055042, 161.30148)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_079" type="CollisionShape3D" parent="Collision" unique_id=416819608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 61.248154, 13.05097, 160.22519)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_080" type="CollisionShape3D" parent="Collision" unique_id=351726340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38.46777, 9.495, -76.51176)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_081" type="CollisionShape3D" parent="Collision" unique_id=1829414029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.134094, 9.503886, -76.72106)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_082" type="CollisionShape3D" parent="Collision" unique_id=964754142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.80042, 9.512187, -76.93037)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_083" type="CollisionShape3D" parent="Collision" unique_id=162106164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.46674, 9.517562, -77.13967)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_084" type="CollisionShape3D" parent="Collision" unique_id=672232503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.721985, 10.534707, 128.9479)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_085" type="CollisionShape3D" parent="Collision" unique_id=128250010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 113.980934, 10.151312, 99.665054)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_086" type="CollisionShape3D" parent="Collision" unique_id=427999819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 69.58857, 8.953233, -82.158905)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_087" type="CollisionShape3D" parent="Collision" unique_id=1321434761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 206.57587, 5.8688207, -82.87587)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_088" type="CollisionShape3D" parent="Collision" unique_id=734271458]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 205.52475, 5.925295, -82.028725)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_089" type="CollisionShape3D" parent="Collision" unique_id=625859652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200.85605, 5.9441376, -87.821556)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_090" type="CollisionShape3D" parent="Collision" unique_id=228009278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 200.17802, 5.861406, -92.13647)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_091" type="CollisionShape3D" parent="Collision" unique_id=1980884982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 199.10313, 5.875763, -92.95324)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_092" type="CollisionShape3D" parent="Collision" unique_id=66830424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.58501, 5.2348814, -298.78806)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_093" type="CollisionShape3D" parent="Collision" unique_id=1178168386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.886723, 5.2594457, -300.1039)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_094" type="CollisionShape3D" parent="Collision" unique_id=3686126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.18843, 5.2850075, -301.41977)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_095" type="CollisionShape3D" parent="Collision" unique_id=349057966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.49014, 5.310487, -302.73563)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_096" type="CollisionShape3D" parent="Collision" unique_id=1101510223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.399563, 5.040622, -289.25037)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_097" type="CollisionShape3D" parent="Collision" unique_id=1126303546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.63544, 5.0155783, -288.13742)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_098" type="CollisionShape3D" parent="Collision" unique_id=1022959172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.87132, 4.991103, -287.0245)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_099" type="CollisionShape3D" parent="Collision" unique_id=298872735]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -239.42015, 6.719635, -223.91124)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_100" type="CollisionShape3D" parent="Collision" unique_id=747251114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 222.8748, 5.3227186, -79.68787)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_101" type="CollisionShape3D" parent="Collision" unique_id=443686261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 223.51468, 5.325574, -78.499146)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_102" type="CollisionShape3D" parent="Collision" unique_id=1205727868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 215.20242, 5.766441, -74.02478)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_103" type="CollisionShape3D" parent="Collision" unique_id=1245279902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 215.8423, 5.7711463, -72.83606)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_104" type="CollisionShape3D" parent="Collision" unique_id=1840795498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 216.48216, 5.7756615, -71.64733)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_105" type="CollisionShape3D" parent="Collision" unique_id=951966561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.419508, 9.4031515, -88.82849)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_106" type="CollisionShape3D" parent="Collision" unique_id=1270138384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.758053, 9.400342, -88.65299)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_107" type="CollisionShape3D" parent="Collision" unique_id=691479375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.847167, 9.500273, -82.52171)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_108" type="CollisionShape3D" parent="Collision" unique_id=962245028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.572204, 9.493756, -82.96552)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_109" type="CollisionShape3D" parent="Collision" unique_id=440942942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.29724, 9.486414, -83.40933)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_110" type="CollisionShape3D" parent="Collision" unique_id=481177581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.016308, 9.393735, -91.62589)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_111" type="CollisionShape3D" parent="Collision" unique_id=2079260292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.741345, 9.388149, -92.0697)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_112" type="CollisionShape3D" parent="Collision" unique_id=1546662730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.466382, 9.382564, -92.51351)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_113" type="CollisionShape3D" parent="Collision" unique_id=332985291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.191419, 9.376978, -92.95732)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_114" type="CollisionShape3D" parent="Collision" unique_id=1065667693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -59.810837, 9.355993, -114.660965)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_115" type="CollisionShape3D" parent="Collision" unique_id=1480374726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -58.580986, 9.348707, -114.10422)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_116" type="CollisionShape3D" parent="Collision" unique_id=1673349614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -57.351135, 9.341256, -113.54746)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_117" type="CollisionShape3D" parent="Collision" unique_id=717966183]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.12129, 9.333876, -112.990715)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_118" type="CollisionShape3D" parent="Collision" unique_id=1849280849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.76673, 4.477476, -251.06746)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_119" type="CollisionShape3D" parent="Collision" unique_id=1529007865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.406677, 4.8399143, -245.51106)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_120" type="CollisionShape3D" parent="Collision" unique_id=1806380612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.074722, 4.8239136, -245.73105)
+shape = SubResource("CylinderShape3D_to7q1")
+
+[node name="Bolardo_121" type="CollisionShape3D" parent="Collision" unique_id=1760096650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.410812, 4.8044605, -246.17104)
+shape = SubResource("CylinderShape3D_to7q1")

@@ -1,0 +1,9 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_palmera_lejos.res" id="159_knblc"]
+
+[resource]
+transform_format = 1
+instance_count = 2
+mesh = ExtResource("159_knblc")
+buffer = PackedFloat32Array(-0.8452764, 0, -0.70392317, -4.9310074, 0, 1.1, 0, 0.018000126, 0.70392317, 0, -0.8452764, -1.7005005, -0.85553735, 0, 0.15797427, 4.9310074, 0, 0.87, 0, -0.018000126, -0.15797427, 0, -0.85553735, 1.7004986)

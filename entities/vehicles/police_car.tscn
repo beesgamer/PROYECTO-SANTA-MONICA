@@ -1,0 +1,238 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://entities/vehicles/police_car.gd" id="1_police"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/vehicle_glass.tres" id="mat_vehicle_glass"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/vehicle_headlight.tres" id="mat_vehicle_headlight"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/vehicle_tire.tres" id="mat_vehicle_tire"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/vehicle_rim.tres" id="mat_vehicle_rim"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/dark_trim.tres" id="mat_dark_trim"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/light_red_unshaded.tres" id="mat_light_red_unshaded"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/light_blue_unshaded.tres" id="mat_light_blue_unshaded"]
+[ext_resource type="Script" path="res://entities/vehicles/vehicle_headlight.gd" id="s_headlight"]
+[ext_resource type="Script" path="res://entities/vehicles/vehicle_taillight.gd" id="s_taillight"]
+[ext_resource type="Script" path="res://entities/vehicles/siren_lights.gd" id="s_siren"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/vehicle_taillight.tres" id="mat_vehicle_taillight"]
+[ext_resource type="Script" path="res://entities/vehicles/vehicle_health.gd" id="s_health"]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_tire.res" id="car_tire"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_rim.res" id="car_rim"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_shell.res" id="car_shell"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_greenhouse.res" id="car_glass"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_roof.res" id="car_roof"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_trim.res" id="car_trim"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_doors.res" id="car_doors"]
+[ext_resource type="Shader" path="res://assets/materials/pintura_auto.gdshader" id="pintura_sh"]
+[ext_resource type="Texture2D" path="res://assets/textures/architecture/ruido_muros.png" id="pintura_ruido"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_headlight.res" id="car_headlight"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/sedan_taillight.res" id="car_taillight"]
+
+[sub_resource type="ShaderMaterial" id="Mat_car_paint"]
+shader = ExtResource("pintura_sh")
+shader_parameter/paint = Color(0.93, 0.93, 0.95, 1)
+shader_parameter/ruido = ExtResource("pintura_ruido")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(1.9, 1.2, 4.4)
+
+[sub_resource type="StandardMaterial3D" id="Mat_navy"]
+albedo_color = Color(0.07, 0.1, 0.22, 1)
+metallic = 0.25
+roughness = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_lightbar"]
+material = ExtResource("mat_dark_trim")
+size = Vector3(1.1, 0.1, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_light_red"]
+material = ExtResource("mat_light_red_unshaded")
+size = Vector3(0.52, 0.14, 0.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_light_blue"]
+material = ExtResource("mat_light_blue_unshaded")
+size = Vector3(0.52, 0.14, 0.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_spoke"]
+material = ExtResource("mat_vehicle_rim")
+size = Vector3(0.1, 0.26, 0.56)
+
+[node name="PoliceCar" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 3
+floor_max_angle = 0.698132
+floor_snap_length = 0.5
+script = ExtResource("1_police")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+shape = SubResource("BoxShape3D_body")
+
+[node name="ArtRoot" type="Node3D" parent="."]
+
+[node name="LowerMesh" type="MeshInstance3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+visibility_range_end = 150.0
+mesh = ExtResource("car_doors")
+material_override = SubResource("Mat_navy")
+
+[node name="BodyMesh" type="MeshInstance3D" parent="ArtRoot"]
+material_override = SubResource("Mat_car_paint")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+visibility_range_end = 150.0
+mesh = ExtResource("car_shell")
+
+[node name="PaintRoof" type="MeshInstance3D" parent="ArtRoot/BodyMesh"]
+material_override = SubResource("Mat_car_paint")
+visibility_range_end = 150.0
+mesh = ExtResource("car_roof")
+
+[node name="TrimMesh" type="MeshInstance3D" parent="ArtRoot/BodyMesh"]
+visibility_range_end = 90.0
+mesh = ExtResource("car_trim")
+
+[node name="CabinMesh" type="MeshInstance3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+visibility_range_end = 150.0
+mesh = ExtResource("car_glass")
+
+[node name="HeadlightL" type="MeshInstance3D" parent="ArtRoot"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.62, -2.165)
+visibility_range_end = 80.0
+mesh = ExtResource("car_headlight")
+
+[node name="HeadlightR" type="MeshInstance3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.62, -2.165)
+visibility_range_end = 80.0
+mesh = ExtResource("car_headlight")
+
+[node name="TaillightR" type="MeshInstance3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.75, 2.165)
+visibility_range_end = 80.0
+mesh = ExtResource("car_taillight")
+
+[node name="TaillightL" type="MeshInstance3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.75, 2.165)
+visibility_range_end = 80.0
+mesh = ExtResource("car_taillight")
+
+[node name="LightBar" type="MeshInstance3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.47, 0.3)
+visibility_range_end = 150.0
+mesh = SubResource("BoxMesh_lightbar")
+
+[node name="WheelFL" type="Node3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 0.36, -1.38)
+
+[node name="TireMesh" type="MeshInstance3D" parent="ArtRoot/WheelFL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+visibility_range_end = 120.0
+mesh = ExtResource("car_tire")
+
+[node name="RimMesh" type="MeshInstance3D" parent="ArtRoot/WheelFL"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+visibility_range_end = 90.0
+mesh = ExtResource("car_rim")
+
+[node name="SpokeMesh" type="MeshInstance3D" parent="ArtRoot/WheelFL/TireMesh"]
+visibility_range_end = 60.0
+mesh = SubResource("BoxMesh_spoke")
+
+[node name="WheelFR" type="Node3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 0.36, -1.38)
+
+[node name="TireMesh" type="MeshInstance3D" parent="ArtRoot/WheelFR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+visibility_range_end = 120.0
+mesh = ExtResource("car_tire")
+
+[node name="RimMesh" type="MeshInstance3D" parent="ArtRoot/WheelFR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+visibility_range_end = 90.0
+mesh = ExtResource("car_rim")
+
+[node name="SpokeMesh" type="MeshInstance3D" parent="ArtRoot/WheelFR/TireMesh"]
+visibility_range_end = 60.0
+mesh = SubResource("BoxMesh_spoke")
+
+[node name="WheelRL" type="Node3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 0.36, 1.38)
+
+[node name="TireMesh" type="MeshInstance3D" parent="ArtRoot/WheelRL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+visibility_range_end = 120.0
+mesh = ExtResource("car_tire")
+
+[node name="RimMesh" type="MeshInstance3D" parent="ArtRoot/WheelRL"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+visibility_range_end = 90.0
+mesh = ExtResource("car_rim")
+
+[node name="SpokeMesh" type="MeshInstance3D" parent="ArtRoot/WheelRL/TireMesh"]
+visibility_range_end = 60.0
+mesh = SubResource("BoxMesh_spoke")
+
+[node name="WheelRR" type="Node3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 0.36, 1.38)
+
+[node name="TireMesh" type="MeshInstance3D" parent="ArtRoot/WheelRR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+visibility_range_end = 120.0
+mesh = ExtResource("car_tire")
+
+[node name="RimMesh" type="MeshInstance3D" parent="ArtRoot/WheelRR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+visibility_range_end = 90.0
+mesh = ExtResource("car_rim")
+
+[node name="SpokeMesh" type="MeshInstance3D" parent="ArtRoot/WheelRR/TireMesh"]
+visibility_range_end = 60.0
+mesh = SubResource("BoxMesh_spoke")
+
+[node name="HeadlightSpot" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.987688, 0.156434, 0, -0.156434, 0.987688, 0, 1.2, -2.25)
+visible = false
+light_color = Color(1, 0.94, 0.8, 1)
+light_energy = 2.5
+spot_range = 24.0
+spot_attenuation = 0.2
+spot_angle = 42.0
+script = ExtResource("s_headlight")
+
+[node name="TaillightOmni" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 2.75)
+visible = false
+light_color = Color(1, 0.05, 0.05, 1)
+light_energy = 2.2
+light_specular = 0.0
+omni_range = 4.5
+script = ExtResource("s_taillight")
+
+[node name="VehicleHealth" type="Node" parent="."]
+script = ExtResource("s_health")
+
+[node name="SirenMount" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0.3)
+script = ExtResource("s_siren")
+
+[node name="LightRed" type="MeshInstance3D" parent="SirenMount"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29, 0, 0)
+visible = false
+visibility_range_end = 200.0
+cast_shadow = 0
+mesh = SubResource("BoxMesh_light_red")
+
+[node name="LightBlue" type="MeshInstance3D" parent="SirenMount"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, 0, 0)
+visible = false
+visibility_range_end = 200.0
+cast_shadow = 0
+mesh = SubResource("BoxMesh_light_blue")
+
+[node name="RayLeft" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.7, -2.3)
+target_position = Vector3(-3.804, 0, -8.157)
+collision_mask = 7
+
+[node name="RayRight" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.7, -2.3)
+target_position = Vector3(3.804, 0, -8.157)
+collision_mask = 7

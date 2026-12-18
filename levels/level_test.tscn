@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cul4c4mnm0yw7"]
+
+[ext_resource type="Script" uid="uid://updddcqgflp3" path="res://ui/debug_monitor.gd" id="1_iho50"]
+
+[node name="LevelTest" type="Node3D" unique_id=1660155297]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1159048098]
+script = ExtResource("1_iho50")

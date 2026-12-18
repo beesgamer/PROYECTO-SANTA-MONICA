@@ -1,0 +1,9 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_farola_lejos.res" id="153_1hw6p"]
+
+[resource]
+transform_format = 1
+instance_count = 3
+mesh = ExtResource("153_1hw6p")
+buffer = PackedFloat32Array(0.8923369, 0, -0.45136997, 5.26667, 0, 1, 0, 0, 0.45136997, 0, 0.8923369, 0.7333331, 0.8923369, 0, -0.45136997, 0.16666412, 0, 1, 0, 0, 0.45136997, 0, 0.8923369, -0.7666669, 0.8923369, 0, -0.45136997, -5.4333267, 0, 1, 0, 0, 0.45136997, 0, 0.8923369, 0.0333333)

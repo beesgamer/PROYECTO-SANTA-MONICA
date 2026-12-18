@@ -1,0 +1,2445 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/materials/streets/pintura_vial.tres" id="pintura_vial"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_33.res" id="1_nbxsd"]
+[ext_resource type="Material" path="res://assets/materials/streets/asfalto_escaneado.tres" id="1_tugy2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_34.res" id="2_estal"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_42.res" id="3_p5xya"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_43.res" id="4_gj3lr"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_44.res" id="5_4i1nx"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_51.res" id="6_8axe3"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_52.res" id="7_yeouh"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_53.res" id="8_dj56u"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_54.res" id="9_hmmew"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_62.res" id="10_m2ayl"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_asfalto_63.res" id="11_fpawp"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_33.res" id="12_xee3u"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_34.res" id="13_5e1rk"]
+[ext_resource type="Material" path="res://assets/materials/streets/calles_suelo_banqueta.tres" id="13_gj3lr"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_42.res" id="14_4hm7t"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_43.res" id="15_swhn1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_44.res" id="16_6omx4"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_51.res" id="17_hcc01"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_52.res" id="18_xmanj"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_53.res" id="19_dlaoh"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_54.res" id="20_0anib"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_62.res" id="21_la6uu"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_banquetas_63.res" id="22_y4tae"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_tierra_44.res" id="23_i4up5"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_tierra_54.res" id="24_sadt5"]
+[ext_resource type="Material" path="res://assets/materials/world/pasto_suelo.tres" id="25_fpidk"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_tierra_63.res" id="25_nunav"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_pintura.res" id="26_xl0mt"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_33_col.res" id="27_p8atm"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_34_col.res" id="28_edhnl"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_42_col.res" id="29_miqr6"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/mobiliario.glb" id="29_rufnc"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_43_col.res" id="30_pmtph"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/mobiliario.glb" id="30_vjqit"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/mobiliario.glb" id="31_wyhju"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_44_col.res" id="31_y38u3"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/mobiliario.glb" id="32_2grbr"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_51_col.res" id="32_2i4e7"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/mobiliario.glb" id="33_jrbbt"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_52_col.res" id="33_my5dj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/mobiliario.glb" id="34_bhwg6"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_53_col.res" id="34_efipp"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/mobiliario.glb" id="35_df65j"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_54_col.res" id="35_ovefj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/mobiliario.glb" id="36_48qvv"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_62_col.res" id="36_rufnc"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/mobiliario.glb" id="37_43dmw"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_asfalto_63_col.res" id="37_jqalj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/mobiliario.glb" id="38_fb2w1"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_33_col.res" id="38_u52y6"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_34_col.res" id="39_tuxsi"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_42_col.res" id="40_8f3ek"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_44_3_-5.res" id="40_y1ey3"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_44_4_-5.res" id="41_at6tq"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_43_col.res" id="41_phpaw"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_44_col.res" id="42_14mvi"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_54_6_-7.res" id="42_dm2ao"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_54_7_-7.res" id="43_asuwy"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_51_col.res" id="43_db61p"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_54_8_-7.res" id="44_3pyv3"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_52_col.res" id="44_t6y2m"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_54_9_-7.res" id="45_11ax3"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_53_col.res" id="45_sfjst"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_54_col.res" id="46_d7mv8"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_54_13_-3.res" id="46_mdxmt"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_62_col.res" id="47_6747v"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_54_12_-4.res" id="47_ewfg6"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_banquetas_63_col.res" id="48_g43nd"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_54_13_-4.res" id="48_xhoxe"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_tierra_44_col.res" id="49_rsgqm"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_63_14_1.res" id="49_vsafd"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_tierra_54_col.res" id="50_cvnfk"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_63_14_0.res" id="50_qtegk"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_02_cuestas_tierra_63_16_5.res" id="51_bxcj7"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_tierra_63_col.res" id="51_f1uqw"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_01.res" id="52_wytki"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/block_cuestas_01_col.res" id="54_71yhl"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_02.res" id="55_cnrap"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/block_cuestas_02_col.res" id="57_atcm4"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_03.res" id="58_w2k0q"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_03_detalles.res" id="59_p4cx1"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/block_cuestas_03_col.res" id="60_4pn5e"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/dental_esquina.glb" id="60_jqalj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/farmacia_rosada.glb" id="60_oayam"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_04.res" id="61_moooj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/novedades_amarilla.glb" id="61_rcwi3"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/empeno_barberia.glb" id="61_u52y6"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/blanca_tres_balcones.glb" id="62_mkijq"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/casona_balcon_labrado.glb" id="62_tuxsi"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/casa_puerta_labrada.glb" id="63_8f3ek"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/abarrotes_roja.glb" id="63_bc1qb"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/block_cuestas_04_col.res" id="63_jvg8k"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_05.res" id="64_ee1hh"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/roja_descarapelada.glb" id="64_phpaw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/auto_lavado.glb" id="64_tey6n"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/local_rotulo.glb" id="65_14mvi"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/chilaqueria_blanca.glb" id="65_wwfhj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/azulejo_negro.glb" id="66_cnv7k"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/cemento_puerta_blanca.glb" id="66_db61p"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/block_cuestas_05_col.res" id="66_r1qv0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_06.res" id="67_bx7c2"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/piedra_vieja.glb" id="67_n3cqr"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/deportes_espejo.glb" id="67_t6y2m"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/taller_ladrillo.glb" id="68_78pi6"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/rosa_palida.glb" id="69_atcm4"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/rosa_cantina.glb" id="69_nm0fg"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/block_cuestas_06_col.res" id="69_volf5"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_07.res" id="70_3ausf"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/verde_tejas_azules.glb" id="70_w2k0q"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_07_detalles.res" id="71_7k7ej"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/coral_cantera.glb" id="71_p4cx1"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/jardin_malla.glb" id="71_w6a4d"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/cochera_abierta.glb" id="72_4pn5e"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/beige_arcos.glb" id="72_on2oi"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/block_cuestas_07_col.res" id="72_qbwrn"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_08.res" id="73_836je"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/azul_barandal.glb" id="73_moooj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/solar_seco.glb" id="73_q8gnv"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/ocre_porton.glb" id="74_qh6qw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/verde_rejas.glb" id="74_sfjst"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/naranja_mosaico.glb" id="74_x3cik"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/blanca_zocalo_azul.glb" id="75_d7mv8"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/paso_patio.glb" id="75_jvg8k"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/naranja_curva.glb" id="75_u2fi8"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/block_cuestas_08_col.res" id="75_uvjey"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/adobe_cantera.glb" id="76_6747v"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/puertas_verdes.glb" id="76_e2v6b"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/verde_cocheras.glb" id="76_ee1hh"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_09.res" id="76_uyopn"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_09_detalles.res" id="77_2mya8"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/cochera_sesenta_cinco.glb" id="77_g43nd"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/portico_blanco.glb" id="77_r43ri"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/blanca_azul_vieja.glb" id="77_vjkdn"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/crema_larga.glb" id="78_hddks"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/block_cuestas_09_col.res" id="78_n5brj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/gris_jardinera.glb" id="78_r1qv0"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/naranja_porton.glb" id="79_bx7c2"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/amarilla_porton.glb" id="79_we66t"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_10.res" id="79_y08ws"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/verde_lima.glb" id="80_4ltk4"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/block_cuestas_10_detalles.res" id="80_5dc8u"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/rosa_belleza.glb" id="80_wyhju"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/obra_ladrillo.glb" id="81_8fag8"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/block_cuestas_10_col.res" id="81_sh28j"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/cuestas_fondo.res" id="82_1rd0k"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/adobe_puerta_agua.glb" id="82_pxewm"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/casona_labrada.glb" id="82_volf5"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/foto_estudio.glb" id="83_3ausf"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/roja_cochera.glb" id="83_40rdu"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/cooperativa_lerma.glb" id="84_7k7ej"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/roja_cortina_lona.glb" id="84_rsgqm"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/cuestas_troncos_44_col.res" id="84_t55uf"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/roja_tejado.glb" id="84_tu3un"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/cerca_malla.glb" id="85_cvnfk"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/blanca_pizarra.glb" id="85_dyoj2"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/estacionamiento_naranja.glb" id="85_qbwrn"]
+[ext_resource type="PackedScene" path="res://world/santa_monica/interiors/casa_segura.tscn" id="85_tblek"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/agro_esquina.glb" id="86_2rs0c"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/banco_bajio_lerma.glb" id="86_836je"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/porton_en_venta.glb" id="86_f1uqw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/farmacia_casona_cantera.glb" id="87_tree8"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/cerca_alberca.glb" id="87_wytki"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/casa_ocre_cantera.glb" id="88_hhqcn"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/local_azul_blanco.glb" id="88_uvjey"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/crema_rejas_negras.glb" id="89_71yhl"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/casona_balcon_corrido.glb" id="89_uyopn"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/pasaje_topacio.glb" id="90_2mya8"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/encalada_vieja.glb" id="90_cnrap"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/banco_rojo.glb" id="91_n5brj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/costura_maquinas.glb" id="91_owet2"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/barberia_mural.glb" id="91_vjqit"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/estacionamiento_malla.glb" id="91_volf5"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/edificio_gris_rejas.glb" id="92_3ausf"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/blanca_balcon_arco.glb" id="92_rq3rw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/pedro_chavolla_ote/casa_toldo_rayas.glb" id="92_y08ws"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/blanca_roja_volada.glb" id="93_7k7ej"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/veterinaria_azul.glb" id="93_nqcvq"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/naranja_cubos.glb" id="94_qbwrn"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/naranja_puerta_hierro.glb" id="94_y32lu"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/floreria_morada.glb" id="95_8eq60"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/beige_cochera.glb" id="95_836je"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/pizarra_ventanal.glb" id="96_c34pt"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/encalada_ondas.glb" id="96_tree8"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/amarilla_celulares.glb" id="97_piu6a"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_ote/paso_ladrillo.glb" id="97_uvjey"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/adobe_ventana_azul.glb" id="98_atcm4"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/obra_block_gris.glb" id="98_fsxsw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/ladrillo_encalado.glb" id="99_fcwsk"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/casa_rojo_blanco.glb" id="99_w2k0q"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/crema_jardinera.glb" id="100_p4cx1"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/amarilla_puertita.glb" id="100_shawi"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/gris_cortina_esquina.glb" id="101_4pn5e"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/agropecuaria_franjas.glb" id="101_uen84"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/local_verde_chico.glb" id="102_xss70"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/mostaza_rejilla.glb" id="103_rj6wi"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/vieja_esquina_mural.glb" id="104_6ohit"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/zapateria_roja.glb" id="104_j8cnu"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/fruteria_azul.glb" id="105_6t1rr"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/barda_pintas.glb" id="105_bbohr"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/antojitos_esquina.glb" id="105_moooj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/porton_oxidado.glb" id="106_3gv2j"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/dulceria_toldos.glb" id="106_6wc0o"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/blanca_corredizas.glb" id="106_qh6qw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_ote/beige_celdas.glb" id="107_624k7"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/laboratorio_azul.glb" id="107_hswqr"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/laja_gris_moderna.glb" id="107_jvg8k"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/rosa_ladrillo.glb" id="108_ee1hh"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/solar_demolido.glb" id="108_kxhwg"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/agroquimicos_esquina.glb" id="109_3uc8q"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/portada_antigua.glb" id="109_vjkdn"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/restaurante_delta.glb" id="110_hwjty"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/naranja_rayada.glb" id="110_r1qv0"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/piedra_porton_verde.glb" id="111_bx7c2"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/gris_celdas.glb" id="111_su7m8"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/crema_dos_pisos.glb" id="112_q4r5o"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/nicolas_bravo_ote/gris_rejas.glb" id="112_wyhju"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/ocre_porton_chico.glb" id="113_lf07u"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/expendio_azul.glb" id="131_lbcm2"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/casa_azulejo_vino.glb" id="132_8gg6m"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/crema_ventana_rosa.glb" id="133_js4q1"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/dental_blanca_roja.glb" id="134_fm43h"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/edificio_mostaza.glb" id="134_p7nx5"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/roja_reja.glb" id="135_d48oy"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/verde_seguros.glb" id="135_lwpdp"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/adobe_baja.glb" id="136_bppy5"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/amarilla_dos_pisos.glb" id="136_huvc4"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/crema_zocalo_marron.glb" id="137_8kpl1"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/blanca_ventana_ocre.glb" id="137_wdiay"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/encalada_rota.glb" id="138_84ijw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/mamposteria_vieja.glb" id="138_b3xin"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/sastreria_blanca.glb" id="139_5n7kr"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/crema_terraza.glb" id="139_r0ava"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/optica_patio.glb" id="140_7t7tw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/dorada_volutas.glb" id="140_y0wj4"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/cortina_cantera.glb" id="141_fc6qf"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/menta_barandal.glb" id="141_gx7um"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/cafe_volada.glb" id="142_7qw6e"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/piedra_tejadillo.glb" id="142_bwcrs"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/verde_vieja.glb" id="143_hxdht"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/obra_cerca.glb" id="143_vhcu6"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/blanca_zona_fria.glb" id="144_6dfm1"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/cantina_naranja.glb" id="144_fn2wc"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/naranja_esquina_balcones.glb" id="145_7fxco"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/local_toldo_verde.glb" id="147_68s3x"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/centro_alianza.glb" id="148_ac5ay"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/amarilla_toldo_rojo.glb" id="148_sabgq"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/bufete_blanco.glb" id="149_jrbbt"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/mural_porton.glb" id="149_mfiof"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/amarilla_cuatro_vanos.glb" id="150_mbmml"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/torre_durazno.glb" id="150_w6a4d"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/primaria_mural.glb" id="151_msnrn"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/edificio_ventanales.glb" id="151_on2oi"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/departamentos_ladrillo.glb" id="152_h5d27"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/casona_crema_tres.glb" id="152_q8gnv"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/blanca_reja_negra.glb" id="153_oohfk"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/curvo_rosa.glb" id="153_x3cik"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/corral_portones.glb" id="154_ma5jm"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/puerta_alta.glb" id="154_u2fi8"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/amarilla_baja.glb" id="155_e2v6b"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/amarilla_postigos.glb" id="155_uo0i4"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/servicio_ayala.glb" id="156_ofs0q"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/blanca_gris_larga.glb" id="156_r43ri"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/porton_rojo_lamina.glb" id="157_1wsnt"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/salmon_gris.glb" id="157_hddks"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/balcon_tiendita.glb" id="158_we66t"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/ladrillo_arco_piedra.glb" id="158_y2o0v"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/cochera_tablones.glb" id="159_4ltk4"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/moderna_beige.glb" id="159_t8ivc"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/casona_laja_rosa.glb" id="160_8fag8"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/naranja_blanca_reja.glb" id="160_spxxn"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/mural_ave_fuego.glb" id="161_e1smm"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/ruina_enredadera.glb" id="161_pxewm"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/salmon_tejadillo.glb" id="162_40rdu"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/rosa_estetica.glb" id="162_i62w0"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/blanca_tres_portones.glb" id="163_tu3un"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/casona_tres_vanos.glb" id="164_dyoj2"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/blanca_puerta_cantera.glb" id="164_mbp2k"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/amarilla_escalonada.glb" id="165_2rs0c"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/crema_celosias.glb" id="165_auxxg"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/cervezas_esquina.glb" id="166_fm43h"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/amarilla_cuatro.glb" id="166_w1egn"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/turquesa_esquina.glb" id="167_87k7v"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/ladrillo_crema_privada.glb" id="168_c7beq"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/tapiada_crema.glb" id="169_o44sr"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/dos_barandales.glb" id="170_cpufc"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/materiales_esquina.glb" id="171_osr6d"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/verde_rosa_balcon.glb" id="178_lwpdp"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/abarrotes_chabela.glb" id="179_bppy5"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/ladrillo_esquina.glb" id="190_wdiay"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/crema_balcon_vidrio.glb" id="191_84ijw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/muro_del_hule.glb" id="192_eptsw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/eje_cavadas/blanca_volada_esquina.glb" id="192_r0ava"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/crema_reja_azul.glb" id="193_8fhti"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/torre_blanca.glb" id="194_07sog"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/porton_cafe_grande.glb" id="195_yuj4l"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/crema_esquina_cuauhtemoc.glb" id="196_3jcpk"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/verde_musgo.glb" id="196_wytnj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/verde_tres_pisos.glb" id="197_71yig"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/ladrillo_rosa.glb" id="197_wvueq"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/naranja_escalones.glb" id="198_1xsbh"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/crema_arbolada.glb" id="198_07qb5"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/ruina_portada.glb" id="199_g4387"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/tapiceria_lona.glb" id="199_vssbe"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/rosa_parteluces.glb" id="200_amfeu"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/agua_marina_chica.glb" id="200_drxea"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/piedra_herreria.glb" id="201_a0w2o"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/tienda_escalones.glb" id="201_evugh"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/arcos_san_jose.glb" id="201_kax2o"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/rojiza_porton_blanco.glb" id="202_0jueo"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/riva_palacio_3/piedra_larga.glb" id="202_8eb30"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/roja_terraza.glb" id="202_hr302"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/blanca_vidrios.glb" id="203_issm2"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/amarilla_porton_cafe.glb" id="203_m3jij"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/ladrillo_rojizo.glb" id="204_7r3i6"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/crema_persianas.glb" id="204_ccxle"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/porton_empresa.glb" id="205_4s3ke"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/amarilla_remetida.glb" id="205_n7o7f"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/ocre_rugosa.glb" id="206_cnxh7"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/rosa_mirador.glb" id="206_hiu5a"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/naranja_angosta.glb" id="207_odj5w"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/rosa_descarapelada.glb" id="207_qvy85"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/gris_ventana_azul.glb" id="208_gsheu"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/amarilla_celosia.glb" id="208_uo4tl"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/gris_balaustres.glb" id="209_0xbcf"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/vino_baja.glb" id="210_ykew1"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/boulevard_sur/azul_mostrador.glb" id="211_xklph"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/roja_barandal.glb" id="220_e60ur"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/azul_rey.glb" id="221_82d7h"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/azul_palida.glb" id="222_gen4x"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/porton_cafe.glb" id="223_yw8jy"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/chica_tapiada.glb" id="224_m34n6"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/amarilla_tres_puertas.glb" id="225_stt8b"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/porton_blanco_piedra.glb" id="226_jek5m"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/cochera_grua.glb" id="227_dkt7h"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/naranja_ventanas.glb" id="228_xibea"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/rosa_dos_pisos.glb" id="229_ng1or"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/rosa_baja.glb" id="230_bxxog"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/barda_taqueria.glb" id="231_nnueo"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/azul_marino.glb" id="232_jjego"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/mural_mujer.glb" id="233_folao"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/mural_flores.glb" id="234_85r8j"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/ladrillo_porton.glb" id="235_g5len"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/amarilla_mural.glb" id="236_s3r7g"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/amarilla_macetas.glb" id="237_hfmw1"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/cuauhtemoc/amarilla_terrazas.glb" id="238_gjmgf"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/tortilleria_telefonia.glb" id="248_e5ktu"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/cafe_redonda.glb" id="249_ayqua"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/gris_azul_porton.glb" id="250_skw5a"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/naranja_terracita.glb" id="251_onh06"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/crema_rejas_negras.glb" id="252_76x1a"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/tacos_toldo_rojo.glb" id="253_g0wnc"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/rosa_refrescos.glb" id="270_5tuxk"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/verde_oxido.glb" id="271_qyhk5"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/libreria_torres.glb" id="272_c23qs"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/azulejo_naranja.glb" id="273_3r31f"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/casona_crema_larga.glb" id="274_08l1y"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/blanca_aparador.glb" id="275_f3xkw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/crema_cocheras.glb" id="276_fnq6y"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/cafe_chica.glb" id="276_xdip1"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/rosa_balaustrada.glb" id="277_corkv"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/roja_toldillos.glb" id="277_d1yqg"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/crema_dos_arboles.glb" id="278_4td0f"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/solar_lamina_blanca.glb" id="278_s46sr"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/salmon_azul.glb" id="279_552of"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/crema_puerta_reja.glb" id="279_vddb1"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/roja_baja.glb" id="280_5efl2"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/verde_ventanal.glb" id="280_84icr"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/amarilla_puerta_azul.glb" id="281_smfjk"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/amarilla_terraza_esquina.glb" id="281_vjo65"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/lila_ruina.glb" id="282_bagom"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/gris_puerta_roja.glb" id="283_mflim"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/muro_grafiti.glb" id="284_8xfuk"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/beige_reja.glb" id="285_43dmw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/blanca_ruinosa.glb" id="286_owet2"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/barda_ladrillo_blanca.glb" id="287_rq3rw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/ladrillo_reja_rosa.glb" id="288_nqcvq"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/amarilla_tejas.glb" id="289_y32lu"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/verde_balcon_tendido.glb" id="290_8eq60"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/beige_chica.glb" id="291_c34pt"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/salmon_balaustre.glb" id="292_piu6a"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/piedra_cochera.glb" id="292_qqhqd"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/naranja_balcon.glb" id="293_phvot"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/gris_vino.glb" id="294_tytos"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/oscura_barandal.glb" id="295_a6ggj"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/seguros_cochera.glb" id="296_mq4yy"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/porton_girasoles.glb" id="297_48qvv"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/salmon_reja_pico.glb" id="298_a0w2o"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/abogados_esquina.glb" id="310_0jueo"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/amarilla_puertas_nogal.glb" id="311_m3jij"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/gris_celosia.glb" id="312_ccxle"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/cafe_dos_balcones.glb" id="313_n7o7f"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/local_vino.glb" id="314_cnxh7"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/crema_balcon_negro.glb" id="315_qvy85"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/porton_gris_patio.glb" id="316_gsheu"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/joyeria_cantera.glb" id="317_fnq6y"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/verde_esquina.glb" id="321_d1yqg"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/jardin_ladrillo.glb" id="322_s46sr"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/amarilla_tres_niveles.glb" id="323_552of"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/boutique_toros.glb" id="324_84icr"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/morada_arcos.glb" id="325_fsxsw"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/fruteria_blanca.glb" id="325_smfjk"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/descarapelada.glb" id="326_bagom"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/crema_ventana_forja.glb" id="326_fcwsk"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/fresco_blanca.glb" id="327_mflim"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/lima_porton_blanco.glb" id="327_shawi"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/zaragoza/casona_balcon_esquina.glb" id="328_8xfuk"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/gris_persiana.glb" id="328_uen84"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/adobe_larga.glb" id="329_xss70"]
+[ext_resource type="PackedScene" path="res://assets/models/streets/melgar_escobedo/blanca_rejas_cuadros.glb" id="330_rj6wi"]
+[ext_resource type="Script" path="res://world/lejana_fusionada.gd" id="lejana_gd"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_boulevard_ote_0.res" id="lej_block_cuestas_01_calle_boulevard_ote_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_boulevard_ote_1.res" id="lej_block_cuestas_01_calle_boulevard_ote_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_boulevard_ote_2.res" id="lej_block_cuestas_01_calle_boulevard_ote_2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_eje_cavadas_0.res" id="lej_block_cuestas_01_calle_eje_cavadas_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_eje_cavadas_1.res" id="lej_block_cuestas_01_calle_eje_cavadas_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_riva_palacio_3_0.res" id="lej_block_cuestas_01_calle_riva_palacio_3_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_riva_palacio_3_1.res" id="lej_block_cuestas_01_calle_riva_palacio_3_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_riva_palacio_3_2.res" id="lej_block_cuestas_01_calle_riva_palacio_3_2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_eje_cavadas_0.res" id="lej_block_cuestas_02_calle_eje_cavadas_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_eje_cavadas_1.res" id="lej_block_cuestas_02_calle_eje_cavadas_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_eje_cavadas_2.res" id="lej_block_cuestas_02_calle_eje_cavadas_2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_nicolas_bravo_ote_0.res" id="lej_block_cuestas_02_calle_nicolas_bravo_ote_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_nicolas_bravo_ote_1.res" id="lej_block_cuestas_02_calle_nicolas_bravo_ote_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_pedro_chavolla_ote_0.res" id="lej_block_cuestas_02_calle_pedro_chavolla_ote_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_pedro_chavolla_ote_1.res" id="lej_block_cuestas_02_calle_pedro_chavolla_ote_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_riva_palacio_ote_0.res" id="lej_block_cuestas_02_calle_riva_palacio_ote_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_riva_palacio_ote_1.res" id="lej_block_cuestas_02_calle_riva_palacio_ote_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_boulevard_sur_0.res" id="lej_block_cuestas_03_calle_boulevard_sur_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_boulevard_sur_1.res" id="lej_block_cuestas_03_calle_boulevard_sur_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_boulevard_sur_2.res" id="lej_block_cuestas_03_calle_boulevard_sur_2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_cuauhtemoc_0.res" id="lej_block_cuestas_03_calle_cuauhtemoc_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_cuauhtemoc_1.res" id="lej_block_cuestas_03_calle_cuauhtemoc_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_cuauhtemoc_2.res" id="lej_block_cuestas_03_calle_cuauhtemoc_2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_riva_palacio_3_0.res" id="lej_block_cuestas_03_calle_riva_palacio_3_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_riva_palacio_3_1.res" id="lej_block_cuestas_03_calle_riva_palacio_3_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_zaragoza_0.res" id="lej_block_cuestas_03_calle_zaragoza_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_zaragoza_1.res" id="lej_block_cuestas_03_calle_zaragoza_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_eje_cavadas_0.res" id="lej_block_cuestas_04_calle_eje_cavadas_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_eje_cavadas_1.res" id="lej_block_cuestas_04_calle_eje_cavadas_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_melgar_escobedo_0.res" id="lej_block_cuestas_04_calle_melgar_escobedo_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_melgar_escobedo_1.res" id="lej_block_cuestas_04_calle_melgar_escobedo_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_nicolas_bravo_ote_0.res" id="lej_block_cuestas_04_calle_nicolas_bravo_ote_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_riva_palacio_ote_0.res" id="lej_block_cuestas_04_calle_riva_palacio_ote_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_riva_palacio_ote_1.res" id="lej_block_cuestas_04_calle_riva_palacio_ote_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_cuauhtemoc_0.res" id="lej_block_cuestas_05_calle_cuauhtemoc_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_cuauhtemoc_1.res" id="lej_block_cuestas_05_calle_cuauhtemoc_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_cuauhtemoc_2.res" id="lej_block_cuestas_05_calle_cuauhtemoc_2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_cuauhtemoc_3.res" id="lej_block_cuestas_05_calle_cuauhtemoc_3"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_eje_cavadas_0.res" id="lej_block_cuestas_05_calle_eje_cavadas_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_eje_cavadas_1.res" id="lej_block_cuestas_05_calle_eje_cavadas_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_eje_cavadas_2.res" id="lej_block_cuestas_05_calle_eje_cavadas_2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_eje_cavadas_3.res" id="lej_block_cuestas_05_calle_eje_cavadas_3"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_riva_palacio_3_0.res" id="lej_block_cuestas_05_calle_riva_palacio_3_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_zaragoza_0.res" id="lej_block_cuestas_05_calle_zaragoza_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_eje_cavadas_0.res" id="lej_block_cuestas_06_calle_eje_cavadas_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_melgar_escobedo_0.res" id="lej_block_cuestas_06_calle_melgar_escobedo_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_melgar_escobedo_1.res" id="lej_block_cuestas_06_calle_melgar_escobedo_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_melgar_escobedo_2.res" id="lej_block_cuestas_06_calle_melgar_escobedo_2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_melgar_escobedo_3.res" id="lej_block_cuestas_06_calle_melgar_escobedo_3"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_nicolas_bravo_ote_0.res" id="lej_block_cuestas_06_calle_nicolas_bravo_ote_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_nicolas_bravo_ote_1.res" id="lej_block_cuestas_06_calle_nicolas_bravo_ote_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_07_calle_zaragoza_0.res" id="lej_block_cuestas_07_calle_zaragoza_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_07_calle_zaragoza_1.res" id="lej_block_cuestas_07_calle_zaragoza_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_08_calle_eje_cavadas_0.res" id="lej_block_cuestas_08_calle_eje_cavadas_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_08_calle_melgar_escobedo_0.res" id="lej_block_cuestas_08_calle_melgar_escobedo_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_08_calle_nicolas_bravo_ote_0.res" id="lej_block_cuestas_08_calle_nicolas_bravo_ote_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_08_calle_zaragoza_0.res" id="lej_block_cuestas_08_calle_zaragoza_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_09_calle_nicolas_bravo_ote_0.res" id="lej_block_cuestas_09_calle_nicolas_bravo_ote_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_09_calle_nicolas_bravo_ote_1.res" id="lej_block_cuestas_09_calle_nicolas_bravo_ote_1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_09_calle_zaragoza_0.res" id="lej_block_cuestas_09_calle_zaragoza_0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_cuestas_10_calle_zaragoza_0.res" id="lej_block_cuestas_10_calle_zaragoza_0"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/cuestas_arbolado_artroot_arbola_21_17_07qb5.tres" id="mm_07qb5"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/cuestas_arbolado_artroot_arbolb_21_17_drxea.tres" id="mm_drxea"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/cuestas_arbolado_artroot_arbolblejos_21_17_evugh.tres" id="mm_evugh"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/cuestas_arbolado_artroot_arbolalejos_21_17_vssbe.tres" id="mm_vssbe"]
+
+[node name="Zone02Cuestas" type="Node3D" unique_id=194581967]
+
+[node name="Suelo" type="Node3D" parent="." unique_id=2059664692]
+
+[node name="ArtRoot" type="Node3D" parent="Suelo" unique_id=1852054895]
+
+[node name="Asfalto_33" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1892854848]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("1_nbxsd")
+
+[node name="Asfalto_34" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1704590287]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("2_estal")
+
+[node name="Asfalto_42" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1384194603]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("3_p5xya")
+
+[node name="Asfalto_43" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=791586658]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("4_gj3lr")
+
+[node name="Asfalto_44" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1174795987]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("5_4i1nx")
+
+[node name="Asfalto_51" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1636521099]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("6_8axe3")
+
+[node name="Asfalto_52" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=177394961]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("7_yeouh")
+
+[node name="Asfalto_53" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1160282018]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("8_dj56u")
+
+[node name="Asfalto_54" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1730701560]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("9_hmmew")
+
+[node name="Asfalto_62" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=520431807]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("10_m2ayl")
+
+[node name="Asfalto_63" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=459337913]
+material_override = ExtResource("1_tugy2")
+cast_shadow = 0
+mesh = ExtResource("11_fpawp")
+
+[node name="Banquetas_33" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=624537135]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("12_xee3u")
+
+[node name="Banquetas_34" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1021962755]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("13_5e1rk")
+
+[node name="Banquetas_42" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1137926914]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("14_4hm7t")
+
+[node name="Banquetas_43" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=27264636]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("15_swhn1")
+
+[node name="Banquetas_44" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=44805102]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("16_6omx4")
+
+[node name="Banquetas_51" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1886434185]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("17_hcc01")
+
+[node name="Banquetas_52" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1391137371]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("18_xmanj")
+
+[node name="Banquetas_53" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=43007729]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("19_dlaoh")
+
+[node name="Banquetas_54" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1572432734]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("20_0anib")
+
+[node name="Banquetas_62" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1779935872]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("21_la6uu")
+
+[node name="Banquetas_63" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1915146803]
+material_override = ExtResource("13_gj3lr")
+cast_shadow = 0
+mesh = ExtResource("22_y4tae")
+
+[node name="Tierra_44" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1390595445]
+material_override = ExtResource("25_fpidk")
+cast_shadow = 0
+mesh = ExtResource("23_i4up5")
+
+[node name="Tierra_54" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=672705537]
+material_override = ExtResource("25_fpidk")
+cast_shadow = 0
+mesh = ExtResource("24_sadt5")
+
+[node name="Tierra_63" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=388040225]
+material_override = ExtResource("25_fpidk")
+cast_shadow = 0
+mesh = ExtResource("25_nunav")
+
+[node name="PinturaVial" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1757726984]
+material_override = ExtResource("pintura_vial")
+cast_shadow = 0
+visibility_range_end = 120.0
+mesh = ExtResource("26_xl0mt")
+
+[node name="Calle_nicolas_bravo_ote" type="Node3D" parent="Suelo/ArtRoot" unique_id=1684424478]
+
+[node name="Mobiliario" parent="Suelo/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1174811657 instance=ExtResource("29_rufnc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48.382, 12.147, 14.124)
+
+[node name="Calle_riva_palacio_ote" type="Node3D" parent="Suelo/ArtRoot" unique_id=408000604]
+
+[node name="Mobiliario" parent="Suelo/ArtRoot/Calle_riva_palacio_ote" unique_id=1221040305 instance=ExtResource("30_vjqit")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.401, 11.932, 58.801)
+
+[node name="Calle_pedro_chavolla_ote" type="Node3D" parent="Suelo/ArtRoot" unique_id=326898970]
+
+[node name="Mobiliario" parent="Suelo/ArtRoot/Calle_pedro_chavolla_ote" unique_id=1939200707 instance=ExtResource("31_wyhju")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.746, 9.294, -61.441)
+
+[node name="Calle_eje_cavadas" type="Node3D" parent="Suelo/ArtRoot" unique_id=1872270531]
+
+[node name="Mobiliario" parent="Suelo/ArtRoot/Calle_eje_cavadas" unique_id=639637077 instance=ExtResource("32_2grbr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 83.894, 9.076, -7.219)
+
+[node name="Calle_riva_palacio_3" type="Node3D" parent="Suelo/ArtRoot" unique_id=1008478465]
+
+[node name="Mobiliario" parent="Suelo/ArtRoot/Calle_riva_palacio_3" unique_id=2031150080 instance=ExtResource("33_jrbbt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 104.406, 8.413, -16.899)
+
+[node name="Calle_cuauhtemoc" type="Node3D" parent="Suelo/ArtRoot" unique_id=2119801218]
+
+[node name="Mobiliario" parent="Suelo/ArtRoot/Calle_cuauhtemoc" unique_id=2004898954 instance=ExtResource("34_bhwg6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153.039, 7.449, -25.138)
+
+[node name="Calle_zaragoza" type="Node3D" parent="Suelo/ArtRoot" unique_id=336003667]
+
+[node name="Mobiliario" parent="Suelo/ArtRoot/Calle_zaragoza" unique_id=2019375182 instance=ExtResource("35_df65j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 93.285, 12.343, 182.635)
+
+[node name="Calle_melgar_escobedo" type="Node3D" parent="Suelo/ArtRoot" unique_id=1368124970]
+
+[node name="Mobiliario" parent="Suelo/ArtRoot/Calle_melgar_escobedo" unique_id=1829910646 instance=ExtResource("36_48qvv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.52, 12.077, 98.887)
+
+[node name="Calle_boulevard_sur" type="Node3D" parent="Suelo/ArtRoot" unique_id=1829512393]
+
+[node name="Mobiliario" parent="Suelo/ArtRoot/Calle_boulevard_sur" unique_id=196392541 instance=ExtResource("38_fb2w1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 268.398, 6.452, 54.604)
+
+[node name="Calle_boulevard_ote" type="Node3D" parent="Suelo/ArtRoot" unique_id=1269297680]
+
+[node name="Mobiliario" parent="Suelo/ArtRoot/Calle_boulevard_ote" unique_id=275457524 instance=ExtResource("37_43dmw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 188.017, 5.702, -96.758)
+
+[node name="PastoSembrado" type="Node3D" parent="Suelo/ArtRoot" unique_id=2143365927]
+
+[node name="Tierra_44_3_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2056981358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 8.766374, -81)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("40_y1ey3")
+
+[node name="Tierra_44_4_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=798904606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 8.442312, -81)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("41_at6tq")
+
+[node name="Tierra_54_6_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1248735169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 6.8297997, -117)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("42_dm2ao")
+
+[node name="Tierra_54_7_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1390160110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135, 6.5951247, -117)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("43_asuwy")
+
+[node name="Tierra_54_8_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=719622866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153, 6.03145, -117)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("44_3pyv3")
+
+[node name="Tierra_54_9_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2019352808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171, 5.501785, -117)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("45_11ax3")
+
+[node name="Tierra_54_13_-3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1952088363]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 5.054796, -45)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("46_mdxmt")
+
+[node name="Tierra_54_12_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1629898716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 4.9564586, -63)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("47_ewfg6")
+
+[node name="Tierra_54_13_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1969338603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 4.777764, -63)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("48_xhoxe")
+
+[node name="Tierra_63_14_1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2020660373]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 5.9925585, 27)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("49_vsafd")
+
+[node name="Tierra_63_14_0" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1459612800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 5.9064965, 9)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("50_qtegk")
+
+[node name="Tierra_63_16_5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=518462659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 5.835355, 99)
+cast_shadow = 0
+gi_mode = 0
+visibility_range_end = 42.0
+visibility_range_end_margin = 4.0
+multimesh = ExtResource("51_bxcj7")
+
+[node name="ColisionCalles" type="StaticBody3D" parent="Suelo" unique_id=393511758]
+
+[node name="Asfalto_33" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1616279429]
+shape = ExtResource("27_p8atm")
+
+[node name="Asfalto_34" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1557262230]
+shape = ExtResource("28_edhnl")
+
+[node name="Asfalto_42" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1003157054]
+shape = ExtResource("29_miqr6")
+
+[node name="Asfalto_43" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=202328652]
+shape = ExtResource("30_pmtph")
+
+[node name="Asfalto_44" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=2139251070]
+shape = ExtResource("31_y38u3")
+
+[node name="Asfalto_51" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1282885975]
+shape = ExtResource("32_2i4e7")
+
+[node name="Asfalto_52" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1271744313]
+shape = ExtResource("33_my5dj")
+
+[node name="Asfalto_53" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=376424019]
+shape = ExtResource("34_efipp")
+
+[node name="Asfalto_54" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=26932670]
+shape = ExtResource("35_ovefj")
+
+[node name="Asfalto_62" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=7493367]
+shape = ExtResource("36_rufnc")
+
+[node name="Asfalto_63" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=2081521264]
+shape = ExtResource("37_jqalj")
+
+[node name="ColisionBanquetas" type="StaticBody3D" parent="Suelo" unique_id=413093790]
+
+[node name="Banquetas_33" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=322242488]
+shape = ExtResource("38_u52y6")
+
+[node name="Banquetas_34" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=509959303]
+shape = ExtResource("39_tuxsi")
+
+[node name="Banquetas_42" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1130929003]
+shape = ExtResource("40_8f3ek")
+
+[node name="Banquetas_43" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=803076960]
+shape = ExtResource("41_phpaw")
+
+[node name="Banquetas_44" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1919244214]
+shape = ExtResource("42_14mvi")
+
+[node name="Banquetas_51" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1113765180]
+shape = ExtResource("43_db61p")
+
+[node name="Banquetas_52" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=841491594]
+shape = ExtResource("44_t6y2m")
+
+[node name="Banquetas_53" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1110988130]
+shape = ExtResource("45_sfjst")
+
+[node name="Banquetas_54" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1101501124]
+shape = ExtResource("46_d7mv8")
+
+[node name="Banquetas_62" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1242542488]
+shape = ExtResource("47_6747v")
+
+[node name="Banquetas_63" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1282946117]
+shape = ExtResource("48_g43nd")
+
+[node name="ColisionTierra" type="StaticBody3D" parent="Suelo" unique_id=580936412]
+
+[node name="Tierra_44" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=271882696]
+shape = ExtResource("49_rsgqm")
+
+[node name="Tierra_54" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=585200346]
+shape = ExtResource("50_cvnfk")
+
+[node name="Tierra_63" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=939414142]
+shape = ExtResource("51_f1uqw")
+
+[node name="Manzanas" type="Node3D" parent="." unique_id=1155643588]
+
+[node name="Block_Cuestas_01" type="Node3D" parent="Manzanas" unique_id=1280565927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.824, 7.435, -67.38)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_Cuestas_01" unique_id=2046244616]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_01/ArtRoot" unique_id=85707512]
+mesh = ExtResource("52_wytki")
+
+[node name="Calle_eje_cavadas" type="Node3D" parent="Manzanas/Block_Cuestas_01/ArtRoot" unique_id=1922526468]
+
+[node name="FarmaciaRosada" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=606923431 instance=ExtResource("60_oayam")]
+transform = Transform3D(-0.3085932, 0, 0.9511941, 0, 1, 0, -0.9511941, 0, -0.3085932, -54.418007, 1.2009997, 0.29899597)
+
+[node name="NovedadesAmarilla" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=1484214560 instance=ExtResource("61_rcwi3")]
+transform = Transform3D(-0.3085932, 0, 0.9511941, 0, 1, 0, -0.9511941, 0, -0.3085932, -53.313004, 1.2210002, 3.7039986)
+
+[node name="BlancaTresBalcones" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=2014660021 instance=ExtResource("62_mkijq")]
+transform = Transform3D(-0.3085932, 0, 0.9511941, 0, 1, 0, -0.9511941, 0, -0.3085932, -51.83201, 1.2470002, 8.269997)
+
+[node name="AbarrotesRoja" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=551221902 instance=ExtResource("63_bc1qb")]
+transform = Transform3D(-0.3085932, 0, 0.9511941, 0, 1, 0, -0.9511941, 0, -0.3085932, -49.980003, 1.2780004, 13.976997)
+
+[node name="AutoLavado" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=1138950780 instance=ExtResource("64_tey6n")]
+transform = Transform3D(-0.3085932, 0, 0.9511941, 0, 1, 0, -0.9511941, 0, -0.3085932, -48.005005, 1.3080001, 20.064999)
+
+[node name="ChilaqueriaBlanca" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=479511359 instance=ExtResource("65_wwfhj")]
+transform = Transform3D(-0.3085932, 0, 0.9511941, 0, 1, 0, -0.9511941, 0, -0.3085932, -45.907005, 1.3329997, 26.532997)
+
+[node name="AzulejoNegro" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=413570524 instance=ExtResource("66_cnv7k")]
+transform = Transform3D(-0.3085932, 0, 0.9511941, 0, 1, 0, -0.9511941, 0, -0.3085932, -44.672005, 1.3449998, 30.337997)
+
+[node name="PiedraVieja" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=1556011468 instance=ExtResource("67_n3cqr")]
+transform = Transform3D(-0.3085932, 0, 0.9511941, 0, 1, 0, -0.9511941, 0, -0.3085932, -43.006004, 1.3569999, 35.474)
+
+[node name="TallerLadrillo" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=769729425 instance=ExtResource("68_78pi6")]
+transform = Transform3D(-0.3085932, 0, 0.9511941, 0, 1, 0, -0.9511941, 0, -0.3085932, -41.463005, 1.3630004, 40.229996)
+
+[node name="RosaCantina" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=1580357786 instance=ExtResource("69_nm0fg")]
+transform = Transform3D(-0.3085932, 0, 0.9511941, 0, 1, 0, -0.9511941, 0, -0.3085932, -40.352005, 1.3639998, 43.654)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=1703842314]
+visibility_range_begin = 66.9
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_01_calle_eje_cavadas_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("FarmaciaRosada", "NovedadesAmarilla", "BlancaTresBalcones", "AbarrotesRoja", "AutoLavado", "ChilaqueriaBlanca", "AzulejoNegro")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas" unique_id=1532821937]
+visibility_range_begin = 56.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_01_calle_eje_cavadas_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("PiedraVieja", "TallerLadrillo", "RosaCantina")
+
+[node name="Calle_riva_palacio_3" type="Node3D" parent="Manzanas/Block_Cuestas_01/ArtRoot" unique_id=1428350455]
+
+[node name="JardinMalla" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=1004747595 instance=ExtResource("71_w6a4d")]
+transform = Transform3D(-0.8361596, 0, -0.5484862, 0, 1, 0, 0.5484862, 0, -0.8361596, -24.418007, 0.97800016, 50.480995)
+
+[node name="BeigeArcos" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=1297961589 instance=ExtResource("72_on2oi")]
+transform = Transform3D(-0.8361596, 0, -0.5484862, 0, 1, 0, 0.5484862, 0, -0.8361596, -20.923004, 0.8720002, 48.187996)
+
+[node name="SolarSeco" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=968834919 instance=ExtResource("73_q8gnv")]
+transform = Transform3D(-0.8361596, 0, -0.5484862, 0, 1, 0, 0.5484862, 0, -0.8361596, -14.066002, 0.6770005, 43.690998)
+
+[node name="NaranjaMosaico" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=628439797 instance=ExtResource("74_x3cik")]
+transform = Transform3D(-0.8361596, 0, -0.5484862, 0, 1, 0, 0.5484862, 0, -0.8361596, -8.882004, 0.5409999, 40.289997)
+
+[node name="NaranjaCurva" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=470173088 instance=ExtResource("75_u2fi8")]
+transform = Transform3D(-0.8361596, 0, -0.5484862, 0, 1, 0, 0.5484862, 0, -0.8361596, -1.8580017, 0.37400007, 35.683)
+
+[node name="PuertasVerdes" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=1246779735 instance=ExtResource("76_e2v6b")]
+transform = Transform3D(-0.8361596, 0, -0.5484862, 0, 1, 0, 0.5484862, 0, -0.8361596, 4.8309937, 0.22800016, 31.294998)
+
+[node name="PorticoBlanco" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=804323031 instance=ExtResource("77_r43ri")]
+transform = Transform3D(-0.77850074, 0, -0.62764364, 0, 1, 0, 0.62764364, 0, -0.77850074, 12.748001, 0.06699991, 26.059998)
+
+[node name="CremaLarga" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=164047224 instance=ExtResource("78_hddks")]
+transform = Transform3D(-0.77850074, 0, -0.62764364, 0, 1, 0, 0.62764364, 0, -0.77850074, 15.278992, 0.013000011, 24.019997)
+
+[node name="AmarillaPorton" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=782071054 instance=ExtResource("79_we66t")]
+transform = Transform3D(-0.77850074, 0, -0.62764364, 0, 1, 0, 0.62764364, 0, -0.77850074, 25.554993, -0.2119999, 15.735996)
+
+[node name="VerdeLima" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=783814781 instance=ExtResource("80_4ltk4")]
+transform = Transform3D(-0.77850074, 0, -0.62764364, 0, 1, 0, 0.62764364, 0, -0.77850074, 29.602997, -0.30900002, 12.471996)
+
+[node name="ObraLadrillo" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=1455301973 instance=ExtResource("81_8fag8")]
+transform = Transform3D(-0.77850074, 0, -0.62764364, 0, 1, 0, 0.62764364, 0, -0.77850074, 34.58499, -0.43900013, 8.454998)
+
+[node name="AdobePuertaAgua" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=958684287 instance=ExtResource("82_pxewm")]
+transform = Transform3D(-0.77850074, 0, -0.62764364, 0, 1, 0, 0.62764364, 0, -0.77850074, 40.502, -0.61100006, 3.6849976)
+
+[node name="RojaCochera" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=1269485848 instance=ExtResource("83_40rdu")]
+transform = Transform3D(-0.77850074, 0, -0.62764364, 0, 1, 0, 0.62764364, 0, -0.77850074, 45.17299, -0.7620001, -0.08100128)
+
+[node name="RojaTejado" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=1484188401 instance=ExtResource("84_tu3un")]
+transform = Transform3D(-0.77850074, 0, -0.62764364, 0, 1, 0, 0.62764364, 0, -0.77850074, 52.957993, -1.0489998, -6.3570023)
+
+[node name="BlancaPizarra" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=639631039 instance=ExtResource("85_dyoj2")]
+transform = Transform3D(-0.77850074, 0, -0.62764364, 0, 1, 0, 0.62764364, 0, -0.77850074, 58.64099, -1.2870002, -10.939003)
+
+[node name="AgroEsquina" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=779111951 instance=ExtResource("86_2rs0c")]
+transform = Transform3D(-0.77850074, 0, -0.62764364, 0, 1, 0, 0.62764364, 0, -0.77850074, 62.767, -1.473, -14.266006)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=1140697138]
+visibility_range_begin = 67.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_01_calle_riva_palacio_3_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("JardinMalla", "BeigeArcos", "SolarSeco", "NaranjaMosaico", "NaranjaCurva", "PuertasVerdes")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=555143270]
+visibility_range_begin = 66.7
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_01_calle_riva_palacio_3_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("PorticoBlanco", "CremaLarga", "AmarillaPorton", "VerdeLima", "ObraLadrillo", "AdobePuertaAgua")
+
+[node name="Lejanas_2" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3" unique_id=1021790949]
+visibility_range_begin = 60.0
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_01_calle_riva_palacio_3_2")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("RojaCochera", "RojaTejado", "BlancaPizarra", "AgroEsquina")
+
+[node name="Calle_boulevard_ote" type="Node3D" parent="Manzanas/Block_Cuestas_01/ArtRoot" unique_id=887812623]
+
+[node name="CosturaMaquinas" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=2105336001 instance=ExtResource("91_owet2")]
+transform = Transform3D(0.90811765, 0, -0.41871515, 0, 1, 0, 0.41871515, 0, 0.90811765, 59.192993, -1.7329998, -29.378006)
+
+[node name="BlancaBalconArco" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=108882789 instance=ExtResource("92_rq3rw")]
+transform = Transform3D(0.90811765, 0, -0.41871515, 0, 1, 0, 0.41871515, 0, 0.90811765, 54.489, -1.6599998, -31.547005)
+
+[node name="VeterinariaAzul" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=1782971271 instance=ExtResource("93_nqcvq")]
+transform = Transform3D(0.9486835, 0, -0.31622723, 0, 1, 0, 0.31622723, 0, 0.9486835, 49.75699, -1.5949998, -33.726006)
+
+[node name="NaranjaPuertaHierro" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=2120318720 instance=ExtResource("94_y32lu")]
+transform = Transform3D(0.9486835, 0, -0.31622723, 0, 1, 0, 0.31622723, 0, 0.9486835, 44.462997, -1.513, -35.491005)
+
+[node name="FloreriaMorada" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=934456216 instance=ExtResource("95_8eq60")]
+transform = Transform3D(0.9789223, 0, -0.20423287, 0, 1, 0, 0.20423287, 0, 0.9789223, 41.65599, -1.4709997, -36.424004)
+
+[node name="PizarraVentanal" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=183872438 instance=ExtResource("96_c34pt")]
+transform = Transform3D(0.9789223, 0, -0.20423287, 0, 1, 0, 0.20423287, 0, 0.9789223, 36.586, -1.3839998, -37.482002)
+
+[node name="AmarillaCelulares" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=749205474 instance=ExtResource("97_piu6a")]
+transform = Transform3D(0.9993717, 0, -0.035442576, 0, 1, 0, 0.035442576, 0, 0.9993717, 27.755997, -1.2410002, -39.321)
+
+[node name="ObraBlockGris" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=1877680228 instance=ExtResource("98_fsxsw")]
+transform = Transform3D(0.9993717, 0, -0.035442576, 0, 1, 0, 0.035442576, 0, 0.9993717, 20.580994, -1.0970001, -39.575005)
+
+[node name="LadrilloEncalado" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=1196467745 instance=ExtResource("99_fcwsk")]
+transform = Transform3D(0.98287183, 0, 0.18429056, 0, 1, 0, -0.18429056, 0, 0.98287183, 13.655991, -0.9579997, -39.816)
+
+[node name="AmarillaPuertita" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=1128693466 instance=ExtResource("100_shawi")]
+transform = Transform3D(0.98287183, 0, 0.18429056, 0, 1, 0, -0.18429056, 0, 0.98287183, 7.1889954, -0.7950001, -38.604004)
+
+[node name="AgropecuariaFranjas" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=1931385535 instance=ExtResource("101_uen84")]
+transform = Transform3D(0.9510934, 0, 0.30890357, 0, 1, 0, -0.30890357, 0, 0.9510934, 2.4570007, -0.6739998, -37.714005)
+
+[node name="LocalVerdeChico" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=647850332 instance=ExtResource("102_xss70")]
+transform = Transform3D(0.8296756, 0, 0.55824584, 0, 1, 0, -0.55824584, 0, 0.8296756, -9.241005, -0.34299994, -33.909004)
+
+[node name="MostazaRejilla" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=956969777 instance=ExtResource("103_rj6wi")]
+transform = Transform3D(0.8296756, 0, 0.55824584, 0, 1, 0, -0.55824584, 0, 0.8296756, -13.870003, -0.18300009, -30.794006)
+
+[node name="ZapateriaRoja" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=1287541357 instance=ExtResource("104_j8cnu")]
+transform = Transform3D(0.8296756, 0, 0.55824584, 0, 1, 0, -0.55824584, 0, 0.8296756, -24.158005, 0.1670003, -23.872002)
+
+[node name="FruteriaAzul" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=27674613 instance=ExtResource("105_6t1rr")]
+transform = Transform3D(0.8296756, 0, 0.55824584, 0, 1, 0, -0.55824584, 0, 0.8296756, -28.970009, 0.32800007, -20.634003)
+
+[node name="DulceriaToldos" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=101494731 instance=ExtResource("106_6wc0o")]
+transform = Transform3D(0.8296756, 0, 0.55824584, 0, 1, 0, -0.55824584, 0, 0.8296756, -34.612007, 0.51499987, -16.838005)
+
+[node name="BeigeCeldas" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=2023787591 instance=ExtResource("107_624k7")]
+transform = Transform3D(0.8296756, 0, 0.55824584, 0, 1, 0, -0.55824584, 0, 0.8296756, -41.083008, 0.72699976, -12.483002)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=1819863846]
+visibility_range_begin = 67.0
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_01_calle_boulevard_ote_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("CosturaMaquinas", "BlancaBalconArco", "VeterinariaAzul", "NaranjaPuertaHierro", "FloreriaMorada", "PizarraVentanal", "AmarillaCelulares", "ObraBlockGris")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=1257080507]
+visibility_range_begin = 67.1
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_01_calle_boulevard_ote_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("LadrilloEncalado", "AmarillaPuertita", "AgropecuariaFranjas", "LocalVerdeChico", "MostazaRejilla", "ZapateriaRoja")
+
+[node name="Lejanas_2" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote" unique_id=1736939967]
+visibility_range_begin = 55.0
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_01_calle_boulevard_ote_2")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("FruteriaAzul", "DulceriaToldos", "BeigeCeldas")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_Cuestas_01" unique_id=1743962459]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_Cuestas_01/Collision" unique_id=1383473958]
+shape = ExtResource("54_71yhl")
+
+[node name="Block_Cuestas_02" type="Node3D" parent="Manzanas" unique_id=526276313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.806, 10.667, -1.305)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_Cuestas_02" unique_id=1723069251]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_02/ArtRoot" unique_id=2124007076]
+mesh = ExtResource("55_cnrap")
+
+[node name="Calle_nicolas_bravo_ote" type="Node3D" parent="Manzanas/Block_Cuestas_02/ArtRoot" unique_id=1056548034]
+
+[node name="DentalEsquina" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote" unique_id=719596990 instance=ExtResource("60_jqalj")]
+transform = Transform3D(-0.6002659, 0, 0.79980046, 0, 1, 0, -0.79980046, 0, -0.6002659, -69.188, 1.4800005, 15.429)
+
+[node name="EmpenoBarberia" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1848933243 instance=ExtResource("61_u52y6")]
+transform = Transform3D(-0.6002659, 0, 0.79980046, 0, 1, 0, -0.79980046, 0, -0.6002659, -67.165, 1.519, 18.124)
+
+[node name="CasonaBalconLabrado" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1208412754 instance=ExtResource("62_tuxsi")]
+transform = Transform3D(-0.6002659, 0, 0.79980046, 0, 1, 0, -0.79980046, 0, -0.6002659, -61.162, 1.6149998, 26.122)
+
+[node name="CasaPuertaLabrada" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1209529742 instance=ExtResource("63_8f3ek")]
+transform = Transform3D(-0.6002659, 0, 0.79980046, 0, 1, 0, -0.79980046, 0, -0.6002659, -55.52, 1.6690006, 33.64)
+
+[node name="RojaDescarapelada" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote" unique_id=132036186 instance=ExtResource("64_phpaw")]
+transform = Transform3D(-0.6002659, 0, 0.79980046, 0, 1, 0, -0.79980046, 0, -0.6002659, -50.478, 1.6940002, 40.359)
+
+[node name="LocalRotulo" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1509120879 instance=ExtResource("65_14mvi")]
+transform = Transform3D(-0.6002659, 0, 0.79980046, 0, 1, 0, -0.79980046, 0, -0.6002659, -45.676003, 1.698, 46.757)
+
+[node name="CementoPuertaBlanca" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote" unique_id=834848508 instance=ExtResource("66_db61p")]
+transform = Transform3D(-0.6002659, 0, 0.79980046, 0, 1, 0, -0.79980046, 0, -0.6002659, -42.794, 1.6929998, 50.596)
+
+[node name="DeportesEspejo" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote" unique_id=986788623 instance=ExtResource("67_t6y2m")]
+transform = Transform3D(-0.6002659, 0, 0.79980046, 0, 1, 0, -0.79980046, 0, -0.6002659, -39.433, 1.6830006, 55.075)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1849904758]
+visibility_range_begin = 66.3
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_02_calle_nicolas_bravo_ote_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("DentalEsquina", "EmpenoBarberia", "CasonaBalconLabrado", "CasaPuertaLabrada", "RojaDescarapelada")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1840031729]
+visibility_range_begin = 59.5
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_02_calle_nicolas_bravo_ote_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("LocalRotulo", "CementoPuertaBlanca", "DeportesEspejo")
+
+[node name="Calle_riva_palacio_ote" type="Node3D" parent="Manzanas/Block_Cuestas_02/ArtRoot" unique_id=605214642]
+
+[node name="RosaPalida" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=1100576198 instance=ExtResource("69_atcm4")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, -19.404999, 1.2650003, 60.106)
+
+[node name="VerdeTejasAzules" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=1239179874 instance=ExtResource("70_w2k0q")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, -16.685, 1.1690006, 58.067)
+
+[node name="CoralCantera" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=1165017124 instance=ExtResource("71_p4cx1")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, -11.403999, 0.9850006, 54.108)
+
+[node name="CocheraAbierta" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=1488493877 instance=ExtResource("72_4pn5e")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, -1.0030003, 0.6339998, 46.31)
+
+[node name="AzulBarandal" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=58593643 instance=ExtResource("73_moooj")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 4.278, 0.46100044, 42.351)
+
+[node name="OcrePorton" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=1441033784 instance=ExtResource("74_qh6qw")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 7.719, 0.34800053, 39.771)
+
+[node name="PasoPatio" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=134717441 instance=ExtResource("75_jvg8k")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 11.319, 0.23200035, 37.072)
+
+[node name="VerdeCocheras" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=814244618 instance=ExtResource("76_ee1hh")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 16.599998, 0.06099987, 33.113)
+
+[node name="BlancaAzulVieja" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=601864198 instance=ExtResource("77_vjkdn")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 21.240002, -0.09000015, 29.634)
+
+[node name="GrisJardinera" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=1467346010 instance=ExtResource("78_r1qv0")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 24.281002, -0.18999958, 27.354)
+
+[node name="NaranjaPorton" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=419642852 instance=ExtResource("79_bx7c2")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 30.522, -0.39799976, 22.675001)
+
+[node name="RosaBelleza" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=703422756 instance=ExtResource("80_wyhju")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 33.242, -0.48999977, 20.636)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=1035501209]
+visibility_range_begin = 67.2
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_02_calle_riva_palacio_ote_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("RosaPalida", "VerdeTejasAzules", "CoralCantera", "CocheraAbierta", "AzulBarandal", "OcrePorton", "PasoPatio")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote" unique_id=77586673]
+visibility_range_begin = 59.4
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_02_calle_riva_palacio_ote_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("VerdeCocheras", "BlancaAzulVieja", "GrisJardinera", "NaranjaPorton", "RosaBelleza")
+
+[node name="Calle_pedro_chavolla_ote" type="Node3D" parent="Manzanas/Block_Cuestas_02/ArtRoot" unique_id=225890300]
+
+[node name="CasonaLabrada" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=1053558805 instance=ExtResource("82_volf5")]
+transform = Transform3D(0.78474605, 0, 0.61981744, 0, 1, 0, -0.61981744, 0, 0.78474605, 19.939999, -1.3730001, -60.136)
+
+[node name="FotoEstudio" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=784719916 instance=ExtResource("83_3ausf")]
+transform = Transform3D(0.78474605, 0, 0.61981744, 0, 1, 0, -0.61981744, 0, 0.78474605, 13.348, -1.2209997, -54.929)
+
+[node name="CooperativaLerma" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=611741640 instance=ExtResource("84_7k7ej")]
+transform = Transform3D(0.78474605, 0, 0.61981744, 0, 1, 0, -0.61981744, 0, 0.78474605, 7.698, -1.0939999, -50.466)
+
+[node name="EstacionamientoNaranja" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=5788441 instance=ExtResource("85_qbwrn")]
+transform = Transform3D(0.78474605, 0, 0.61981744, 0, 1, 0, -0.61981744, 0, 0.78474605, -2.9750004, -0.8540001, -42.037)
+
+[node name="BancoBajioLerma" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=389902420 instance=ExtResource("86_836je")]
+transform = Transform3D(0.78474605, 0, 0.61981744, 0, 1, 0, -0.61981744, 0, 0.78474605, -12.392, -0.6289997, -34.599)
+
+[node name="FarmaciaCasonaCantera" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=275831025 instance=ExtResource("87_tree8")]
+transform = Transform3D(0.78474605, 0, 0.61981744, 0, 1, 0, -0.61981744, 0, 0.78474605, -20.082, -0.42999935, -28.525)
+
+[node name="LocalAzulBlanco" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=428804525 instance=ExtResource("88_uvjey")]
+transform = Transform3D(0.7966886, 0, 0.60439, 0, 1, 0, -0.60439, 0, 0.7966886, -37.304, 0.09200001, -14.941999)
+
+[node name="CasonaBalconCorrido" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=2076535486 instance=ExtResource("89_uyopn")]
+transform = Transform3D(0.7966886, 0, 0.60439, 0, 1, 0, -0.60439, 0, 0.7966886, -39.573997, 0.16699982, -13.219)
+
+[node name="PasajeTopacio" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=828132169 instance=ExtResource("90_2mya8")]
+transform = Transform3D(0.7966886, 0, 0.60439, 0, 1, 0, -0.60439, 0, 0.7966886, -48.497, 0.48099995, -6.4500003)
+
+[node name="BancoRojo" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=865810860 instance=ExtResource("91_n5brj")]
+transform = Transform3D(0.7966886, 0, 0.60439, 0, 1, 0, -0.60439, 0, 0.7966886, -51.684, 0.6000004, -4.033)
+
+[node name="CasaToldoRayas" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=1769000678 instance=ExtResource("92_y08ws")]
+transform = Transform3D(0.7966886, 0, 0.60439, 0, 1, 0, -0.60439, 0, 0.7966886, -58.695, 0.8710003, 1.2859999)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=939668271]
+visibility_range_begin = 68.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_02_calle_pedro_chavolla_ote_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("CasonaLabrada", "FotoEstudio", "CooperativaLerma", "EstacionamientoNaranja", "BancoBajioLerma")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote" unique_id=896796560]
+visibility_range_begin = 67.1
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_02_calle_pedro_chavolla_ote_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("FarmaciaCasonaCantera", "LocalAzulBlanco", "CasonaBalconCorrido", "PasajeTopacio", "BancoRojo")
+
+[node name="Calle_eje_cavadas" type="Node3D" parent="Manzanas/Block_Cuestas_02/ArtRoot" unique_id=1937765609]
+
+[node name="ViejaEsquinaMural" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=412946800 instance=ExtResource("104_6ohit")]
+transform = Transform3D(0.3078156, 0, -0.95144606, 0, 1, 0, 0.95144606, 0, 0.3078156, 63.087997, -1.5909996, -5.914)
+
+[node name="BardaPintas" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=1839077855 instance=ExtResource("105_bbohr")]
+transform = Transform3D(0.3078156, 0, -0.95144606, 0, 1, 0, 0.95144606, 0, 0.3078156, 61.001, -1.5839996, -12.365)
+
+[node name="PortonOxidado" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=979039185 instance=ExtResource("106_3gv2j")]
+transform = Transform3D(0.3078156, 0, -0.95144606, 0, 1, 0, 0.95144606, 0, 0.3078156, 58.015, -1.5879993, -21.594)
+
+[node name="LaboratorioAzul" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=732394830 instance=ExtResource("107_hswqr")]
+transform = Transform3D(0.3078156, 0, -0.95144606, 0, 1, 0, 0.95144606, 0, 0.3078156, 56.137, -1.599, -27.397999)
+
+[node name="SolarDemolido" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=1700287581 instance=ExtResource("108_kxhwg")]
+transform = Transform3D(0.3078156, 0, -0.95144606, 0, 1, 0, 0.95144606, 0, 0.3078156, 53.059, -1.6350002, -36.912)
+
+[node name="AgroquimicosEsquina" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=2009917193 instance=ExtResource("109_3uc8q")]
+transform = Transform3D(0.3078156, 0, -0.95144606, 0, 1, 0, 0.95144606, 0, 0.3078156, 47.703003, -1.7340002, -53.467)
+
+[node name="RestauranteDelta" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=2074289905 instance=ExtResource("110_hwjty")]
+transform = Transform3D(0.99855095, 0, 0.053813994, 0, 1, 0, -0.053813994, 0, 0.99855095, 33.086, -1.5970001, -63.263)
+
+[node name="GrisCeldas" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=2025323946 instance=ExtResource("111_su7m8")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 40.939, -0.75699997, 14.865001)
+
+[node name="CremaDosPisos" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=1543133758 instance=ExtResource("112_q4r5o")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 46.684, -0.9619999, 10.558001)
+
+[node name="OcrePortonChico" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=1016707461 instance=ExtResource("113_lf07u")]
+transform = Transform3D(-0.8001131, 0, -0.59984916, 0, 1, 0, 0.59984916, 0, -0.8001131, 50.525, -1.0999994, 7.679)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=1406393788]
+visibility_range_begin = 68.1
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_02_calle_eje_cavadas_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("ViejaEsquinaMural", "BardaPintas", "PortonOxidado", "LaboratorioAzul", "SolarDemolido")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=597453075]
+visibility_range_begin = 54.3
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_02_calle_eje_cavadas_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("AgroquimicosEsquina", "RestauranteDelta")
+
+[node name="Lejanas_2" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas" unique_id=128655244]
+visibility_range_begin = 54.7
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_02_calle_eje_cavadas_2")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("GrisCeldas", "CremaDosPisos", "OcrePortonChico")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_Cuestas_02" unique_id=1381472968]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_Cuestas_02/Collision" unique_id=1222386726]
+shape = ExtResource("57_atcm4")
+
+[node name="Block_Cuestas_03" type="Node3D" parent="Manzanas" unique_id=1076944884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 208.356, 7.17, 14.56)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_Cuestas_03" unique_id=666569548]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot" unique_id=1255330717]
+mesh = ExtResource("58_w2k0q")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot" unique_id=790198392]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("59_p4cx1")
+
+[node name="Calle_riva_palacio_3" type="Node3D" parent="Manzanas/Block_Cuestas_03/ArtRoot" unique_id=1280301203]
+
+[node name="DentalBlancaRoja" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=1397416602 instance=ExtResource("134_fm43h")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -3.5720062, -1.5770001, -94.447)
+
+[node name="VerdeSeguros" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=303450462 instance=ExtResource("135_lwpdp")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -6.9909973, -1.401, -91.71)
+
+[node name="AdobeBaja" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=724243907 instance=ExtResource("136_bppy5")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -11.3619995, -1.185, -88.209)
+
+[node name="BlancaVentanaOcre" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=2126610005 instance=ExtResource("137_wdiay")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -14.016006, -1.0609999, -86.084)
+
+[node name="EncaladaRota" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=685292855 instance=ExtResource("138_84ijw")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -22.290009, -0.71000004, -79.459)
+
+[node name="CremaTerraza" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=1594885209 instance=ExtResource("139_r0ava")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -25.568008, -0.5869999, -76.833)
+
+[node name="DoradaVolutas" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=973138270 instance=ExtResource("140_y0wj4")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -29.940002, -0.43599987, -73.333)
+
+[node name="MentaBarandal" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=1420597528 instance=ExtResource("141_gx7um")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -34.155, -0.3039999, -69.958)
+
+[node name="PiedraTejadillo" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=671572328 instance=ExtResource("142_bwcrs")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -38.526, -0.18100023, -66.457)
+
+[node name="ObraCerca" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=826293259 instance=ExtResource("143_vhcu6")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -42.740997, -0.075000286, -63.082)
+
+[node name="BlancaZonaFria" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=1004584150 instance=ExtResource("144_6dfm1")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -46.332, 0.0089998245, -60.207)
+
+[node name="NaranjaEsquinaBalcones" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=1610878231 instance=ExtResource("145_7fxco")]
+transform = Transform3D(0.78058195, 0, 0.6250534, 0, 1, 0, -0.6250534, 0, 0.78058195, -50.703003, 0.10199976, -56.707)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=1291828402]
+visibility_range_begin = 66.9
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_03_calle_riva_palacio_3_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("DentalBlancaRoja", "VerdeSeguros", "AdobeBaja", "BlancaVentanaOcre", "EncaladaRota", "CremaTerraza", "DoradaVolutas")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3" unique_id=1450768507]
+visibility_range_begin = 62.2
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_03_calle_riva_palacio_3_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("MentaBarandal", "PiedraTejadillo", "ObraCerca", "BlancaZonaFria", "NaranjaEsquinaBalcones")
+
+[node name="Calle_cuauhtemoc" type="Node3D" parent="Manzanas/Block_Cuestas_03/ArtRoot" unique_id=343498183]
+
+[node name="LocalToldoVerde" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1786985787 instance=ExtResource("147_68s3x")]
+transform = Transform3D(-0.3146935, 0, 0.94919336, 0, 1, 0, -0.94919336, 0, -0.3146935, -55.317, 0.2789998, -39.698)
+
+[node name="CentroAlianza" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1285215264 instance=ExtResource("148_ac5ay")]
+transform = Transform3D(-0.3146935, 0, 0.94919336, 0, 1, 0, -0.94919336, 0, -0.3146935, -53.593002, 0.283, -34.497)
+
+[node name="MuralPorton" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1047406560 instance=ExtResource("149_mfiof")]
+transform = Transform3D(-0.3146935, 0, 0.94919336, 0, 1, 0, -0.94919336, 0, -0.3146935, -50.761, 0.2880001, -25.954)
+
+[node name="AmarillaCuatroVanos" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=402283390 instance=ExtResource("150_mbmml")]
+transform = Transform3D(-0.3146935, 0, 0.94919336, 0, 1, 0, -0.94919336, 0, -0.3146935, -47.92801, 0.29699993, -17.411001)
+
+[node name="PrimariaMural" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1388956366 instance=ExtResource("151_msnrn")]
+transform = Transform3D(-0.3146935, 0, 0.94919336, 0, 1, 0, -0.94919336, 0, -0.3146935, -44.938995, 0.31599998, -8.394001)
+
+[node name="DepartamentosLadrillo" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1361332231 instance=ExtResource("152_h5d27")]
+transform = Transform3D(-0.3146935, 0, 0.94919336, 0, 1, 0, -0.94919336, 0, -0.3146935, -39.904007, 0.38600016, 6.793)
+
+[node name="BlancaRejaNegra" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=913082425 instance=ExtResource("153_oohfk")]
+transform = Transform3D(-0.3146935, 0, 0.94919336, 0, 1, 0, -0.94919336, 0, -0.3146935, -34.397003, 0.5289998, 23.404)
+
+[node name="CorralPortones" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1649208284 instance=ExtResource("154_ma5jm")]
+transform = Transform3D(-0.3146935, 0, 0.94919336, 0, 1, 0, -0.94919336, 0, -0.3146935, -32.194, 0.6040001, 30.048)
+
+[node name="AmarillaPostigos" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1507756948 instance=ExtResource("155_uo0i4")]
+transform = Transform3D(-0.33920687, 0, 0.9407118, 0, 1, 0, -0.9407118, 0, -0.33920687, -27.339005, 0.79400015, 44.687)
+
+[node name="ServicioAyala" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1179217734 instance=ExtResource("156_ofs0q")]
+transform = Transform3D(-0.33920687, 0, 0.9407118, 0, 1, 0, -0.9407118, 0, -0.33920687, -25.727997, 0.85499954, 49.155)
+
+[node name="PortonRojoLamina" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=2067956242 instance=ExtResource("157_1wsnt")]
+transform = Transform3D(-0.33920687, 0, 0.9407118, 0, 1, 0, -0.9407118, 0, -0.33920687, -23.76001, 0.9289999, 54.611996)
+
+[node name="LadrilloArcoPiedra" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=420159492 instance=ExtResource("158_y2o0v")]
+transform = Transform3D(-0.33920687, 0, 0.9407118, 0, 1, 0, -0.9407118, 0, -0.33920687, -20.77501, 1.0389996, 62.889996)
+
+[node name="ModernaBeige" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=184524882 instance=ExtResource("159_t8ivc")]
+transform = Transform3D(-0.33920687, 0, 0.9407118, 0, 1, 0, -0.9407118, 0, -0.33920687, -17.722, 1.1470003, 71.356)
+
+[node name="NaranjaBlancaReja" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=669588680 instance=ExtResource("160_spxxn")]
+transform = Transform3D(-0.33920687, 0, 0.9407118, 0, 1, 0, -0.9407118, 0, -0.33920687, -15.145004, 1.2320004, 78.506004)
+
+[node name="MuralAveFuego" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=57254741 instance=ExtResource("161_e1smm")]
+transform = Transform3D(-0.33920687, 0, 0.9407118, 0, 1, 0, -0.9407118, 0, -0.33920687, -13.990997, 1.2679996, 81.704)
+
+[node name="RosaEstetica" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1023704444 instance=ExtResource("162_i62w0")]
+transform = Transform3D(-0.33920687, 0, 0.9407118, 0, 1, 0, -0.9407118, 0, -0.33920687, -11.617004, 1.3389997, 88.289)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=425608712]
+visibility_range_begin = 61.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_03_calle_cuauhtemoc_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("LocalToldoVerde", "CentroAlianza", "MuralPorton", "AmarillaCuatroVanos")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1485075188]
+visibility_range_begin = 67.8
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_03_calle_cuauhtemoc_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("PrimariaMural", "DepartamentosLadrillo", "BlancaRejaNegra", "CorralPortones")
+
+[node name="Lejanas_2" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc" unique_id=1184896863]
+visibility_range_begin = 67.9
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_03_calle_cuauhtemoc_2")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("AmarillaPostigos", "ServicioAyala", "PortonRojoLamina", "LadrilloArcoPiedra", "ModernaBeige", "NaranjaBlancaReja", "MuralAveFuego")
+
+[node name="Calle_zaragoza" type="Node3D" parent="Manzanas/Block_Cuestas_03/ArtRoot" unique_id=167056066]
+
+[node name="BlancaPuertaCantera" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza" unique_id=669890851 instance=ExtResource("164_mbp2k")]
+transform = Transform3D(-0.82721543, 0, -0.56188494, 0, 1, 0, 0.56188494, 0, -0.82721543, 4.078003, 1.1119995, 90.234)
+
+[node name="CremaCelosias" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza" unique_id=1669741353 instance=ExtResource("165_auxxg")]
+transform = Transform3D(-0.82721543, 0, -0.56188494, 0, 1, 0, 0.56188494, 0, -0.82721543, 8.528992, 0.9879999, 87.211006)
+
+[node name="AmarillaCuatro" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza" unique_id=437304998 instance=ExtResource("166_w1egn")]
+transform = Transform3D(-0.82721543, 0, -0.56188494, 0, 1, 0, 0.56188494, 0, -0.82721543, 11.507004, 0.90499973, 85.188)
+
+[node name="TurquesaEsquina" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza" unique_id=67699834 instance=ExtResource("167_87k7v")]
+transform = Transform3D(-0.82721543, 0, -0.56188494, 0, 1, 0, 0.56188494, 0, -0.82721543, 15.145996, 0.80200005, 82.716)
+
+[node name="LadrilloCremaPrivada" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza" unique_id=1626607073 instance=ExtResource("168_c7beq")]
+transform = Transform3D(-0.8468923, 0, -0.5317645, 0, 1, 0, 0.5317645, 0, -0.8468923, 35.360992, 0.21799994, 69.629005)
+
+[node name="TapiadaCrema" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza" unique_id=538079855 instance=ExtResource("169_o44sr")]
+transform = Transform3D(-0.8468923, 0, -0.5317645, 0, 1, 0, 0.5317645, 0, -0.8468923, 42.966003, -0.013999939, 64.854004)
+
+[node name="DosBarandales" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza" unique_id=1001708934 instance=ExtResource("170_cpufc")]
+transform = Transform3D(-0.8468923, 0, -0.5317645, 0, 1, 0, 0.5317645, 0, -0.8468923, 47.369995, -0.15299988, 62.089)
+
+[node name="MaterialesEsquina" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza" unique_id=330216139 instance=ExtResource("171_osr6d")]
+transform = Transform3D(-0.8468923, 0, -0.5317645, 0, 1, 0, 0.5317645, 0, -0.8468923, 53.975998, -0.3699999, 57.940998)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza" unique_id=1153936418]
+visibility_range_begin = 68.9
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_03_calle_zaragoza_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("BlancaPuertaCantera", "CremaCelosias", "AmarillaCuatro", "TurquesaEsquina", "LadrilloCremaPrivada")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza" unique_id=52926908]
+visibility_range_begin = 59.3
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_03_calle_zaragoza_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("TapiadaCrema", "DosBarandales", "MaterialesEsquina")
+
+[node name="Calle_boulevard_sur" type="Node3D" parent="Manzanas/Block_Cuestas_03/ArtRoot" unique_id=108027592]
+
+[node name="MuroDelHule" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1202244659 instance=ExtResource("192_eptsw")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 60.042007, -0.71799994, 40.044)
+
+[node name="CremaRejaAzul" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1545140780 instance=ExtResource("193_8fhti")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 57.341995, -0.71000004, 33.607998)
+
+[node name="TorreBlanca" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1364646544 instance=ExtResource("194_07sog")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 53.86, -0.7130003, 25.307999)
+
+[node name="PortonCafeGrande" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=2102596351 instance=ExtResource("195_yuj4l")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 49.218002, -0.7449999, 14.242999)
+
+[node name="VerdeMusgo" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=310364455 instance=ExtResource("196_wytnj")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 45.15599, -0.8000002, 4.5600004)
+
+[node name="LadrilloRosa" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=2013506060 instance=ExtResource("197_wvueq")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 41.481995, -0.8699999, -4.200001)
+
+[node name="CremaArbolada" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=919340118 instance=ExtResource("198_07qb5")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 39.546997, -0.9159999, -8.811001)
+
+[node name="TapiceriaLona" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=469022210 instance=ExtResource("199_vssbe")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 36.839996, -0.9830003, -15.266001)
+
+[node name="AguaMarinaChica" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1014173901 instance=ExtResource("200_drxea")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 33.744995, -1.0710001, -22.644001)
+
+[node name="TiendaEscalones" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=771055914 instance=ExtResource("201_evugh")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 32.197998, -1.1150002, -26.332)
+
+[node name="RojaTerraza" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=248158669 instance=ExtResource("202_hr302")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 28.483994, -1.2260003, -35.185)
+
+[node name="BlancaVidrios" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=24454131 instance=ExtResource("203_issm2")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 25.427994, -1.3169999, -42.47)
+
+[node name="LadrilloRojizo" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=60422185 instance=ExtResource("204_7r3i6")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 22.334, -1.4050002, -49.847)
+
+[node name="PortonEmpresa" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=2107590737 instance=ExtResource("205_4s3ke")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 20.748001, -1.4489999, -53.628002)
+
+[node name="RosaMirador" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1416570816 instance=ExtResource("206_hiu5a")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 18.658997, -1.5040002, -58.607002)
+
+[node name="NaranjaAngosta" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1210624867 instance=ExtResource("207_odj5w")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 16.841003, -1.5490003, -62.942)
+
+[node name="AmarillaCelosia" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1626463842 instance=ExtResource("208_uo4tl")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 15.332001, -1.586, -66.538)
+
+[node name="GrisBalaustres" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1163568720 instance=ExtResource("209_0xbcf")]
+transform = Transform3D(0.38682526, 0, -0.92215306, 0, 1, 0, 0.92215306, 0, 0.38682526, 13.166, -1.6360002, -71.701996)
+
+[node name="VinoBaja" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1382506634 instance=ExtResource("210_ykew1")]
+transform = Transform3D(0.4847491, 0, -0.8746532, 0, 1, 0, 0.8746532, 0, 0.4847491, 11.033997, -1.6820002, -76.777)
+
+[node name="AzulMostrador" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=100107379 instance=ExtResource("211_xklph")]
+transform = Transform3D(0.4847491, 0, -0.8746532, 0, 1, 0, 0.8746532, 0, 0.4847491, 8.9109955, -1.697, -80.607994)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1790743665]
+visibility_range_begin = 68.3
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_03_calle_boulevard_sur_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("MuroDelHule", "CremaRejaAzul", "TorreBlanca", "PortonCafeGrande", "VerdeMusgo")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=1358663998]
+visibility_range_begin = 65.5
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_03_calle_boulevard_sur_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("LadrilloRosa", "CremaArbolada", "TapiceriaLona", "AguaMarinaChica", "TiendaEscalones", "RojaTerraza")
+
+[node name="Lejanas_2" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur" unique_id=95084497]
+visibility_range_begin = 67.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_03_calle_boulevard_sur_2")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("BlancaVidrios", "LadrilloRojizo", "PortonEmpresa", "RosaMirador", "NaranjaAngosta", "AmarillaCelosia", "GrisBalaustres", "VinoBaja", "AzulMostrador")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_Cuestas_03" unique_id=1330794136]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_Cuestas_03/Collision" unique_id=1881075820]
+shape = ExtResource("60_4pn5e")
+
+[node name="Block_Cuestas_04" type="Node3D" parent="Manzanas" unique_id=1653375378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62.854, 10.412, 65.555)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_Cuestas_04" unique_id=1773666588]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_04/ArtRoot" unique_id=622361313]
+mesh = ExtResource("61_moooj")
+
+[node name="Calle_nicolas_bravo_ote" type="Node3D" parent="Manzanas/Block_Cuestas_04/ArtRoot" unique_id=383352396]
+
+[node name="VerdeRejas" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_nicolas_bravo_ote" unique_id=503485790 instance=ExtResource("74_sfjst")]
+transform = Transform3D(-0.6213963, 0, 0.78349644, 0, 1, 0, -0.78349644, 0, -0.6213963, -63.342, 1.8670006, 12.161003)
+
+[node name="BlancaZocaloAzul" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_nicolas_bravo_ote" unique_id=2069828002 instance=ExtResource("75_d7mv8")]
+transform = Transform3D(-0.6213963, 0, 0.78349644, 0, 1, 0, -0.78349644, 0, -0.6213963, -57.761, 1.8570004, 19.196)
+
+[node name="AdobeCantera" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_nicolas_bravo_ote" unique_id=950209709 instance=ExtResource("76_6747v")]
+transform = Transform3D(-0.6213963, 0, 0.78349644, 0, 1, 0, -0.78349644, 0, -0.6213963, -54.53, 1.8570004, 23.270996)
+
+[node name="CocheraSesentaCinco" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_nicolas_bravo_ote" unique_id=752079977 instance=ExtResource("77_g43nd")]
+transform = Transform3D(-0.6213963, 0, 0.78349644, 0, 1, 0, -0.78349644, 0, -0.6213963, -50.678, 1.8629999, 28.127998)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1520562653]
+visibility_range_begin = 62.1
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_04_calle_nicolas_bravo_ote_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("VerdeRejas", "BlancaZocaloAzul", "AdobeCantera", "CocheraSesentaCinco")
+
+[node name="Calle_riva_palacio_ote" type="Node3D" parent="Manzanas/Block_Cuestas_04/ArtRoot" unique_id=423777473]
+
+[node name="EstacionamientoMalla" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote" unique_id=1141119514 instance=ExtResource("91_volf5")]
+transform = Transform3D(0.79872084, 0, 0.60170174, 0, 1, 0, -0.60170174, 0, 0.79872084, 8.364002, -0.7489996, -47.331)
+
+[node name="EdificioGrisRejas" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote" unique_id=1907308869 instance=ExtResource("92_3ausf")]
+transform = Transform3D(0.79872084, 0, 0.60170174, 0, 1, 0, -0.60170174, 0, 0.79872084, -19.071999, 0.07800007, -26.663002)
+
+[node name="BlancaRojaVolada" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote" unique_id=719764524 instance=ExtResource("93_7k7ej")]
+transform = Transform3D(0.79872084, 0, 0.60170174, 0, 1, 0, -0.60170174, 0, 0.79872084, -27.897999, 0.5180006, -20.014)
+
+[node name="NaranjaCubos" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote" unique_id=485657163 instance=ExtResource("94_qbwrn")]
+transform = Transform3D(0.79872084, 0, 0.60170174, 0, 1, 0, -0.60170174, 0, 0.79872084, -34.288002, 0.7350006, -15.201)
+
+[node name="BeigeCochera" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote" unique_id=864850680 instance=ExtResource("95_836je")]
+transform = Transform3D(0.79872084, 0, 0.60170174, 0, 1, 0, -0.60170174, 0, 0.79872084, -38.281998, 0.87300014, -12.192001)
+
+[node name="EncaladaOndas" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote" unique_id=963460016 instance=ExtResource("96_tree8")]
+transform = Transform3D(0.79872084, 0, 0.60170174, 0, 1, 0, -0.60170174, 0, 0.79872084, -42.753998, 1.0279999, -8.823002)
+
+[node name="PasoLadrillo" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote" unique_id=699955566 instance=ExtResource("97_uvjey")]
+transform = Transform3D(0.79872084, 0, 0.60170174, 0, 1, 0, -0.60170174, 0, 0.79872084, -47.227, 1.1859999, -5.452999)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote" unique_id=1701016513]
+visibility_range_begin = 68.7
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_04_calle_riva_palacio_ote_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("EstacionamientoMalla", "EdificioGrisRejas", "BlancaRojaVolada")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote" unique_id=962705216]
+visibility_range_begin = 55.8
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_04_calle_riva_palacio_ote_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("NaranjaCubos", "BeigeCochera", "EncaladaOndas", "PasoLadrillo")
+
+[node name="Calle_eje_cavadas" type="Node3D" parent="Manzanas/Block_Cuestas_04/ArtRoot" unique_id=262279827]
+
+[node name="ExpendioAzul" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=212757819 instance=ExtResource("131_lbcm2")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 52.84, -0.8739996, 26.626)
+
+[node name="CasaAzulejoVino" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=440349059 instance=ExtResource("132_8gg6m")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 49.915997, -1.007, 17.502998)
+
+[node name="CremaVentanaRosa" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=1153718197 instance=ExtResource("133_js4q1")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 48.816998, -1.0539999, 14.074997)
+
+[node name="EdificioMostaza" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=2022809778 instance=ExtResource("134_p7nx5")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 46.314, -1.1539993, 6.265999)
+
+[node name="RojaReja" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=1313850006 instance=ExtResource("135_d48oy")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 44.299, -1.224, -0.018997192)
+
+[node name="AmarillaDosPisos" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=2028551280 instance=ExtResource("136_huvc4")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 41.734997, -1.2979994, -8.018002)
+
+[node name="CremaZocaloMarron" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=353577661 instance=ExtResource("137_8kpl1")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 40.697002, -1.323, -11.255001)
+
+[node name="MamposteriaVieja" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=1086161049 instance=ExtResource("138_b3xin")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 38.744, -1.3610001, -17.349998)
+
+[node name="SastreriaBlanca" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=1932174480 instance=ExtResource("139_5n7kr")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 36.851, -1.3870001, -23.254002)
+
+[node name="OpticaPatio" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=816492366 instance=ExtResource("140_7t7tw")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 35.263996, -1.3999996, -28.206001)
+
+[node name="CortinaCantera" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=1766808703 instance=ExtResource("141_fc6qf")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 32.455997, -1.408, -36.967003)
+
+[node name="CafeVolada" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=1885107714 instance=ExtResource("142_7qw6e")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 30.623997, -1.4029999, -42.681)
+
+[node name="VerdeVieja" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=607251982 instance=ExtResource("143_hxdht")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 29.098003, -1.3949995, -47.442)
+
+[node name="CantinaNaranja" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=165819822 instance=ExtResource("144_fn2wc")]
+transform = Transform3D(0.30524564, 0, -0.95227367, 0, 1, 0, 0.95227367, 0, 0.30524564, 27.938, -1.3870001, -51.061)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=1700168659]
+visibility_range_begin = 68.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_04_calle_eje_cavadas_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("ExpendioAzul", "CasaAzulejoVino", "CremaVentanaRosa", "EdificioMostaza", "RojaReja", "AmarillaDosPisos")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas" unique_id=1425636083]
+visibility_range_begin = 66.2
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_04_calle_eje_cavadas_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("CremaZocaloMarron", "MamposteriaVieja", "SastreriaBlanca", "OpticaPatio", "CortinaCantera", "CafeVolada", "VerdeVieja")
+
+[node name="Calle_melgar_escobedo" type="Node3D" parent="Manzanas/Block_Cuestas_04/ArtRoot" unique_id=262294565]
+
+[node name="PiedraHerreria" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo" unique_id=1502795357 instance=ExtResource("201_a0w2o")]
+transform = Transform3D(-0.9999977, 0, -0.0021626058, 0, 1, 0, 0.0021626058, 0, -0.9999977, -38.334, 1.665, 33.332)
+
+[node name="RojizaPortonBlanco" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo" unique_id=1992646551 instance=ExtResource("202_0jueo")]
+transform = Transform3D(-0.9999977, 0, -0.0021626058, 0, 1, 0, 0.0021626058, 0, -0.9999977, -28.754002, 1.4120007, 33.310997)
+
+[node name="AmarillaPortonCafe" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo" unique_id=1211703926 instance=ExtResource("203_m3jij")]
+transform = Transform3D(-0.9999977, 0, -0.0021626058, 0, 1, 0, 0.0021626058, 0, -0.9999977, -18.854, 1.1450005, 33.29)
+
+[node name="CremaPersianas" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo" unique_id=1971401299 instance=ExtResource("204_ccxle")]
+transform = Transform3D(-0.9999977, 0, -0.0021626058, 0, 1, 0, 0.0021626058, 0, -0.9999977, -4.554001, 0.75, 33.259003)
+
+[node name="AmarillaRemetida" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo" unique_id=1105443644 instance=ExtResource("205_n7o7f")]
+transform = Transform3D(-0.9999977, 0, -0.0021626058, 0, 1, 0, 0.0021626058, 0, -0.9999977, -1.3540001, 0.66100025, 33.252)
+
+[node name="OcreRugosa" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo" unique_id=830198462 instance=ExtResource("206_cnxh7")]
+transform = Transform3D(-0.9999977, 0, -0.0021626058, 0, 1, 0, 0.0021626058, 0, -0.9999977, 14.146, 0.23300076, 33.219)
+
+[node name="RosaDescarapelada" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo" unique_id=1582314026 instance=ExtResource("207_qvy85")]
+transform = Transform3D(-0.9999977, 0, -0.0021626058, 0, 1, 0, 0.0021626058, 0, -0.9999977, 24.146, -0.035999298, 33.197)
+
+[node name="GrisVentanaAzul" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo" unique_id=452714208 instance=ExtResource("208_gsheu")]
+transform = Transform3D(-0.9999977, 0, -0.0021626058, 0, 1, 0, 0.0021626058, 0, -0.9999977, 32.146, -0.24300003, 33.18)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo" unique_id=849640064]
+visibility_range_begin = 68.4
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_04_calle_melgar_escobedo_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("PiedraHerreria", "RojizaPortonBlanco", "AmarillaPortonCafe", "CremaPersianas", "AmarillaRemetida")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo" unique_id=721590595]
+visibility_range_begin = 56.1
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_04_calle_melgar_escobedo_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("OcreRugosa", "RosaDescarapelada", "GrisVentanaAzul")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_Cuestas_04" unique_id=1935960430]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_Cuestas_04/Collision" unique_id=1413904572]
+shape = ExtResource("63_jvg8k")
+
+[node name="Block_Cuestas_05" type="Node3D" parent="Manzanas" unique_id=530127606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.657, 8.364, 59.977)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_Cuestas_05" unique_id=292740956]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot" unique_id=218706615]
+mesh = ExtResource("64_ee1hh")
+
+[node name="Calle_eje_cavadas" type="Node3D" parent="Manzanas/Block_Cuestas_05/ArtRoot" unique_id=1779516294]
+
+[node name="AmarillaToldoRojo" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=2009597735 instance=ExtResource("148_sabgq")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -46.651, 0.38799953, -57.458)
+
+[node name="BufeteBlanco" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=166852429 instance=ExtResource("149_jrbbt")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -45.562996, 0.3789997, -54.047)
+
+[node name="TorreDurazno" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=732878393 instance=ExtResource("150_w6a4d")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -44.53, 0.3699999, -50.808002)
+
+[node name="EdificioVentanales" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=159424293 instance=ExtResource("151_on2oi")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -43.376, 0.3619995, -47.188004)
+
+[node name="CasonaCremaTres" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1588165203 instance=ExtResource("152_q8gnv")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -37.846, 0.35099983, -29.848001)
+
+[node name="CurvoRosa" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1365114113 instance=ExtResource("153_x3cik")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -35.049995, 0.375, -21.083)
+
+[node name="PuertaAlta" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1337879263 instance=ExtResource("154_u2fi8")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -33.105995, 0.40399933, -14.986)
+
+[node name="AmarillaBaja" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=754390770 instance=ExtResource("155_e2v6b")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -32.406998, 0.41899967, -12.794003)
+
+[node name="BlancaGrisLarga" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=149238160 instance=ExtResource("156_r43ri")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -30.25, 0.47099972, -6.0300026)
+
+[node name="SalmonGris" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1776266655 instance=ExtResource("157_hddks")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -27.515, 0.55599976, 2.5449982)
+
+[node name="BalconTiendita" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1639796181 instance=ExtResource("158_we66t")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -25.266998, 0.6409998, 9.594997)
+
+[node name="CocheraTablones" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=436679056 instance=ExtResource("159_4ltk4")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -22.562996, 0.75699997, 18.074001)
+
+[node name="CasonaLajaRosa" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1629580696 instance=ExtResource("160_8fag8")]
+transform = Transform3D(-0.30383343, 0, 0.9527252, 0, 1, 0, -0.9527252, 0, -0.30383343, -20.435997, 0.85599995, 24.743)
+
+[node name="RuinaEnredadera" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1717856800 instance=ExtResource("161_pxewm")]
+transform = Transform3D(-0.38163424, 0, 0.9243134, 0, 1, 0, -0.9243134, 0, -0.38163424, -14.822998, 1.1339998, 42.246998)
+
+[node name="SalmonTejadillo" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1842892660 instance=ExtResource("162_40rdu")]
+transform = Transform3D(-0.38163424, 0, 0.9243134, 0, 1, 0, -0.9243134, 0, -0.38163424, -13.354004, 1.1849995, 45.804996)
+
+[node name="BlancaTresPortones" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=185754697 instance=ExtResource("163_tu3un")]
+transform = Transform3D(-0.38163424, 0, 0.9243134, 0, 1, 0, -0.9243134, 0, -0.38163424, -8.697998, 1.3499994, 57.081997)
+
+[node name="CasonaTresVanos" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=822394869 instance=ExtResource("164_dyoj2")]
+transform = Transform3D(-0.38163424, 0, 0.9243134, 0, 1, 0, -0.9243134, 0, -0.38163424, -5.0339966, 1.4799995, 65.955)
+
+[node name="AmarillaEscalonada" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1747783328 instance=ExtResource("165_2rs0c")]
+transform = Transform3D(-0.38163424, 0, 0.9243134, 0, 1, 0, -0.9243134, 0, -0.38163424, -1.0650024, 1.6189995, 75.56799)
+
+[node name="CervezasEsquina" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1939663269 instance=ExtResource("166_fm43h")]
+transform = Transform3D(-0.38163424, 0, 0.9243134, 0, 1, 0, -0.9243134, 0, -0.38163424, 0.53700256, 1.6759996, 79.45)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=108189973]
+visibility_range_begin = 65.1
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_05_calle_eje_cavadas_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("AmarillaToldoRojo", "BufeteBlanco", "TorreDurazno", "EdificioVentanales", "CasonaCremaTres")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=775633031]
+visibility_range_begin = 67.8
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_05_calle_eje_cavadas_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("CurvoRosa", "PuertaAlta", "AmarillaBaja", "BlancaGrisLarga", "SalmonGris", "BalconTiendita", "CocheraTablones")
+
+[node name="Lejanas_2" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1179126032]
+visibility_range_begin = 68.7
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_05_calle_eje_cavadas_2")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("CasonaLajaRosa", "RuinaEnredadera", "SalmonTejadillo", "BlancaTresPortones", "CasonaTresVanos")
+
+[node name="Lejanas_3" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas" unique_id=1635278573]
+visibility_range_begin = 53.2
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_05_calle_eje_cavadas_3")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("AmarillaEscalonada", "CervezasEsquina")
+
+[node name="Calle_riva_palacio_3" type="Node3D" parent="Manzanas/Block_Cuestas_05/ArtRoot" unique_id=1055228125]
+
+[node name="CremaEsquinaCuauhtemoc" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_riva_palacio_3" unique_id=1044418922 instance=ExtResource("196_3jcpk")]
+transform = Transform3D(0.83549684, 0, 0.5494953, 0, 1, 0, -0.5494953, 0, 0.83549684, -7.774002, -0.6800003, -86.266)
+
+[node name="VerdeTresPisos" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_riva_palacio_3" unique_id=1744526472 instance=ExtResource("197_71yig")]
+transform = Transform3D(0.83549684, 0, 0.5494953, 0, 1, 0, -0.5494953, 0, 0.83549684, -10.597992, -0.62300014, -84.409)
+
+[node name="NaranjaEscalones" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_riva_palacio_3" unique_id=460692076 instance=ExtResource("198_1xsbh")]
+transform = Transform3D(0.83549684, 0, 0.5494953, 0, 1, 0, -0.5494953, 0, 0.83549684, -14.608002, -0.5380001, -81.771)
+
+[node name="RuinaPortada" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_riva_palacio_3" unique_id=844186586 instance=ExtResource("199_g4387")]
+transform = Transform3D(0.83549684, 0, 0.5494953, 0, 1, 0, -0.5494953, 0, 0.83549684, -19.286995, -0.43200016, -78.694)
+
+[node name="RosaParteluces" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_riva_palacio_3" unique_id=853612601 instance=ExtResource("200_amfeu")]
+transform = Transform3D(0.83549684, 0, 0.5494953, 0, 1, 0, -0.5494953, 0, 0.83549684, -23.129997, -0.3390007, -76.166)
+
+[node name="ArcosSanJose" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_riva_palacio_3" unique_id=1567488818 instance=ExtResource("201_kax2o")]
+transform = Transform3D(0.83549684, 0, 0.5494953, 0, 1, 0, -0.5494953, 0, 0.83549684, -28.142998, -0.20700073, -72.869)
+
+[node name="PiedraLarga" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_riva_palacio_3" unique_id=1295443706 instance=ExtResource("202_8eb30")]
+transform = Transform3D(0.83549684, 0, 0.5494953, 0, 1, 0, -0.5494953, 0, 0.83549684, -31.819, -0.10300064, -70.452)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_riva_palacio_3" unique_id=1346282445]
+visibility_range_begin = 66.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_05_calle_riva_palacio_3_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("CremaEsquinaCuauhtemoc", "VerdeTresPisos", "NaranjaEscalones", "RuinaPortada", "RosaParteluces", "ArcosSanJose", "PiedraLarga")
+
+[node name="Calle_cuauhtemoc" type="Node3D" parent="Manzanas/Block_Cuestas_05/ArtRoot" unique_id=564747172]
+
+[node name="RojaBarandal" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=71343092 instance=ExtResource("220_e60ur")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 28.427002, -0.27300072, 2.2759972)
+
+[node name="AzulRey" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=455237274 instance=ExtResource("221_82d7h")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 26.793, -0.3430004, -2.6080017)
+
+[node name="AzulPalida" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=916486214 instance=ExtResource("222_gen4x")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 25.334, -0.40400028, -6.9710007)
+
+[node name="PortonCafe" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=1218751240 instance=ExtResource("223_yw8jy")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 23.050003, -0.4930005, -13.799)
+
+[node name="ChicaTapiada" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=1030991462 instance=ExtResource("224_m34n6")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 20.069, -0.59400034, -22.714)
+
+[node name="AmarillaTresPuertas" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=778543092 instance=ExtResource("225_stt8b")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 18.990005, -0.6260004, -25.938)
+
+[node name="PortonBlancoPiedra" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=1081747045 instance=ExtResource("226_jek5m")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 14.930008, -0.7180004, -38.077003)
+
+[node name="CocheraGrua" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=1030102888 instance=ExtResource("227_dkt7h")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 12.296997, -0.7550001, -45.948)
+
+[node name="NaranjaVentanas" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=1556801141 instance=ExtResource("228_xibea")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 10.6150055, -0.77000046, -50.974)
+
+[node name="RosaDosPisos" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=609218369 instance=ExtResource("229_ng1or")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 7.507004, -0.78300047, -60.268)
+
+[node name="RosaBaja" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=2064368954 instance=ExtResource("230_bxxog")]
+transform = Transform3D(0.31721967, 0, -0.9483521, 0, 1, 0, 0.9483521, 0, 0.31721967, 5.7940063, -0.7850003, -65.389)
+
+[node name="BardaTaqueria" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=1456308399 instance=ExtResource("231_nnueo")]
+transform = Transform3D(0.3365552, 0, -0.94166374, 0, 1, 0, 0.94166374, 0, 0.3365552, 47.736008, 0.4439993, 56.303997)
+
+[node name="AzulMarino" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=330354016 instance=ExtResource("232_jjego")]
+transform = Transform3D(0.3365552, 0, -0.94166374, 0, 1, 0, 0.94166374, 0, 0.3365552, 45.724, 0.38299942, 50.673)
+
+[node name="MuralMujer" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=731275853 instance=ExtResource("233_folao")]
+transform = Transform3D(0.3365552, 0, -0.94166374, 0, 1, 0, 0.94166374, 0, 0.3365552, 43.367996, 0.30599976, 44.080997)
+
+[node name="MuralFlores" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=257777915 instance=ExtResource("234_85r8j")]
+transform = Transform3D(0.3365552, 0, -0.94166374, 0, 1, 0, 0.94166374, 0, 0.3365552, 40.608, 0.21099949, 36.359997)
+
+[node name="LadrilloPorton" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=407406727 instance=ExtResource("235_g5len")]
+transform = Transform3D(0.3365552, 0, -0.94166374, 0, 1, 0, 0.94166374, 0, 0.3365552, 37.007004, 0.07599926, 26.284)
+
+[node name="AmarillaMural" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=823083559 instance=ExtResource("236_s3r7g")]
+transform = Transform3D(0.3365552, 0, -0.94166374, 0, 1, 0, 0.94166374, 0, 0.3365552, 34.449005, -0.025000572, 19.126995)
+
+[node name="AmarillaMacetas" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=170389697 instance=ExtResource("237_hfmw1")]
+transform = Transform3D(0.3365552, 0, -0.94166374, 0, 1, 0, 0.94166374, 0, 0.3365552, 32.867004, -0.09000015, 14.701)
+
+[node name="AmarillaTerrazas" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=1099937333 instance=ExtResource("238_gjmgf")]
+transform = Transform3D(0.3365552, 0, -0.94166374, 0, 1, 0, 0.94166374, 0, 0.3365552, 30.410004, -0.19099998, 7.8269997)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=809643927]
+visibility_range_begin = 65.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_05_calle_cuauhtemoc_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("RojaBarandal", "AzulRey", "AzulPalida", "PortonCafe", "ChicaTapiada", "AmarillaTresPuertas")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=1369689539]
+visibility_range_begin = 61.4
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_05_calle_cuauhtemoc_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("PortonBlancoPiedra", "CocheraGrua", "NaranjaVentanas", "RosaDosPisos", "RosaBaja")
+
+[node name="Lejanas_2" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=1381551655]
+visibility_range_begin = 66.2
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_05_calle_cuauhtemoc_2")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("BardaTaqueria", "AzulMarino", "MuralMujer", "MuralFlores", "LadrilloPorton")
+
+[node name="Lejanas_3" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc" unique_id=150824350]
+visibility_range_begin = 53.5
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_05_calle_cuauhtemoc_3")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("AmarillaMural", "AmarillaMacetas", "AmarillaTerrazas")
+
+[node name="Calle_zaragoza" type="Node3D" parent="Manzanas/Block_Cuestas_05/ArtRoot" unique_id=1325455220]
+
+[node name="TortilleriaTelefonia" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_zaragoza" unique_id=442062343 instance=ExtResource("248_e5ktu")]
+transform = Transform3D(-0.8206249, 0, -0.5714673, 0, 1, 0, 0.5714673, 0, -0.8206249, 16.223999, 1.415, 81.03999)
+
+[node name="CafeRedonda" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_zaragoza" unique_id=215320086 instance=ExtResource("249_ayqua")]
+transform = Transform3D(-0.8206249, 0, -0.5714673, 0, 1, 0, 0.5714673, 0, -0.8206249, 21.542007, 1.2459993, 77.33699)
+
+[node name="GrisAzulPorton" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_zaragoza" unique_id=1880961430 instance=ExtResource("250_skw5a")]
+transform = Transform3D(-0.8206249, 0, -0.5714673, 0, 1, 0, 0.5714673, 0, -0.8206249, 24.414001, 1.1569996, 75.33699)
+
+[node name="NaranjaTerracita" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_zaragoza" unique_id=1107137633 instance=ExtResource("251_onh06")]
+transform = Transform3D(-0.8206249, 0, -0.5714673, 0, 1, 0, 0.5714673, 0, -0.8206249, 26.712006, 1.0869999, 73.737)
+
+[node name="CremaRejasNegras" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_zaragoza" unique_id=30201810 instance=ExtResource("252_76x1a")]
+transform = Transform3D(-0.8206249, 0, -0.5714673, 0, 1, 0, 0.5714673, 0, -0.8206249, 29.01001, 1.019, 72.136)
+
+[node name="TacosToldoRojo" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_zaragoza" unique_id=1837133865 instance=ExtResource("253_g0wnc")]
+transform = Transform3D(-0.8206249, 0, -0.5714673, 0, 1, 0, 0.5714673, 0, -0.8206249, 34.918, 0.8470001, 68.022)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_05/ArtRoot/Calle_zaragoza" unique_id=1958112128]
+visibility_range_begin = 58.5
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_05_calle_zaragoza_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("TortilleriaTelefonia", "CafeRedonda", "GrisAzulPorton", "NaranjaTerracita", "CremaRejasNegras", "TacosToldoRojo")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_Cuestas_05" unique_id=1445097402]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_Cuestas_05/Collision" unique_id=1604441123]
+shape = ExtResource("66_r1qv0")
+
+[node name="Block_Cuestas_06" type="Node3D" parent="Manzanas" unique_id=1710804330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.837, 11.369, 126.889)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_Cuestas_06" unique_id=1338648198]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_06/ArtRoot" unique_id=1294110844]
+mesh = ExtResource("67_bx7c2")
+
+[node name="Calle_nicolas_bravo_ote" type="Node3D" parent="Manzanas/Block_Cuestas_06/ArtRoot" unique_id=1672755357]
+
+[node name="RojaCortinaLona" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote" unique_id=2112941145 instance=ExtResource("84_rsgqm")]
+transform = Transform3D(-0.6036357, 0, 0.7972602, 0, 1, 0, -0.7972602, 0, -0.6036357, -45.625, 1.0179996, -10.572998)
+
+[node name="CercaMalla" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote" unique_id=130540237 instance=ExtResource("85_cvnfk")]
+transform = Transform3D(-0.6036357, 0, 0.7972602, 0, 1, 0, -0.7972602, 0, -0.6036357, -42.497997, 1.0439997, -6.443001)
+
+[node name="PortonEnVenta" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote" unique_id=626388662 instance=ExtResource("86_f1uqw")]
+transform = Transform3D(-0.6036357, 0, 0.7972602, 0, 1, 0, -0.7972602, 0, -0.6036357, -38.996998, 1.0719995, -1.8190002)
+
+[node name="CercaAlberca" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1725299420 instance=ExtResource("87_wytki")]
+transform = Transform3D(-0.6036357, 0, 0.7972602, 0, 1, 0, -0.7972602, 0, -0.6036357, -37.065, 1.0879993, 0.73200226)
+
+[node name="CasaOcreCantera" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote" unique_id=285896590 instance=ExtResource("88_hhqcn")]
+transform = Transform3D(-0.6036357, 0, 0.7972602, 0, 1, 0, -0.7972602, 0, -0.6036357, -33.564, 1.1139994, 5.355995)
+
+[node name="CremaRejasNegras" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1462083558 instance=ExtResource("89_71yhl")]
+transform = Transform3D(-0.6036357, 0, 0.7972602, 0, 1, 0, -0.7972602, 0, -0.6036357, -29.096996, 1.1449995, 11.256004)
+
+[node name="EncaladaVieja" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1647967464 instance=ExtResource("90_cnrap")]
+transform = Transform3D(-0.6036357, 0, 0.7972602, 0, 1, 0, -0.7972602, 0, -0.6036357, -23.060997, 1.1809998, 19.228004)
+
+[node name="BarberiaMural" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1794057709 instance=ExtResource("91_vjqit")]
+transform = Transform3D(-0.6036357, 0, 0.7972602, 0, 1, 0, -0.7972602, 0, -0.6036357, -17.869999, 1.2079992, 26.085)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1285867377]
+visibility_range_begin = 64.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_06_calle_nicolas_bravo_ote_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("RojaCortinaLona", "CercaMalla", "PortonEnVenta", "CercaAlberca", "CasaOcreCantera", "CremaRejasNegras")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote" unique_id=2034649475]
+visibility_range_begin = 53.8
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_06_calle_nicolas_bravo_ote_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("EncaladaVieja", "BarberiaMural")
+
+[node name="Calle_eje_cavadas" type="Node3D" parent="Manzanas/Block_Cuestas_06/ArtRoot" unique_id=1410800199]
+
+[node name="VerdeRosaBalcon" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_eje_cavadas" unique_id=2019225385 instance=ExtResource("178_lwpdp")]
+transform = Transform3D(0.37679726, 0, -0.92629576, 0, 1, 0, 0.92629576, 0, 0.37679726, 49.755005, -1.4660006, -10.307999)
+
+[node name="AbarrotesChabela" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_eje_cavadas" unique_id=1201450314 instance=ExtResource("179_bppy5")]
+transform = Transform3D(0.37679726, 0, -0.92629576, 0, 1, 0, 0.92629576, 0, 0.37679726, 48.633003, -1.5060005, -13.068001)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_eje_cavadas" unique_id=1795499648]
+visibility_range_begin = 52.0
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_06_calle_eje_cavadas_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("VerdeRosaBalcon", "AbarrotesChabela")
+
+[node name="Calle_melgar_escobedo" type="Node3D" parent="Manzanas/Block_Cuestas_06/ArtRoot" unique_id=874355018]
+
+[node name="CremaCocheras" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=602185676 instance=ExtResource("276_fnq6y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.343002, -1.3480005, -18.588997)
+
+[node name="RojaToldillos" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=61600961 instance=ExtResource("277_d1yqg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.263, -1.2540007, -18.588997)
+
+[node name="SolarLaminaBlanca" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=1597720155 instance=ExtResource("278_s46sr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.862999, -1.1490002, -18.588997)
+
+[node name="SalmonAzul" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=1298762633 instance=ExtResource("279_552of")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.663002, -0.86800003, -18.588997)
+
+[node name="VerdeVentanal" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=1588642960 instance=ExtResource("280_84icr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.163002, -0.6970005, -18.588997)
+
+[node name="AmarillaPuertaAzul" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=868815863 instance=ExtResource("281_smfjk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.362999, -0.54100037, -18.588997)
+
+[node name="LilaRuina" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=24078932 instance=ExtResource("282_bagom")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.536995, -0.3510008, -18.588997)
+
+[node name="GrisPuertaRoja" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=1540794019 instance=ExtResource("283_mflim")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.2369995, -0.13700008, -18.588997)
+
+[node name="MuroGrafiti" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=1918133231 instance=ExtResource("284_8xfuk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.636997, 0.013999939, -18.588997)
+
+[node name="BeigeReja" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=163360429 instance=ExtResource("285_43dmw")]
+transform = Transform3D(-0.82784986, 0, -0.56094974, 0, 1, 0, 0.56094974, 0, -0.82784986, -1.2249985, 0.7769995, 28.573006)
+
+[node name="BlancaRuinosa" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=1941958324 instance=ExtResource("286_owet2")]
+transform = Transform3D(-0.82784986, 0, -0.56094974, 0, 1, 0, 0.56094974, 0, -0.82784986, 3.7249985, 0.5459995, 25.219002)
+
+[node name="BardaLadrilloBlanca" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=1980843413 instance=ExtResource("287_rq3rw")]
+transform = Transform3D(-0.82784986, 0, -0.56094974, 0, 1, 0, 0.56094974, 0, -0.82784986, 10.762001, 0.22499943, 20.450996)
+
+[node name="LadrilloRejaRosa" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=1152571510 instance=ExtResource("288_nqcvq")]
+transform = Transform3D(-0.82784986, 0, -0.56094974, 0, 1, 0, 0.56094974, 0, -0.82784986, 16.557, -0.032999992, 16.523994)
+
+[node name="AmarillaTejas" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=386956410 instance=ExtResource("289_y32lu")]
+transform = Transform3D(-0.82784986, 0, -0.56094974, 0, 1, 0, 0.56094974, 0, -0.82784986, 21.11, -0.2310009, 13.439003)
+
+[node name="VerdeBalconTendido" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=2051521810 instance=ExtResource("290_8eq60")]
+transform = Transform3D(-0.82784986, 0, -0.56094974, 0, 1, 0, 0.56094974, 0, -0.82784986, 29.14, -0.56900024, 7.9979935)
+
+[node name="BeigeChica" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=2081994998 instance=ExtResource("291_c34pt")]
+transform = Transform3D(-0.82784986, 0, -0.56094974, 0, 1, 0, 0.56094974, 0, -0.82784986, 35.183, -0.8140001, 3.9030075)
+
+[node name="SalmonBalaustre" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=886886433 instance=ExtResource("292_piu6a")]
+transform = Transform3D(-0.82784986, 0, -0.56094974, 0, 1, 0, 0.56094974, 0, -0.82784986, 37.667, -0.91200066, 2.2199936)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=1141170091]
+visibility_range_begin = 68.3
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_06_calle_melgar_escobedo_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("CremaCocheras", "RojaToldillos", "SolarLaminaBlanca", "SalmonAzul", "VerdeVentanal", "AmarillaPuertaAzul", "LilaRuina")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=1012077626]
+visibility_range_begin = 55.3
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_06_calle_melgar_escobedo_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("GrisPuertaRoja", "MuroGrafiti")
+
+[node name="Lejanas_2" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=674679527]
+visibility_range_begin = 66.4
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_06_calle_melgar_escobedo_2")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("BeigeReja", "BlancaRuinosa", "BardaLadrilloBlanca", "LadrilloRejaRosa", "AmarillaTejas", "VerdeBalconTendido")
+
+[node name="Lejanas_3" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo" unique_id=44236934]
+visibility_range_begin = 49.1
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_06_calle_melgar_escobedo_3")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("BeigeChica", "SalmonBalaustre")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_Cuestas_06" unique_id=1150168418]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_Cuestas_06/Collision" unique_id=1234123126]
+shape = ExtResource("69_volf5")
+
+[node name="Block_Cuestas_07" type="Node3D" parent="Manzanas" unique_id=1889753190]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 251.079, 7.615, 117.357)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_Cuestas_07" unique_id=1256011170]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_07/ArtRoot" unique_id=661247121]
+mesh = ExtResource("70_3ausf")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_07/ArtRoot" unique_id=1648078619]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("71_7k7ej")
+
+[node name="Calle_zaragoza" type="Node3D" parent="Manzanas/Block_Cuestas_07/ArtRoot" unique_id=1526339509]
+
+[node name="RosaRefrescos" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=1549108289 instance=ExtResource("270_5tuxk")]
+transform = Transform3D(0.84925693, 0, 0.5279798, 0, 1, 0, -0.5279798, 0, 0.84925693, 21.203995, -1.0559998, -39.846)
+
+[node name="VerdeOxido" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=36709710 instance=ExtResource("271_qyhk5")]
+transform = Transform3D(0.84925693, 0, 0.5279798, 0, 1, 0, -0.5279798, 0, 0.84925693, 16.550003, -0.88999987, -36.953003)
+
+[node name="LibreriaTorres" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=1557078209 instance=ExtResource("272_c23qs")]
+transform = Transform3D(0.84925693, 0, 0.5279798, 0, 1, 0, -0.5279798, 0, 0.84925693, 11.199997, -0.704, -33.627)
+
+[node name="AzulejoNaranja" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=420305469 instance=ExtResource("273_3r31f")]
+transform = Transform3D(0.84925693, 0, 0.5279798, 0, 1, 0, -0.5279798, 0, 0.84925693, 5.680008, -0.5189996, -30.195)
+
+[node name="CasonaCremaLarga" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=661841696 instance=ExtResource("274_08l1y")]
+transform = Transform3D(0.84925693, 0, 0.5279798, 0, 1, 0, -0.5279798, 0, 0.84925693, 0.58399963, -0.3529997, -27.027)
+
+[node name="BlancaAparador" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=523636618 instance=ExtResource("275_f3xkw")]
+transform = Transform3D(0.8267784, 0, 0.5625278, 0, 1, 0, -0.5625278, 0, 0.8267784, -12.919998, 0.06800032, -18.629005)
+
+[node name="CafeChica" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=1971585571 instance=ExtResource("276_xdip1")]
+transform = Transform3D(0.8267784, 0, 0.5625278, 0, 1, 0, -0.5625278, 0, 0.8267784, -16.268997, 0.17200041, -16.351006)
+
+[node name="RosaBalaustrada" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=104346841 instance=ExtResource("277_corkv")]
+transform = Transform3D(0.8267784, 0, 0.5625278, 0, 1, 0, -0.5625278, 0, 0.8267784, -18.832, 0.25, -14.607002)
+
+[node name="CremaDosArboles" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=129038581 instance=ExtResource("278_4td0f")]
+transform = Transform3D(0.8267784, 0, 0.5625278, 0, 1, 0, -0.5625278, 0, 0.8267784, -21.973999, 0.34500027, -12.469002)
+
+[node name="CremaPuertaReja" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=754183994 instance=ExtResource("279_vddb1")]
+transform = Transform3D(0.8267784, 0, 0.5625278, 0, 1, 0, -0.5625278, 0, 0.8267784, -29.166992, 0.559, -7.5750046)
+
+[node name="RojaBaja" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=478925616 instance=ExtResource("280_5efl2")]
+transform = Transform3D(0.8267784, 0, 0.5625278, 0, 1, 0, -0.5625278, 0, 0.8267784, -32.722, 0.6630001, -5.156006)
+
+[node name="AmarillaTerrazaEsquina" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=347267084 instance=ExtResource("281_vjo65")]
+transform = Transform3D(0.8267784, 0, 0.5625278, 0, 1, 0, -0.5625278, 0, 0.8267784, -37.68199, 0.80599976, -1.7810059)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=235249299]
+visibility_range_begin = 63.0
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_07_calle_zaragoza_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("RosaRefrescos", "VerdeOxido", "LibreriaTorres", "AzulejoNaranja", "CasonaCremaLarga")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza" unique_id=1247480414]
+visibility_range_begin = 68.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_07_calle_zaragoza_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("BlancaAparador", "CafeChica", "RosaBalaustrada", "CremaDosArboles", "CremaPuertaReja", "RojaBaja", "AmarillaTerrazaEsquina")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_Cuestas_07" unique_id=695676064]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_Cuestas_07/Collision" unique_id=780014117]
+shape = ExtResource("72_qbwrn")
+
+[node name="Block_Cuestas_08" type="Node3D" parent="Manzanas" unique_id=1542425872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.446, 11.383, 159.685)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_Cuestas_08" unique_id=1027559484]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_08/ArtRoot" unique_id=1808805947]
+mesh = ExtResource("73_836je")
+
+[node name="Calle_nicolas_bravo_ote" type="Node3D" parent="Manzanas/Block_Cuestas_08/ArtRoot" unique_id=820510543]
+
+[node name="AdobeVentanaAzul" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_nicolas_bravo_ote" unique_id=2132559326 instance=ExtResource("98_atcm4")]
+transform = Transform3D(-0.6056191, 0, 0.7957547, 0, 1, 0, -0.7957547, 0, -0.6056191, -33.934, 1.2739992, 13.731003)
+
+[node name="CasaRojoBlanco" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_nicolas_bravo_ote" unique_id=77139626 instance=ExtResource("99_w2k0q")]
+transform = Transform3D(-0.6056191, 0, 0.7957547, 0, 1, 0, -0.7957547, 0, -0.6056191, -32.553, 1.2819996, 15.544998)
+
+[node name="CremaJardinera" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_nicolas_bravo_ote" unique_id=958018494 instance=ExtResource("100_p4cx1")]
+transform = Transform3D(-0.6056191, 0, 0.7957547, 0, 1, 0, -0.7957547, 0, -0.6056191, -28.737999, 1.3069992, 20.557999)
+
+[node name="GrisCortinaEsquina" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_nicolas_bravo_ote" unique_id=110350073 instance=ExtResource("101_4pn5e")]
+transform = Transform3D(-0.6056191, 0, 0.7957547, 0, 1, 0, -0.7957547, 0, -0.6056191, -27.283997, 1.3169994, 22.468002)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1809391221]
+visibility_range_begin = 55.8
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_08_calle_nicolas_bravo_ote_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("AdobeVentanaAzul", "CasaRojoBlanco", "CremaJardinera", "GrisCortinaEsquina")
+
+[node name="Calle_eje_cavadas" type="Node3D" parent="Manzanas/Block_Cuestas_08/ArtRoot" unique_id=2112884365]
+
+[node name="LadrilloEsquina" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_eje_cavadas" unique_id=422093708 instance=ExtResource("190_wdiay")]
+transform = Transform3D(0.38103575, 0, -0.9245603, 0, 1, 0, 0.9245603, 0, 0.38103575, 32.145996, -0.9730005, -9.203003)
+
+[node name="CremaBalconVidrio" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_eje_cavadas" unique_id=32167191 instance=ExtResource("191_84ijw")]
+transform = Transform3D(0.38103575, 0, -0.9245603, 0, 1, 0, 0.9245603, 0, 0.38103575, 30.057999, -1.0510006, -14.270004)
+
+[node name="BlancaVoladaEsquina" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_eje_cavadas" unique_id=475800850 instance=ExtResource("192_r0ava")]
+transform = Transform3D(0.38103575, 0, -0.9245603, 0, 1, 0, 0.9245603, 0, 0.38103575, 27.733994, -1.1370001, -19.910004)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_eje_cavadas" unique_id=687649144]
+visibility_range_begin = 55.9
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_08_calle_eje_cavadas_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("LadrilloEsquina", "CremaBalconVidrio", "BlancaVoladaEsquina")
+
+[node name="Calle_zaragoza" type="Node3D" parent="Manzanas/Block_Cuestas_08/ArtRoot" unique_id=898972216]
+
+[node name="PiedraCochera" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_zaragoza" unique_id=1141952283 instance=ExtResource("292_qqhqd")]
+transform = Transform3D(-0.8565638, 0, -0.5160411, 0, 1, 0, 0.5160411, 0, -0.8565638, -13.1609955, 0.96000004, 22.949997)
+
+[node name="NaranjaBalcon" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_zaragoza" unique_id=1077888882 instance=ExtResource("293_phvot")]
+transform = Transform3D(-0.8565638, 0, -0.5160411, 0, 1, 0, 0.5160411, 0, -0.8565638, -9.666, 0.8149996, 20.845001)
+
+[node name="GrisVino" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_zaragoza" unique_id=2077259748 instance=ExtResource("294_tytos")]
+transform = Transform3D(-0.8565638, 0, -0.5160411, 0, 1, 0, 0.5160411, 0, -0.8565638, -2.7279968, 0.526, 16.665009)
+
+[node name="OscuraBarandal" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_zaragoza" unique_id=489317161 instance=ExtResource("295_a6ggj")]
+transform = Transform3D(-0.8565638, 0, -0.5160411, 0, 1, 0, 0.5160411, 0, -0.8565638, 2.925003, 0.29299927, 13.259003)
+
+[node name="SegurosCochera" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_zaragoza" unique_id=1451159581 instance=ExtResource("296_mq4yy")]
+transform = Transform3D(-0.8565638, 0, -0.5160411, 0, 1, 0, 0.5160411, 0, -0.8565638, 6.6080017, 0.14199924, 11.040009)
+
+[node name="PortonGirasoles" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_zaragoza" unique_id=67203376 instance=ExtResource("297_48qvv")]
+transform = Transform3D(-0.8565638, 0, -0.5160411, 0, 1, 0, 0.5160411, 0, -0.8565638, 14.403, -0.17400074, 6.3440094)
+
+[node name="SalmonRejaPico" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_zaragoza" unique_id=1521091528 instance=ExtResource("298_a0w2o")]
+transform = Transform3D(-0.8565638, 0, -0.5160411, 0, 1, 0, 0.5160411, 0, -0.8565638, 20.655998, -0.42000008, 2.5769958)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_zaragoza" unique_id=1131357620]
+visibility_range_begin = 66.9
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_08_calle_zaragoza_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("PiedraCochera", "NaranjaBalcon", "GrisVino", "OscuraBarandal", "SegurosCochera", "PortonGirasoles", "SalmonRejaPico")
+
+[node name="Calle_melgar_escobedo" type="Node3D" parent="Manzanas/Block_Cuestas_08/ArtRoot" unique_id=1646703450]
+
+[node name="MoradaArcos" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_melgar_escobedo" unique_id=45076061 instance=ExtResource("325_fsxsw")]
+transform = Transform3D(0.8269865, 0, 0.5622218, 0, 1, 0, -0.5622218, 0, 0.8269865, 12.348999, -0.8970003, -23.537994)
+
+[node name="CremaVentanaForja" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_melgar_escobedo" unique_id=1717319137 instance=ExtResource("326_fcwsk")]
+transform = Transform3D(0.8269865, 0, 0.5622218, 0, 1, 0, -0.5622218, 0, 0.8269865, 4.757004, -0.59500027, -18.376999)
+
+[node name="LimaPortonBlanco" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_melgar_escobedo" unique_id=914638508 instance=ExtResource("327_shawi")]
+transform = Transform3D(0.8269865, 0, 0.5622218, 0, 1, 0, -0.5622218, 0, 0.8269865, 0.62200165, -0.4250002, -15.565994)
+
+[node name="GrisPersiana" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_melgar_escobedo" unique_id=1619589345 instance=ExtResource("328_uen84")]
+transform = Transform3D(0.8269865, 0, 0.5622218, 0, 1, 0, -0.5622218, 0, 0.8269865, -6.489998, -0.12400055, -10.731003)
+
+[node name="AdobeLarga" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_melgar_escobedo" unique_id=2122908815 instance=ExtResource("329_xss70")]
+transform = Transform3D(0.8269865, 0, 0.5622218, 0, 1, 0, -0.5622218, 0, 0.8269865, -10.791, 0.062999725, -7.8069916)
+
+[node name="BlancaRejasCuadros" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_melgar_escobedo" unique_id=503530936 instance=ExtResource("330_rj6wi")]
+transform = Transform3D(0.8269865, 0, 0.5622218, 0, 1, 0, -0.5622218, 0, 0.8269865, -15.255997, 0.26099968, -4.770996)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_08/ArtRoot/Calle_melgar_escobedo" unique_id=911141921]
+visibility_range_begin = 66.2
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_08_calle_melgar_escobedo_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("MoradaArcos", "CremaVentanaForja", "LimaPortonBlanco", "GrisPersiana", "AdobeLarga", "BlancaRejasCuadros")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_Cuestas_08" unique_id=1668197668]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_Cuestas_08/Collision" unique_id=2095689235]
+shape = ExtResource("75_uvjey")
+
+[node name="Block_Cuestas_09" type="Node3D" parent="Manzanas" unique_id=1742373705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.625, 12.118, 206.112)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_Cuestas_09" unique_id=357487515]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_09/ArtRoot" unique_id=1937858225]
+mesh = ExtResource("76_uyopn")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_09/ArtRoot" unique_id=649486670]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("77_2mya8")
+
+[node name="Calle_nicolas_bravo_ote" type="Node3D" parent="Manzanas/Block_Cuestas_09/ArtRoot" unique_id=502318901]
+
+[node name="AntojitosEsquina" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1084735555 instance=ExtResource("105_moooj")]
+transform = Transform3D(-0.5896244, 0, 0.80767757, 0, 1, 0, -0.80767757, 0, -0.5896244, -35.913002, 0.70199966, -5.7960052)
+
+[node name="BlancaCorredizas" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1293285735 instance=ExtResource("106_qh6qw")]
+transform = Transform3D(-0.5896244, 0, 0.80767757, 0, 1, 0, -0.80767757, 0, -0.5896244, -33.567, 0.7250004, -2.5809937)
+
+[node name="LajaGrisModerna" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1840019541 instance=ExtResource("107_jvg8k")]
+transform = Transform3D(-0.5896244, 0, 0.80767757, 0, 1, 0, -0.80767757, 0, -0.5896244, -29.203003, 0.7659998, 3.395996)
+
+[node name="RosaLadrillo" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1077870703 instance=ExtResource("108_ee1hh")]
+transform = Transform3D(-0.5896244, 0, 0.80767757, 0, 1, 0, -0.80767757, 0, -0.5896244, -25.075996, 0.80200005, 9.048996)
+
+[node name="PortadaAntigua" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote" unique_id=2136048224 instance=ExtResource("109_vjkdn")]
+transform = Transform3D(-0.5896244, 0, 0.80767757, 0, 1, 0, -0.80767757, 0, -0.5896244, -20.359001, 0.83399963, 15.511002)
+
+[node name="NaranjaRayada" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote" unique_id=570617363 instance=ExtResource("110_r1qv0")]
+transform = Transform3D(-0.5896244, 0, 0.80767757, 0, 1, 0, -0.80767757, 0, -0.5896244, -18.236, 0.8470001, 18.418)
+
+[node name="PiedraPortonVerde" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1662358382 instance=ExtResource("111_bx7c2")]
+transform = Transform3D(-0.5896244, 0, 0.80767757, 0, 1, 0, -0.80767757, 0, -0.5896244, -14.345001, 0.8629999, 23.748993)
+
+[node name="GrisRejas" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote" unique_id=766625405 instance=ExtResource("112_wyhju")]
+transform = Transform3D(-0.5896244, 0, 0.80767757, 0, 1, 0, -0.80767757, 0, -0.5896244, -7.9769974, 0.86900043, 32.472)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote" unique_id=1116124068]
+visibility_range_begin = 66.3
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_09_calle_nicolas_bravo_ote_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("AntojitosEsquina", "BlancaCorredizas", "LajaGrisModerna", "RosaLadrillo", "PortadaAntigua", "NaranjaRayada")
+
+[node name="Lejanas_1" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote" unique_id=299976601]
+visibility_range_begin = 52.3
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_09_calle_nicolas_bravo_ote_1")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("PiedraPortonVerde", "GrisRejas")
+
+[node name="Calle_zaragoza" type="Node3D" parent="Manzanas/Block_Cuestas_09/ArtRoot" unique_id=877893060]
+
+[node name="AbogadosEsquina" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_zaragoza" unique_id=1066765874 instance=ExtResource("310_0jueo")]
+transform = Transform3D(0.8562657, 0, 0.5165356, 0, 1, 0, -0.5165356, 0, 0.8562657, 8.658005, -1.2609997, -39.002)
+
+[node name="AmarillaPuertasNogal" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_zaragoza" unique_id=782397291 instance=ExtResource("311_m3jij")]
+transform = Transform3D(0.8562657, 0, 0.5165356, 0, 1, 0, -0.5165356, 0, 0.8562657, 3.5370026, -1.0609999, -35.912994)
+
+[node name="GrisCelosia" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_zaragoza" unique_id=1736427812 instance=ExtResource("312_ccxle")]
+transform = Transform3D(0.8562657, 0, 0.5165356, 0, 1, 0, -0.5165356, 0, 0.8562657, -2.4560013, -0.8210001, -32.296997)
+
+[node name="CafeDosBalcones" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_zaragoza" unique_id=247990451 instance=ExtResource("313_n7o7f")]
+transform = Transform3D(0.8562657, 0, 0.5165356, 0, 1, 0, -0.5165356, 0, 0.8562657, -5.0250015, -0.717, -30.746994)
+
+[node name="LocalVino" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_zaragoza" unique_id=487892372 instance=ExtResource("314_cnxh7")]
+transform = Transform3D(0.8562657, 0, 0.5165356, 0, 1, 0, -0.5165356, 0, 0.8562657, -9.477997, -0.53600025, -28.061005)
+
+[node name="CremaBalconNegro" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_zaragoza" unique_id=1363232404 instance=ExtResource("315_qvy85")]
+transform = Transform3D(0.8562657, 0, 0.5165356, 0, 1, 0, -0.5165356, 0, 0.8562657, -13.0739975, -0.38899994, -25.891998)
+
+[node name="PortonGrisPatio" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_zaragoza" unique_id=1083501186 instance=ExtResource("316_gsheu")]
+transform = Transform3D(0.8562657, 0, 0.5165356, 0, 1, 0, -0.5165356, 0, 0.8562657, -17.527, -0.20600033, -23.205994)
+
+[node name="JoyeriaCantera" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_zaragoza" unique_id=627661963 instance=ExtResource("317_fnq6y")]
+transform = Transform3D(0.8562657, 0, 0.5165356, 0, 1, 0, -0.5165356, 0, 0.8562657, -21.293999, -0.052000046, -20.932999)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_09/ArtRoot/Calle_zaragoza" unique_id=1298188913]
+visibility_range_begin = 68.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_09_calle_zaragoza_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("AbogadosEsquina", "AmarillaPuertasNogal", "GrisCelosia", "CafeDosBalcones", "LocalVino", "CremaBalconNegro", "PortonGrisPatio", "JoyeriaCantera")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_Cuestas_09" unique_id=675587985]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_Cuestas_09/Collision" unique_id=1376085268]
+shape = ExtResource("78_n5brj")
+
+[node name="Block_Cuestas_10" type="Node3D" parent="Manzanas" unique_id=1101244439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 182.447, 10.016, 175.597)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_Cuestas_10" unique_id=1793074367]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_10/ArtRoot" unique_id=731714105]
+mesh = ExtResource("79_y08ws")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_10/ArtRoot" unique_id=1199255513]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("80_5dc8u")
+
+[node name="Calle_zaragoza" type="Node3D" parent="Manzanas/Block_Cuestas_10/ArtRoot" unique_id=1806127238]
+
+[node name="VerdeEsquina" parent="Manzanas/Block_Cuestas_10/ArtRoot/Calle_zaragoza" unique_id=1688510521 instance=ExtResource("321_d1yqg")]
+transform = Transform3D(0.820952, 0, 0.5709972, 0, 1, 0, -0.5709972, 0, 0.820952, 7.6369934, -0.9369993, -44.086)
+
+[node name="JardinLadrillo" parent="Manzanas/Block_Cuestas_10/ArtRoot/Calle_zaragoza" unique_id=731672658 instance=ExtResource("322_s46sr")]
+transform = Transform3D(0.820952, 0, 0.5709972, 0, 1, 0, -0.5709972, 0, 0.820952, 0.2639923, -0.724, -38.957993)
+
+[node name="AmarillaTresNiveles" parent="Manzanas/Block_Cuestas_10/ArtRoot/Calle_zaragoza" unique_id=1271409214 instance=ExtResource("323_552of")]
+transform = Transform3D(0.820952, 0, 0.5709972, 0, 1, 0, -0.5709972, 0, 0.820952, -4.251007, -0.58899975, -35.817993)
+
+[node name="BoutiqueToros" parent="Manzanas/Block_Cuestas_10/ArtRoot/Calle_zaragoza" unique_id=1268375149 instance=ExtResource("324_84icr")]
+transform = Transform3D(0.820952, 0, 0.5709972, 0, 1, 0, -0.5709972, 0, 0.820952, -7.5350037, -0.48799992, -33.533997)
+
+[node name="FruteriaBlanca" parent="Manzanas/Block_Cuestas_10/ArtRoot/Calle_zaragoza" unique_id=1616476767 instance=ExtResource("325_smfjk")]
+transform = Transform3D(0.820952, 0, 0.5709972, 0, 1, 0, -0.5709972, 0, 0.820952, -10.818008, -0.38599968, -31.25)
+
+[node name="Descarapelada" parent="Manzanas/Block_Cuestas_10/ArtRoot/Calle_zaragoza" unique_id=1289903346 instance=ExtResource("326_bagom")]
+transform = Transform3D(0.820952, 0, 0.5709972, 0, 1, 0, -0.5709972, 0, 0.820952, -14.102005, -0.27999973, -28.966003)
+
+[node name="FrescoBlanca" parent="Manzanas/Block_Cuestas_10/ArtRoot/Calle_zaragoza" unique_id=1116787644 instance=ExtResource("327_mflim")]
+transform = Transform3D(0.820952, 0, 0.5709972, 0, 1, 0, -0.5709972, 0, 0.820952, -17.797012, -0.15799999, -26.395996)
+
+[node name="CasonaBalconEsquina" parent="Manzanas/Block_Cuestas_10/ArtRoot/Calle_zaragoza" unique_id=483788573 instance=ExtResource("328_8xfuk")]
+transform = Transform3D(0.820952, 0, 0.5709972, 0, 1, 0, -0.5709972, 0, 0.820952, -20.751999, -0.05700016, -24.339996)
+
+[node name="Lejanas_0" type="MeshInstance3D" parent="Manzanas/Block_Cuestas_10/ArtRoot/Calle_zaragoza" unique_id=229237664]
+visibility_range_begin = 67.6
+visibility_range_end = 240.0
+mesh = ExtResource("lej_block_cuestas_10_calle_zaragoza_0")
+script = ExtResource("lejana_gd")
+buildings = PackedStringArray("VerdeEsquina", "JardinLadrillo", "AmarillaTresNiveles", "BoutiqueToros", "FruteriaBlanca", "Descarapelada", "FrescoBlanca", "CasonaBalconEsquina")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_Cuestas_10" unique_id=628306261]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_Cuestas_10/Collision" unique_id=1927091766]
+shape = ExtResource("81_sh28j")
+
+[node name="FondoInaccesible" type="MeshInstance3D" parent="Manzanas" unique_id=1307075981]
+cast_shadow = 0
+mesh = ExtResource("82_1rd0k")
+
+[node name="Arbolado" type="Node3D" parent="." unique_id=1253211478]
+
+[node name="ArtRoot" type="Node3D" parent="Arbolado" unique_id=1565104824]
+
+[node name="ArbolA_21_17" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1568938304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 70.2565, 8.522039, -82.731445)
+visibility_range_end = 45.0
+multimesh = ExtResource("mm_07qb5")
+
+[node name="ArbolALejos_21_17" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=496514483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 70.2565, 8.522039, -82.731445)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = ExtResource("mm_vssbe")
+
+[node name="ArbolB_21_17" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1538337120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 58.233685, 8.827146, -76.89303)
+visibility_range_end = 45.0
+multimesh = ExtResource("mm_drxea")
+
+[node name="ArbolBLejos_21_17" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1460173124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 58.233685, 8.827146, -76.89303)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = ExtResource("mm_evugh")
+
+[node name="Collision" type="StaticBody3D" parent="Arbolado" unique_id=2007910770]
+
+[node name="Troncos_44" type="CollisionShape3D" parent="Arbolado/Collision" unique_id=215905824]
+shape = ExtResource("84_t55uf")
+
+[node name="Interiores" type="Node3D" parent="." unique_id=232992279]
+
+[node name="CasaSegura" parent="Interiores" unique_id=817328713 instance=ExtResource("85_tblek")]
+transform = Transform3D(0.79882914, 0, 0.60155797, 0, 1, 0, -0.60155797, 0, 0.79882914, 50.595, 10.49, 39.446)

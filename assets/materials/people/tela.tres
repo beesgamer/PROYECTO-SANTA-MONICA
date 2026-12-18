@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/materials/people/persona_tela.gdshader" id="s"]
+[ext_resource type="Texture2D" path="res://assets/textures/people/cotton_jersey_normal.jpg" id="jersey_normal"]
+[ext_resource type="Texture2D" path="res://assets/textures/people/denim_fabric_normal.jpg" id="denim_normal"]
+[ext_resource type="Texture2D" path="res://assets/textures/people/mezclilla.png" id="denim"]
+
+[resource]
+shader = ExtResource("s")
+shader_parameter/jersey_normal = ExtResource("jersey_normal")
+shader_parameter/denim_normal = ExtResource("denim_normal")
+shader_parameter/denim = ExtResource("denim")

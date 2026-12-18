@@ -1,0 +1,9 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_farola.res" id="152_jquau"]
+
+[resource]
+transform_format = 1
+instance_count = 4
+mesh = ExtResource("152_jquau")
+buffer = PackedFloat32Array(-0.88383776, 0, 0.46779358, 11.615002, 0, 1, 0, -0.99299955, -0.46779358, 0, -0.88383776, -3.527, 0.8923369, 0, -0.45136997, -18.250004, 0, 1, 0, 0.33099985, 0.45136997, 0, 0.8923369, -6.098, 0.8923369, 0, -0.45136997, -0.25200272, 0, 1, 0, 0.33099985, 0.45136997, 0, 0.8923369, 3.007, 0.8923369, 0, -0.45136997, 6.887005, 0, 1, 0, 0.33099985, 0.45136997, 0, 0.8923369, 6.618)

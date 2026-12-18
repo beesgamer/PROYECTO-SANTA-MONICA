@@ -1,0 +1,9 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_banca_lejos.res" id="151_suyrh"]
+
+[resource]
+transform_format = 1
+instance_count = 4
+mesh = ExtResource("151_suyrh")
+buffer = PackedFloat32Array(-0.88383776, 0, 0.46779358, 3.9387512, 0, 1, 0, -1.0319996, -0.46779358, 0, -0.88383776, -10.338501, 0.8923369, 0, -0.45136997, 2.345749, 0, 1, 0, 0.34399986, 0.45136997, 0, 0.8923369, 5.2965, 0.8923369, 0, -0.45136997, -1.3132477, 0, 1, 0, 0.34399986, 0.45136997, 0, 0.8923369, 3.4464998, 0.8923369, 0, -0.45136997, -4.9712524, 0, 1, 0, 0.34399986, 0.45136997, 0, 0.8923369, 1.595499)

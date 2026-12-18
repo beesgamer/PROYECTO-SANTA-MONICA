@@ -1,0 +1,2637 @@
+[
+	{
+		"desde": 68.5,
+		"edificios": [
+			"CarnitasFilo",
+			"CelularesPlazuela",
+			"CortinaVerde",
+			"MueblesLenceria",
+			"ZapateriaToldo",
+			"CarnesEsquina",
+			"PlazaVidrio"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_01_calle_boulevard_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_01/ArtRoot/Calle_boulevard",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.8,
+		"edificios": [
+			"JoyeriaVerde",
+			"CasaAbogado",
+			"AgenciaViajes",
+			"ZapateriaCrema",
+			"BalconJoyas",
+			"BalconOptica"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_02_calle_25_de_julio_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_02/ArtRoot/Calle_25_de_julio",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 56.2,
+		"edificios": [
+			"BalconJugos",
+			"EsquinaCasual"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_02_calle_25_de_julio_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_02/ArtRoot/Calle_25_de_julio",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.7,
+		"edificios": [
+			"TerrazaBlanca",
+			"EdificioAletas",
+			"ToldoTurquesa",
+			"ToldoBlanco",
+			"PuertaVieja"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_02_calle_madero_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_02/ArtRoot/Calle_madero",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.6,
+		"edificios": [
+			"FarmaciaSalud",
+			"AbarrotesVerde",
+			"CasaGuinda",
+			"CasaBalcones",
+			"Taqueria"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_03_calle_aquiles_serdan_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_03/ArtRoot/Calle_aquiles_serdan",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 61.3,
+		"edificios": [
+			"HermanosLona",
+			"PiedraToldos",
+			"PiedraPuertasVerdes"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_03_calle_aquiles_serdan_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_03/ArtRoot/Calle_aquiles_serdan",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 60.8,
+		"edificios": [
+			"PortalGarcia",
+			"EdificioRosa",
+			"PortalBalaustrada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_03_calle_aquiles_serdan_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Centro_03/ArtRoot/Calle_aquiles_serdan",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.8,
+		"edificios": [
+			"AntojitosRedondo",
+			"MuroGrafiti",
+			"CasaOcre",
+			"ModaMelodia",
+			"FarmaciaLaja",
+			"CasaArena",
+			"CasaVerdeMenta",
+			"CafeContorno",
+			"PrestamosCelosia"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_03_calle_morelos_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_03/ArtRoot/Calle_morelos",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.4,
+		"edificios": [
+			"AbarrotesExpres",
+			"CasaBarandal",
+			"RopaRosa",
+			"CasonaTelas",
+			"EsquinaSillar"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_03_calle_morelos_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_03/ArtRoot/Calle_morelos",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.4,
+		"edificios": [
+			"ModaTelas",
+			"ToldoAzulBoulevard",
+			"RefaccionariaRoja",
+			"CasaCremaBoulevard"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_03_calle_boulevard_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_03/ArtRoot/Calle_boulevard",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 66.1,
+		"edificios": [
+			"LlanteraGris",
+			"PinturasBlancas",
+			"EdificioOchavado",
+			"MuebleriaVerde"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_03_calle_boulevard_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_03/ArtRoot/Calle_boulevard",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.0,
+		"edificios": [
+			"ForrajesOcre",
+			"DulceriaRosa",
+			"PlasticosBlanco",
+			"CremeriaAmarilla"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_03_calle_boulevard_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Centro_03/ArtRoot/Calle_boulevard",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.2,
+		"edificios": [
+			"CremeriaEsquina",
+			"FarmaciaLerma",
+			"ComidaChina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_03_calle_boulevard_3.res",
+		"nodo": "Lejanas_3",
+		"padre": "Manzanas/Block_Centro_03/ArtRoot/Calle_boulevard",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 53.8,
+		"edificios": [
+			"LadrilloPlazuela",
+			"AbarrotesPlazuela"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_03_calle_boulevard_4.res",
+		"nodo": "Lejanas_4",
+		"padre": "Manzanas/Block_Centro_03/ArtRoot/Calle_boulevard",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.2,
+		"edificios": [
+			"AnexoNaranja",
+			"Merceria",
+			"CasaOctogono",
+			"CasaZocalo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_04_calle_aquiles_serdan_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_04/ArtRoot/Calle_aquiles_serdan",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.4,
+		"edificios": [
+			"ZapatosMarquesina",
+			"Celulares",
+			"RopaRosticeria",
+			"PapeleriaOficina",
+			"BazarSombrillas",
+			"ModasVertice"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_04_calle_aquiles_serdan_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_04/ArtRoot/Calle_aquiles_serdan",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 66.4,
+		"edificios": [
+			"JoyeriaQuiebro",
+			"JoyeriaCarmen",
+			"CasaCambio",
+			"NaturistaOptica",
+			"JoyeriaPozo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_04_calle_25_de_julio_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_04/ArtRoot/Calle_25_de_julio",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 54.0,
+		"edificios": [
+			"PuertaForja",
+			"PalacioCostado"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_04_calle_25_de_julio_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_04/ArtRoot/Calle_25_de_julio",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.8,
+		"edificios": [
+			"CasonaRojaPortal",
+			"CasonaRojaReja",
+			"CasonaRojaCaja",
+			"CasonaRojaFonda",
+			"CasonaRojaInfantil"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_05_calle_pedro_chavolla_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_05/ArtRoot/Calle_pedro_chavolla",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.6,
+		"edificios": [
+			"Lenceria",
+			"CasaNacar",
+			"CasaPorton",
+			"CasaVerdePatio",
+			"CasaVerdeMuro",
+			"CasaRosada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_05_calle_pedro_chavolla_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_05/ArtRoot/Calle_pedro_chavolla",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.4,
+		"edificios": [
+			"EsquinaPrieto",
+			"BazarMochilas",
+			"CasaTurquesa",
+			"PortadaGuinda",
+			"CasaCanario",
+			"ModaCantera",
+			"CelularesCantera",
+			"CasonaGuinda"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_05_calle_morelos_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_05/ArtRoot/Calle_morelos",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 63.1,
+		"edificios": [
+			"BolsasTejadillo",
+			"ZapateriaCantera",
+			"CasaReja",
+			"JugueteriaToldo",
+			"LentesEncalada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_05_calle_morelos_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_05/ArtRoot/Calle_morelos",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.2,
+		"edificios": [
+			"CocheraConcreto",
+			"CasaRosaPortonGris",
+			"CantinaCabana",
+			"BazarAzul",
+			"EstacionamientoMalla"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_05_calle_guillermo_prieto_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_05/ArtRoot/Calle_guillermo_prieto",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.3,
+		"edificios": [
+			"VestidosOcre",
+			"CortinasPintas",
+			"CasaTejadilloVieja",
+			"ElectronicaNaranja",
+			"CortinaAmarilla"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_05_calle_guillermo_prieto_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_05/ArtRoot/Calle_guillermo_prieto",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 64.7,
+		"edificios": [
+			"CremaVerde",
+			"FondaGris",
+			"TiendaLuz",
+			"PasajeTurquesa"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_06_calle_guillermo_prieto_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_06/ArtRoot/Calle_guillermo_prieto",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.2,
+		"edificios": [
+			"RestauranteRosa",
+			"SombrerosVerde",
+			"Esoterico",
+			"CafeToldo",
+			"CasaTerracota",
+			"EsquinaCortinaNegra",
+			"CasaLimonAzul"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_06_calle_guillermo_prieto_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_06/ArtRoot/Calle_guillermo_prieto",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 56.4,
+		"edificios": [
+			"CasaPergolaVerde",
+			"CasaCenefaAzul",
+			"EdificioGrisPaso"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_06_calle_guillermo_prieto_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Centro_06/ArtRoot/Calle_guillermo_prieto",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 69.0,
+		"edificios": [
+			"JugosNaranja",
+			"LocalAzulChico",
+			"EdificioBandasVidrio",
+			"FotoAmarillo",
+			"TelasLunares"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_06_calle_boulevard_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_06/ArtRoot/Calle_boulevard",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.7,
+		"edificios": [
+			"MueblesDurazno",
+			"ModaNegra",
+			"LocalBlancoHerreria",
+			"SombrerosDurazno",
+			"PlayerasAzul",
+			"CocheraGuinda",
+			"LadrilloGuindaArcos",
+			"ConcretoAletas"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_06_calle_boulevard_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_06/ArtRoot/Calle_boulevard",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 66.8,
+		"edificios": [
+			"CasonaPilastras",
+			"CasonaCantera",
+			"CasaLaja"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_07_calle_25_de_julio_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_07/ArtRoot/Calle_25_de_julio",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.6,
+		"edificios": [
+			"LocalesMarquesina",
+			"TorresBlancas",
+			"PiedraRejasJimenez",
+			"SilleriaPortada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_07_calle_madero_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_07/ArtRoot/Calle_madero",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.8,
+		"edificios": [
+			"PiedraPorton",
+			"LadrilloToldoNegro",
+			"PiedraDeslavada",
+			"CocheraTerraza",
+			"CapillaAmarilla"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_09_calle_madero_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_09/ArtRoot/Calle_madero",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.4,
+		"edificios": [
+			"Esquina",
+			"Fonda",
+			"MuroEncalado",
+			"Colonizarte",
+			"Fragola",
+			"ElRegalo",
+			"ToldoVerde",
+			"Paleteria"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_10_calle_plaza_1_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_10/ArtRoot/Calle_plaza_1",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 54.9,
+		"edificios": [
+			"Cortina",
+			"Dulceria",
+			"OFY"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_10_calle_plaza_1_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_10/ArtRoot/Calle_plaza_1",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.8,
+		"edificios": [
+			"CasonaDePiedra",
+			"CasaNaranja",
+			"CasaRoja",
+			"Financiera",
+			"LocalOcre"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_10_calle_mariano_silva_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_10/ArtRoot/Calle_mariano_silva",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 52.9,
+		"edificios": [
+			"LocalMarquesina",
+			"MuroDelPortal"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_10_calle_mariano_silva_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_10/ArtRoot/Calle_mariano_silva",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 66.5,
+		"edificios": [
+			"EsteticaPan",
+			"CasaRojaToldo",
+			"OpticaBalcon",
+			"CasaPiedraRejas",
+			"BoutiquePiedra"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_10_calle_benito_juarez_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_10/ArtRoot/Calle_benito_juarez",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 56.6,
+		"edificios": [
+			"NotariaPiedra",
+			"MuroPiedraPorton"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_10_calle_benito_juarez_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_10/ArtRoot/Calle_benito_juarez",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.5,
+		"edificios": [
+			"FarmaciaPlaza",
+			"CasaDelSiglo",
+			"CanteraFarmacia",
+			"CanteraLibreria"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_11_calle_hidalgo_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_11/ArtRoot/Calle_hidalgo",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 56.5,
+		"edificios": [
+			"CanteraHelados",
+			"FarmaciaTapatia"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_11_calle_hidalgo_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_11/ArtRoot/Calle_hidalgo",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.0,
+		"edificios": [
+			"BancoAlborada",
+			"TiendaZaguan",
+			"TiendaVitrinas",
+			"FarmaciaCostado"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_11_calle_pedro_chavolla_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_11/ArtRoot/Calle_pedro_chavolla",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 59.5,
+		"edificios": [
+			"CineMuro",
+			"CineEsquina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_11_calle_riva_palacio_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_11/ArtRoot/Calle_riva_palacio",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 64.7,
+		"edificios": [
+			"MuroRojoGrafiti",
+			"CocheraRoja",
+			"CasaBalconBlanca",
+			"VoladoRojo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_11_calle_nicolas_bravo_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_11/ArtRoot/Calle_nicolas_bravo",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 63.4,
+		"edificios": [
+			"Estacionamiento",
+			"ObraGris",
+			"CasaLuz",
+			"BoutiqueCanal"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_12_calle_melchor_ocampo_sur_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_12/ArtRoot/Calle_melchor_ocampo_sur",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.6,
+		"edificios": [
+			"EsquinaCultura",
+			"CasaPiedraJardin",
+			"EdificioPersianas",
+			"PapeleriaMetal",
+			"Dentalia",
+			"EdificioPuente"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_12_calle_benito_juarez_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_12/ArtRoot/Calle_benito_juarez",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 53.0,
+		"edificios": [
+			"CasonaAmarilla",
+			"FarmaciaPepe"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_12_calle_benito_juarez_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_12/ArtRoot/Calle_benito_juarez",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 66.3,
+		"edificios": [
+			"AmarillaCortina",
+			"RojaVestidos",
+			"NoviasVerde",
+			"LocalNegroMadero",
+			"CasaPortonGrisMadero",
+			"BoticaBlanca",
+			"CoralCantera"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_12_calle_madero_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_12/ArtRoot/Calle_madero",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.9,
+		"edificios": [
+			"CafeConsultorio",
+			"CasaAlmagre",
+			"CasaPiedraRoja",
+			"MueblesModerna"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_13_calle_melchor_ocampo_sur_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_13/ArtRoot/Calle_melchor_ocampo_sur",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.7,
+		"edificios": [
+			"CasaAbandonada",
+			"Ferretero",
+			"ImagenSalon",
+			"MuebleriaAguila",
+			"CasonaCuarteada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_13_calle_benito_juarez_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_13/ArtRoot/Calle_benito_juarez",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 59.2,
+		"edificios": [
+			"LadrilloBufete",
+			"Caramelos"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_13_calle_benito_juarez_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_13/ArtRoot/Calle_benito_juarez",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.3,
+		"edificios": [
+			"ColegioCeleste",
+			"CasaBlancaCantera",
+			"MuroPortonAzul",
+			"CasonaDeslavada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_13_calle_justo_mendoza_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_13/ArtRoot/Calle_justo_mendoza",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 61.7,
+		"edificios": [
+			"EsquinaCristal",
+			"OpticaMedica",
+			"LocalGris",
+			"LocalRosa",
+			"ArticulosReligiosos",
+			"TorreAmarilla"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_14_calle_hidalgo_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_14/ArtRoot/Calle_hidalgo",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 61.1,
+		"edificios": [
+			"CasonaCostado",
+			"EdificioBlancoMuro",
+			"EdificioBlancoVitrina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_14_calle_mariano_silva_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_14/ArtRoot/Calle_mariano_silva",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 66.4,
+		"edificios": [
+			"BarberiaRebelde",
+			"BarberiaPoste",
+			"TrajesBano",
+			"CasaVinoPilastras",
+			"CasaCafeFarol",
+			"CasaNaranjaBalcon"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_14_calle_20_de_noviembre_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_14/ArtRoot/Calle_20_de_noviembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.7,
+		"edificios": [
+			"CasaJardinRosa",
+			"CocheraPension",
+			"OficinaAgua",
+			"ClinicaAltos",
+			"ClinicaColumna",
+			"LocalMarcoRojo",
+			"CasaLajaBalcones"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_15_calle_20_de_noviembre_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_15/ArtRoot/Calle_20_de_noviembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 62.7,
+		"edificios": [
+			"PiedraVentanas",
+			"CanteraPuertas",
+			"MuroMural",
+			"CocherasTeja"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_15_calle_20_de_noviembre_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_15/ArtRoot/Calle_20_de_noviembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 56.5,
+		"edificios": [
+			"CasonaPiedraRejas",
+			"CasaAzulCantera"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_15_calle_20_de_noviembre_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Centro_15/ArtRoot/Calle_20_de_noviembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.5,
+		"edificios": [
+			"CasaLosetaLila",
+			"CasaRejaRombos",
+			"CasaCremaCochera",
+			"CocheraOcre",
+			"CasaAmarillaRejas",
+			"MuroBlancoModerno",
+			"CasaRosaCelosia"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_15_calle_16_de_septiembre_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_15/ArtRoot/Calle_16_de_septiembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 55.3,
+		"edificios": [
+			"CoralCochera",
+			"BardaGrafiti"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_15_calle_justo_mendoza_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_15/ArtRoot/Calle_justo_mendoza",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.9,
+		"edificios": [
+			"RojaCantera",
+			"FarmaciaAltos",
+			"CasonaArcosPiedra",
+			"LocalMorado",
+			"CasonaAmarillaLarga"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_16_calle_hidalgo_2_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_16/ArtRoot/Calle_hidalgo_2",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.7,
+		"edificios": [
+			"Bodeguero",
+			"NaranjaTodito",
+			"Contadores",
+			"ElectronicaMar",
+			"EstrechaAmarilla",
+			"BlancosConcha"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_16_calle_hidalgo_2_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_16/ArtRoot/Calle_hidalgo_2",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.2,
+		"edificios": [
+			"AcademiaCurva",
+			"ImpresosTaller",
+			"BodegaSurtida"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_16_calle_20_de_noviembre_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_16/ArtRoot/Calle_20_de_noviembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 63.8,
+		"edificios": [
+			"RuinaAmarilla",
+			"GarajeBlanco",
+			"CasaPortonGris",
+			"ComputoToldo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_16_calle_20_de_noviembre_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_16/ArtRoot/Calle_20_de_noviembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 53.3,
+		"edificios": [
+			"AnexoBanco",
+			"AcademiaCostado"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_16_calle_20_de_noviembre_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Centro_16/ArtRoot/Calle_20_de_noviembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 64.7,
+		"edificios": [
+			"InstitutoArce",
+			"PorticosCantera",
+			"ColegioLerma"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_17_calle_hidalgo_2_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_17/ArtRoot/Calle_hidalgo_2",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.2,
+		"edificios": [
+			"MuroPiedraFaroles",
+			"CasaTe",
+			"PapeleriaLeon",
+			"CasaOcre"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_17_calle_hidalgo_2_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_17/ArtRoot/Calle_hidalgo_2",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.5,
+		"edificios": [
+			"CasaBlancaPalma",
+			"Unicen",
+			"UnicenEsquina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_17_calle_hidalgo_2_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Centro_17/ArtRoot/Calle_hidalgo_2",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 66.2,
+		"edificios": [
+			"CiberEsquina",
+			"CasaQuince",
+			"CasaGuardapolvo",
+			"CasaPuertaTurquesa"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_17_calle_riva_palacio_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_17/ArtRoot/Calle_riva_palacio",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 56.2,
+		"edificios": [
+			"CasaRosaVentanas",
+			"CocheraTejas",
+			"PortonBlanco",
+			"CasaGrisPiedra"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_17_calle_nicolas_bravo_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_17/ArtRoot/Calle_nicolas_bravo",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 68.1,
+		"edificios": [
+			"EsquinaBeige",
+			"BardaGris",
+			"LadrilloTres"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_17_calle_nicolas_bravo_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_17/ArtRoot/Calle_nicolas_bravo",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.6,
+		"edificios": [
+			"CasaTablas",
+			"CasaBlancaLaja",
+			"BardaCrema",
+			"PuertaVerde"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_17_calle_nicolas_bravo_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Centro_17/ArtRoot/Calle_nicolas_bravo",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 55.3,
+		"edificios": [
+			"CremeriaPiedra",
+			"LoteLamina",
+			"PiedraVieja"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_18_calle_20_de_noviembre_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_18/ArtRoot/Calle_20_de_noviembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 62.5,
+		"edificios": [
+			"RuinaEncalada",
+			"PensionOcre",
+			"OficinaRegional",
+			"CasaGrisArcos",
+			"CasaAzulRey"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_18_calle_16_de_septiembre_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_18/ArtRoot/Calle_16_de_septiembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 63.6,
+		"edificios": [
+			"PiedraMirador",
+			"CocheraConcretoAlta",
+			"CasaGrisObra",
+			"CanteraLamas",
+			"PrepaBalcones"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_18_calle_16_de_septiembre_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_18/ArtRoot/Calle_16_de_septiembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 56.6,
+		"edificios": [
+			"PensionCafe",
+			"LoteGrafiti"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_18_calle_16_de_septiembre_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Centro_18/ArtRoot/Calle_16_de_septiembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 66.4,
+		"edificios": [
+			"PapeleriaGranito",
+			"CasaVerdeBalcon",
+			"EscuelaJosefa",
+			"CasaVieja",
+			"EdificioBalcones",
+			"CasaBalaustrada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_19_calle_hidalgo_2_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_19/ArtRoot/Calle_hidalgo_2",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 65.2,
+		"edificios": [
+			"CasaFajasSalmon",
+			"CocheraAmarilla",
+			"CasaNaranjaBalcon",
+			"CasaAzulJardin",
+			"CasonaEncalada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_19_calle_nicolas_bravo_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_19/ArtRoot/Calle_nicolas_bravo",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 67.5,
+		"edificios": [
+			"CasaNaranja",
+			"CajaPopular",
+			"SalmonEscuela",
+			"TacosBlanca",
+			"FruteriaPiedra"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_20_calle_hidalgo_2_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_20/ArtRoot/Calle_hidalgo_2",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 64.9,
+		"edificios": [
+			"NotariaZigzag",
+			"CocheraMarquesina",
+			"ColegioAzul",
+			"CasaVerdeLima",
+			"CasaRosaTachones"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_20_calle_16_de_septiembre_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_20/ArtRoot/Calle_16_de_septiembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 52.4,
+		"edificios": [
+			"ConsultoriaGris",
+			"RuinaBalconRosa"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_20_calle_16_de_septiembre_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_20/ArtRoot/Calle_16_de_septiembre",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 62.6,
+		"edificios": [
+			"PalacioPoniente",
+			"PalacioAntiguo",
+			"PalacioSur"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_presidencia_calle_presidencia_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Centro_Presidencia/ArtRoot/Calle_presidencia",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 60.6,
+		"edificios": [
+			"PalacioEsquina",
+			"PalacioReloj",
+			"PalacioOriente"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_centro_presidencia_calle_presidencia_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Centro_Presidencia/ArtRoot/Calle_presidencia",
+		"zona": "zone_01_centro"
+	},
+	{
+		"desde": 66.9,
+		"edificios": [
+			"FarmaciaRosada",
+			"NovedadesAmarilla",
+			"BlancaTresBalcones",
+			"AbarrotesRoja",
+			"AutoLavado",
+			"ChilaqueriaBlanca",
+			"AzulejoNegro"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_eje_cavadas_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 56.6,
+		"edificios": [
+			"PiedraVieja",
+			"TallerLadrillo",
+			"RosaCantina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_eje_cavadas_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_01/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.6,
+		"edificios": [
+			"JardinMalla",
+			"BeigeArcos",
+			"SolarSeco",
+			"NaranjaMosaico",
+			"NaranjaCurva",
+			"PuertasVerdes"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_riva_palacio_3_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 66.7,
+		"edificios": [
+			"PorticoBlanco",
+			"CremaLarga",
+			"AmarillaPorton",
+			"VerdeLima",
+			"ObraLadrillo",
+			"AdobePuertaAgua"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_riva_palacio_3_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 60.0,
+		"edificios": [
+			"RojaCochera",
+			"RojaTejado",
+			"BlancaPizarra",
+			"AgroEsquina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_riva_palacio_3_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Cuestas_01/ArtRoot/Calle_riva_palacio_3",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.0,
+		"edificios": [
+			"CosturaMaquinas",
+			"BlancaBalconArco",
+			"VeterinariaAzul",
+			"NaranjaPuertaHierro",
+			"FloreriaMorada",
+			"PizarraVentanal",
+			"AmarillaCelulares",
+			"ObraBlockGris"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_boulevard_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.1,
+		"edificios": [
+			"LadrilloEncalado",
+			"AmarillaPuertita",
+			"AgropecuariaFranjas",
+			"LocalVerdeChico",
+			"MostazaRejilla",
+			"ZapateriaRoja"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_boulevard_ote_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 55.0,
+		"edificios": [
+			"FruteriaAzul",
+			"DulceriaToldos",
+			"BeigeCeldas"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_01_calle_boulevard_ote_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Cuestas_01/ArtRoot/Calle_boulevard_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 66.3,
+		"edificios": [
+			"DentalEsquina",
+			"EmpenoBarberia",
+			"CasonaBalconLabrado",
+			"CasaPuertaLabrada",
+			"RojaDescarapelada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_nicolas_bravo_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 59.5,
+		"edificios": [
+			"LocalRotulo",
+			"CementoPuertaBlanca",
+			"DeportesEspejo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_nicolas_bravo_ote_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_nicolas_bravo_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.2,
+		"edificios": [
+			"RosaPalida",
+			"VerdeTejasAzules",
+			"CoralCantera",
+			"CocheraAbierta",
+			"AzulBarandal",
+			"OcrePorton",
+			"PasoPatio"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_riva_palacio_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 59.4,
+		"edificios": [
+			"VerdeCocheras",
+			"BlancaAzulVieja",
+			"GrisJardinera",
+			"NaranjaPorton",
+			"RosaBelleza"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_riva_palacio_ote_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.6,
+		"edificios": [
+			"CasonaLabrada",
+			"FotoEstudio",
+			"CooperativaLerma",
+			"EstacionamientoNaranja",
+			"BancoBajioLerma"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_pedro_chavolla_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.1,
+		"edificios": [
+			"FarmaciaCasonaCantera",
+			"LocalAzulBlanco",
+			"CasonaBalconCorrido",
+			"PasajeTopacio",
+			"BancoRojo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_pedro_chavolla_ote_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_pedro_chavolla_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.1,
+		"edificios": [
+			"ViejaEsquinaMural",
+			"BardaPintas",
+			"PortonOxidado",
+			"LaboratorioAzul",
+			"SolarDemolido"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_eje_cavadas_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 54.3,
+		"edificios": [
+			"AgroquimicosEsquina",
+			"RestauranteDelta"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_eje_cavadas_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 54.7,
+		"edificios": [
+			"GrisCeldas",
+			"CremaDosPisos",
+			"OcrePortonChico"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_eje_cavadas_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 66.9,
+		"edificios": [
+			"DentalBlancaRoja",
+			"VerdeSeguros",
+			"AdobeBaja",
+			"BlancaVentanaOcre",
+			"EncaladaRota",
+			"CremaTerraza",
+			"DoradaVolutas"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_riva_palacio_3_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 62.2,
+		"edificios": [
+			"MentaBarandal",
+			"PiedraTejadillo",
+			"ObraCerca",
+			"BlancaZonaFria",
+			"NaranjaEsquinaBalcones"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_riva_palacio_3_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_03/ArtRoot/Calle_riva_palacio_3",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 61.6,
+		"edificios": [
+			"LocalToldoVerde",
+			"CentroAlianza",
+			"MuralPorton",
+			"AmarillaCuatroVanos"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_cuauhtemoc_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.8,
+		"edificios": [
+			"PrimariaMural",
+			"DepartamentosLadrillo",
+			"BlancaRejaNegra",
+			"CorralPortones"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_cuauhtemoc_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.9,
+		"edificios": [
+			"AmarillaPostigos",
+			"ServicioAyala",
+			"PortonRojoLamina",
+			"LadrilloArcoPiedra",
+			"ModernaBeige",
+			"NaranjaBlancaReja",
+			"MuralAveFuego"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_cuauhtemoc_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Cuestas_03/ArtRoot/Calle_cuauhtemoc",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.9,
+		"edificios": [
+			"BlancaPuertaCantera",
+			"CremaCelosias",
+			"AmarillaCuatro",
+			"TurquesaEsquina",
+			"LadrilloCremaPrivada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_zaragoza_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 59.3,
+		"edificios": [
+			"TapiadaCrema",
+			"DosBarandales",
+			"MaterialesEsquina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_zaragoza_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_03/ArtRoot/Calle_zaragoza",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.3,
+		"edificios": [
+			"MuroDelHule",
+			"CremaRejaAzul",
+			"TorreBlanca",
+			"PortonCafeGrande",
+			"VerdeMusgo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_boulevard_sur_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 65.5,
+		"edificios": [
+			"LadrilloRosa",
+			"CremaArbolada",
+			"TapiceriaLona",
+			"AguaMarinaChica",
+			"TiendaEscalones",
+			"RojaTerraza"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_boulevard_sur_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.6,
+		"edificios": [
+			"BlancaVidrios",
+			"LadrilloRojizo",
+			"PortonEmpresa",
+			"RosaMirador",
+			"NaranjaAngosta",
+			"AmarillaCelosia",
+			"GrisBalaustres",
+			"VinoBaja",
+			"AzulMostrador"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_03_calle_boulevard_sur_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Cuestas_03/ArtRoot/Calle_boulevard_sur",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 62.1,
+		"edificios": [
+			"VerdeRejas",
+			"BlancaZocaloAzul",
+			"AdobeCantera",
+			"CocheraSesentaCinco"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_nicolas_bravo_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_nicolas_bravo_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.7,
+		"edificios": [
+			"EstacionamientoMalla",
+			"EdificioGrisRejas",
+			"BlancaRojaVolada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_riva_palacio_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 55.8,
+		"edificios": [
+			"NaranjaCubos",
+			"BeigeCochera",
+			"EncaladaOndas",
+			"PasoLadrillo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_riva_palacio_ote_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.6,
+		"edificios": [
+			"ExpendioAzul",
+			"CasaAzulejoVino",
+			"CremaVentanaRosa",
+			"EdificioMostaza",
+			"RojaReja",
+			"AmarillaDosPisos"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_eje_cavadas_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 66.2,
+		"edificios": [
+			"CremaZocaloMarron",
+			"MamposteriaVieja",
+			"SastreriaBlanca",
+			"OpticaPatio",
+			"CortinaCantera",
+			"CafeVolada",
+			"VerdeVieja"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_eje_cavadas_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.4,
+		"edificios": [
+			"PiedraHerreria",
+			"RojizaPortonBlanco",
+			"AmarillaPortonCafe",
+			"CremaPersianas",
+			"AmarillaRemetida"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_melgar_escobedo_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 56.1,
+		"edificios": [
+			"OcreRugosa",
+			"RosaDescarapelada",
+			"GrisVentanaAzul"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_melgar_escobedo_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 65.1,
+		"edificios": [
+			"AmarillaToldoRojo",
+			"BufeteBlanco",
+			"TorreDurazno",
+			"EdificioVentanales",
+			"CasonaCremaTres"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_eje_cavadas_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.8,
+		"edificios": [
+			"CurvoRosa",
+			"PuertaAlta",
+			"AmarillaBaja",
+			"BlancaGrisLarga",
+			"SalmonGris",
+			"BalconTiendita",
+			"CocheraTablones"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_eje_cavadas_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.7,
+		"edificios": [
+			"CasonaLajaRosa",
+			"RuinaEnredadera",
+			"SalmonTejadillo",
+			"BlancaTresPortones",
+			"CasonaTresVanos"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_eje_cavadas_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 53.2,
+		"edificios": [
+			"AmarillaEscalonada",
+			"CervezasEsquina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_eje_cavadas_3.res",
+		"nodo": "Lejanas_3",
+		"padre": "Manzanas/Block_Cuestas_05/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 66.6,
+		"edificios": [
+			"CremaEsquinaCuauhtemoc",
+			"VerdeTresPisos",
+			"NaranjaEscalones",
+			"RuinaPortada",
+			"RosaParteluces",
+			"ArcosSanJose",
+			"PiedraLarga"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_riva_palacio_3_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_05/ArtRoot/Calle_riva_palacio_3",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 65.6,
+		"edificios": [
+			"RojaBarandal",
+			"AzulRey",
+			"AzulPalida",
+			"PortonCafe",
+			"ChicaTapiada",
+			"AmarillaTresPuertas"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_cuauhtemoc_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 61.4,
+		"edificios": [
+			"PortonBlancoPiedra",
+			"CocheraGrua",
+			"NaranjaVentanas",
+			"RosaDosPisos",
+			"RosaBaja"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_cuauhtemoc_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 66.2,
+		"edificios": [
+			"BardaTaqueria",
+			"AzulMarino",
+			"MuralMujer",
+			"MuralFlores",
+			"LadrilloPorton"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_cuauhtemoc_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 53.5,
+		"edificios": [
+			"AmarillaMural",
+			"AmarillaMacetas",
+			"AmarillaTerrazas"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_cuauhtemoc_3.res",
+		"nodo": "Lejanas_3",
+		"padre": "Manzanas/Block_Cuestas_05/ArtRoot/Calle_cuauhtemoc",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 58.5,
+		"edificios": [
+			"TortilleriaTelefonia",
+			"CafeRedonda",
+			"GrisAzulPorton",
+			"NaranjaTerracita",
+			"CremaRejasNegras",
+			"TacosToldoRojo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_05_calle_zaragoza_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_05/ArtRoot/Calle_zaragoza",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 64.6,
+		"edificios": [
+			"RojaCortinaLona",
+			"CercaMalla",
+			"PortonEnVenta",
+			"CercaAlberca",
+			"CasaOcreCantera",
+			"CremaRejasNegras"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_nicolas_bravo_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 53.8,
+		"edificios": [
+			"EncaladaVieja",
+			"BarberiaMural"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_nicolas_bravo_ote_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_06/ArtRoot/Calle_nicolas_bravo_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 52.0,
+		"edificios": [
+			"VerdeRosaBalcon",
+			"AbarrotesChabela"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_eje_cavadas_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_06/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.3,
+		"edificios": [
+			"CremaCocheras",
+			"RojaToldillos",
+			"SolarLaminaBlanca",
+			"SalmonAzul",
+			"VerdeVentanal",
+			"AmarillaPuertaAzul",
+			"LilaRuina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_melgar_escobedo_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 55.3,
+		"edificios": [
+			"GrisPuertaRoja",
+			"MuroGrafiti"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_melgar_escobedo_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 66.4,
+		"edificios": [
+			"BeigeReja",
+			"BlancaRuinosa",
+			"BardaLadrilloBlanca",
+			"LadrilloRejaRosa",
+			"AmarillaTejas",
+			"VerdeBalconTendido"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_melgar_escobedo_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 49.1,
+		"edificios": [
+			"BeigeChica",
+			"SalmonBalaustre"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_06_calle_melgar_escobedo_3.res",
+		"nodo": "Lejanas_3",
+		"padre": "Manzanas/Block_Cuestas_06/ArtRoot/Calle_melgar_escobedo",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 63.0,
+		"edificios": [
+			"RosaRefrescos",
+			"VerdeOxido",
+			"LibreriaTorres",
+			"AzulejoNaranja",
+			"CasonaCremaLarga"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_07_calle_zaragoza_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.6,
+		"edificios": [
+			"BlancaAparador",
+			"CafeChica",
+			"RosaBalaustrada",
+			"CremaDosArboles",
+			"CremaPuertaReja",
+			"RojaBaja",
+			"AmarillaTerrazaEsquina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_07_calle_zaragoza_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_07/ArtRoot/Calle_zaragoza",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 55.8,
+		"edificios": [
+			"AdobeVentanaAzul",
+			"CasaRojoBlanco",
+			"CremaJardinera",
+			"GrisCortinaEsquina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_08_calle_nicolas_bravo_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_08/ArtRoot/Calle_nicolas_bravo_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 55.9,
+		"edificios": [
+			"LadrilloEsquina",
+			"CremaBalconVidrio",
+			"BlancaVoladaEsquina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_08_calle_eje_cavadas_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_08/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 66.9,
+		"edificios": [
+			"PiedraCochera",
+			"NaranjaBalcon",
+			"GrisVino",
+			"OscuraBarandal",
+			"SegurosCochera",
+			"PortonGirasoles",
+			"SalmonRejaPico"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_08_calle_zaragoza_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_08/ArtRoot/Calle_zaragoza",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 66.2,
+		"edificios": [
+			"MoradaArcos",
+			"CremaVentanaForja",
+			"LimaPortonBlanco",
+			"GrisPersiana",
+			"AdobeLarga",
+			"BlancaRejasCuadros"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_08_calle_melgar_escobedo_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_08/ArtRoot/Calle_melgar_escobedo",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 66.3,
+		"edificios": [
+			"AntojitosEsquina",
+			"BlancaCorredizas",
+			"LajaGrisModerna",
+			"RosaLadrillo",
+			"PortadaAntigua",
+			"NaranjaRayada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_09_calle_nicolas_bravo_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 52.3,
+		"edificios": [
+			"PiedraPortonVerde",
+			"GrisRejas"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_09_calle_nicolas_bravo_ote_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_09/ArtRoot/Calle_nicolas_bravo_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.6,
+		"edificios": [
+			"AbogadosEsquina",
+			"AmarillaPuertasNogal",
+			"GrisCelosia",
+			"CafeDosBalcones",
+			"LocalVino",
+			"CremaBalconNegro",
+			"PortonGrisPatio",
+			"JoyeriaCantera"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_09_calle_zaragoza_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_09/ArtRoot/Calle_zaragoza",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.6,
+		"edificios": [
+			"VerdeEsquina",
+			"JardinLadrillo",
+			"AmarillaTresNiveles",
+			"BoutiqueToros",
+			"FruteriaBlanca",
+			"Descarapelada",
+			"FrescoBlanca",
+			"CasonaBalconEsquina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_10_calle_zaragoza_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_10/ArtRoot/Calle_zaragoza",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.5,
+		"edificios": [
+			"CremaMentaCurva",
+			"NaranjaMacetas",
+			"EsteticaTejas",
+			"AmarillaBarandalAzul",
+			"CremaBajaReja",
+			"BlancaCocherita"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_02_calle_hidalgo_norte_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_02/ArtRoot/Calle_hidalgo_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 65.8,
+		"edificios": [
+			"VerdeRopaBalcon",
+			"VerdeBajaCelosia",
+			"LadrilloSinPintar",
+			"NaranjaCafeArco",
+			"VerdePetroleoBalcon",
+			"TerracotaBarandal",
+			"LadrilloAltoDoble"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_02_calle_hidalgo_norte_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_02/ArtRoot/Calle_hidalgo_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 68.5,
+		"edificios": [
+			"CafeBarandalBlanco",
+			"BlancaToldoAzul",
+			"BardaTabiqueObra",
+			"ConsultorioGris",
+			"FarmaciaLaPaloma",
+			"BlancaVentanasReja",
+			"PortalMeson"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_02_calle_hidalgo_norte_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Ribera_02/ArtRoot/Calle_hidalgo_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 53.5,
+		"edificios": [
+			"BeigeAltaPuestos",
+			"AbarrotesValadez"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_02_calle_hidalgo_norte_3.res",
+		"nodo": "Lejanas_3",
+		"padre": "Manzanas/Block_Ribera_02/ArtRoot/Calle_hidalgo_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 68.4,
+		"edificios": [
+			"TelasBlanca",
+			"TelasDos",
+			"FarmaciaRosa",
+			"VerdeZapateria",
+			"BlancaRojaEsquina",
+			"GrisBarandalBlanco",
+			"BlancaBalconHiedra"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_03_calle_hidalgo_norte_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_03/ArtRoot/Calle_hidalgo_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 65.9,
+		"edificios": [
+			"RuinaPiedra",
+			"RosaTerrazaVidrio",
+			"MentaLadrilloBajo",
+			"DulceriaNaranja",
+			"GrisArcoBalcon",
+			"AmarillaAzulFlores",
+			"ObraNegraRejas"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_03_calle_hidalgo_norte_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_03/ArtRoot/Calle_hidalgo_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 67.5,
+		"edificios": [
+			"BardaMenta",
+			"BardaLadrilloArbol",
+			"GrisAmarillaDescarapelada",
+			"NaranjaBalconBajo",
+			"MentaRejaCelosia",
+			"RosaBalconArco"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_03_calle_hidalgo_norte_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Ribera_03/ArtRoot/Calle_hidalgo_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 56.0,
+		"edificios": [
+			"CremaBajaGastada",
+			"AzulCelesteEsquina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_03_calle_hidalgo_norte_3.res",
+		"nodo": "Lejanas_3",
+		"padre": "Manzanas/Block_Ribera_03/ArtRoot/Calle_hidalgo_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 66.1,
+		"edificios": [
+			"LadrilloEsquina",
+			"LaminaBlanca",
+			"MentaChica",
+			"PortonVerde",
+			"GrisBarda",
+			"LadrilloAmarillo",
+			"PortonArboles",
+			"AmarillaCastillo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_03_calle_margen_rio_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_03/ArtRoot/Calle_margen_rio",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 68.1,
+		"edificios": [
+			"BardaPiedra",
+			"CocheraBaja",
+			"PalidaArcos",
+			"PorcheGris",
+			"RuinaTabique",
+			"VidrieriaTaller",
+			"NaranjaTejadillo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_03_calle_margen_rio_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_03/ArtRoot/Calle_margen_rio",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 63.7,
+		"edificios": [
+			"VerduleriaToldo",
+			"CortinasVerdes",
+			"PuestoNaranja",
+			"CasetaBlanca",
+			"FarmaciasEscalinata"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_03_calle_margen_rio_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Ribera_03/ArtRoot/Calle_margen_rio",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 68.3,
+		"edificios": [
+			"BirrieriaEsquina",
+			"AmarillaVentanasCorridas",
+			"TorreCristal",
+			"BlancaDespacho",
+			"ToldosAmarillos",
+			"BlancaAntojitos"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_04_calle_hidalgo_norte_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_04/ArtRoot/Calle_hidalgo_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 56.8,
+		"edificios": [
+			"CarniceriaSolar",
+			"FarmaciaAzulAmarilla",
+			"LavanderiaPuente"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_04_calle_hidalgo_norte_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_04/ArtRoot/Calle_hidalgo_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 66.5,
+		"edificios": [
+			"LadrilloCocheras",
+			"BodegaLadrillo",
+			"BodegaPorton",
+			"JardinBarda",
+			"VerdeLima",
+			"AzulGrisPorche"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_04_calle_margen_rio_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_04/ArtRoot/Calle_margen_rio",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 57.8,
+		"edificios": [
+			"BlancaPatio",
+			"NaranjaDosPisos",
+			"LimaTabique"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_04_calle_margen_rio_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_04/ArtRoot/Calle_margen_rio",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 67.1,
+		"edificios": [
+			"RosaTerraza",
+			"AzulTendedero",
+			"BardaRoja",
+			"LimaBaja",
+			"AzulPortezuela",
+			"MentaArco",
+			"NaranjaPatio"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_07_calle_margen_rio_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_07/ArtRoot/Calle_margen_rio",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 66.1,
+		"edificios": [
+			"VerdeLimon",
+			"DuraznoReja",
+			"GrisVentanal",
+			"NaranjaChica",
+			"TabiqueBajo",
+			"NaranjaAzulTerraza"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_07_calle_margen_rio_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_07/ArtRoot/Calle_margen_rio",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 54.1,
+		"edificios": [
+			"TurquesaReja",
+			"ConcretoCerveza"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_07_calle_margen_rio_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Ribera_07/ArtRoot/Calle_margen_rio",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 67.2,
+		"edificios": [
+			"BardaGrisPoste",
+			"BoutiqueCatalogo",
+			"PinturasRoja",
+			"ToldoVerdeBlanca",
+			"EmpenoJoyeria",
+			"VentanasRedondas",
+			"ZapateriaToldos"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_08_calle_boulevard_cabadas_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_08/ArtRoot/Calle_boulevard_cabadas",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 65.5,
+		"edificios": [
+			"FarmaciaAzulBlanca",
+			"EstambresMorada",
+			"PuestoSombreros",
+			"EsteticaGris"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_08_calle_boulevard_cabadas_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_08/ArtRoot/Calle_boulevard_cabadas",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 68.2,
+		"edificios": [
+			"VerdeToldoEsquina",
+			"FerreteriaNaranja",
+			"AzulTresPisos",
+			"LocalesToldoRosa",
+			"PortonEstacionamiento"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_08_calle_boulevard_mercado_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_08/ArtRoot/Calle_boulevard_mercado",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 65.6,
+		"edificios": [
+			"NovedadesLadrillo",
+			"MuebleriaTejado",
+			"MercadoRayado",
+			"FarmaciaAnuncio"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_08_calle_boulevard_mercado_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_08/ArtRoot/Calle_boulevard_mercado",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 67.0,
+		"edificios": [
+			"AmarillaToldoPlanta",
+			"MinitosAzul",
+			"AzulLadrillo",
+			"VerdeBalcones",
+			"MueblesOcre"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_08_calle_boulevard_mercado_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Ribera_08/ArtRoot/Calle_boulevard_mercado",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 65.6,
+		"edificios": [
+			"TelefoniaAzul",
+			"NaturistaAmarilla",
+			"BancoRojo",
+			"BlancaVentanaAncha",
+			"MosaicoRombos"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_09_calle_boulevard_cabadas_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_09/ArtRoot/Calle_boulevard_cabadas",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 67.6,
+		"edificios": [
+			"ArcosGuindas",
+			"BardaBlancaPlazuela",
+			"BardaPlazuela"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_09_calle_boulevard_cabadas_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_09/ArtRoot/Calle_boulevard_cabadas",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 66.8,
+		"edificios": [
+			"MercadoTechado",
+			"MercadoMuroAzul",
+			"CallejonMercado",
+			"NovedadesPuma",
+			"NovedadesRotulo",
+			"PersianaCafe",
+			"VitrinaAzul"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_09_calle_boulevard_mercado_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_09/ArtRoot/Calle_boulevard_mercado",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 67.1,
+		"edificios": [
+			"TiendaDelPuente",
+			"FondaLonaAzul",
+			"CafeCortinas",
+			"VidrioNegroLocales"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_10_calle_boulevard_norte_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_10/ArtRoot/Calle_boulevard_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 67.6,
+		"edificios": [
+			"AzulCallejon",
+			"AgricolaMonte",
+			"AbarrotesPulque",
+			"PatioArbolado"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_10_calle_boulevard_norte_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_10/ArtRoot/Calle_boulevard_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 67.8,
+		"edificios": [
+			"GrisTresNiveles",
+			"PlazaNaranja",
+			"PlazaLocales"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_10_calle_boulevard_norte_2.res",
+		"nodo": "Lejanas_2",
+		"padre": "Manzanas/Block_Ribera_10/ArtRoot/Calle_boulevard_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 66.6,
+		"edificios": [
+			"SuperMedida",
+			"LocalesMoradoAzul",
+			"CortinasGrises",
+			"RefaccionariaRoja",
+			"LlanteraBlanca"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_10_calle_boulevard_norte_3.res",
+		"nodo": "Lejanas_3",
+		"padre": "Manzanas/Block_Ribera_10/ArtRoot/Calle_boulevard_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 65.7,
+		"edificios": [
+			"NaranjaTablero",
+			"OficinasAgro",
+			"EstacionBomberos",
+			"PortonTejas",
+			"BlancaPortal",
+			"CremaJardineras",
+			"CasaGuinda"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_10_calle_boulevard_norte_4.res",
+		"nodo": "Lejanas_4",
+		"padre": "Manzanas/Block_Ribera_10/ArtRoot/Calle_boulevard_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 59.9,
+		"edificios": [
+			"BarZarape",
+			"CallejonReja",
+			"CarnitasLonaAmarilla",
+			"NutricionAnimal",
+			"AgroToldoVerde"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_10_calle_boulevard_norte_5.res",
+		"nodo": "Lejanas_5",
+		"padre": "Manzanas/Block_Ribera_10/ArtRoot/Calle_boulevard_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 66.1,
+		"edificios": [
+			"GrisPersianas",
+			"CocinasClosets",
+			"TorreNegraAzul",
+			"AdobeVieja",
+			"MueblesUno"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_10_calle_boulevard_norte_6.res",
+		"nodo": "Lejanas_6",
+		"padre": "Manzanas/Block_Ribera_10/ArtRoot/Calle_boulevard_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 66.0,
+		"edificios": [
+			"MueblesDos",
+			"MueblesTres",
+			"MueblesCuatro",
+			"BardaHules"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_10_calle_boulevard_norte_7.res",
+		"nodo": "Lejanas_7",
+		"padre": "Manzanas/Block_Ribera_10/ArtRoot/Calle_boulevard_norte",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 63.9,
+		"edificios": [
+			"TabiqueGrisEsquina",
+			"CremaVentanaArco",
+			"MentaDosPisos",
+			"LilaBalcon",
+			"DuraznoBalcon",
+			"LadrilloRojoBajo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_11_calle_margen_rio_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Ribera_11/ArtRoot/Calle_margen_rio",
+		"zona": "zone_03_ribera_puente"
+	},
+	{
+		"desde": 68.3,
+		"edificios": [
+			"RejaPatioTabique",
+			"BaldioVerde",
+			"TejabanLamina",
+			"BeigeDosPisos",
+			"AzulLadrilloAlto",
+			"TabiquePintas",
+			"PapasPorton",
+			"CoralLamina"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_11_calle_margen_rio_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Ribera_11/ArtRoot/Calle_margen_rio",
+		"zona": "zone_03_ribera_puente"
+	}
+]

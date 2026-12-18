@@ -1,0 +1,146 @@
+[gd_resource type="AnimationNodeBlendTree" format=3 uid="uid://cv2g6is2md5yd"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_4bfl7"]
+animation = &"apuntar"
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_125kj"]
+fadein_time = 0.06
+fadeout_time = 0.3
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ds7xp"]
+animation = &"aterrizar"
+
+[sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_0iqig"]
+
+[sub_resource type="AnimationNodeTransition" id="AnimationNodeTransition_ppt4s"]
+xfade_time = 0.14
+input_0/name = "suelo"
+input_0/auto_advance = false
+input_0/break_loop_at_end = false
+input_0/reset = false
+input_1/name = "aire"
+input_1/auto_advance = false
+input_1/break_loop_at_end = false
+input_1/reset = true
+input_2/name = "levantarse"
+input_2/auto_advance = false
+input_2/break_loop_at_end = false
+input_2/reset = true
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_1k8vx"]
+filter_enabled = true
+filters = ["Skeleton3D:Chest", "Skeleton3D:Head", "Skeleton3D:LeftHand", "Skeleton3D:LeftLowerArm", "Skeleton3D:LeftUpperArm", "Skeleton3D:Neck", "Skeleton3D:RightHand", "Skeleton3D:RightLowerArm", "Skeleton3D:RightUpperArm", "Skeleton3D:Spine"]
+fadein_time = 0.08
+fadeout_time = 0.35
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_3weob"]
+animation = &"levantarse"
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_1pgq5"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_8w03g"]
+animation = &"caminar"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fpdck"]
+animation = &"trotar"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_rbav2"]
+animation = &"correr"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_slamr"]
+animation = &"atras"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_d74ew"]
+animation = &"atras_trote"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_r4u6u"]
+animation = &"lado_der"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_8ko8o"]
+animation = &"lado_izq"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_aoev3"]
+animation = &"lado_der_trote"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_frjs0"]
+animation = &"lado_izq_trote"
+
+[sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_cmx0t"]
+min_space = Vector2(-3.5, -3.5)
+max_space = Vector2(3.5, 6.5)
+x_label = "derecha m/s"
+y_label = "adelante m/s"
+sync_mode = 1
+blend_point_0/node = SubResource("AnimationNodeAnimation_8w03g")
+blend_point_0/pos = Vector2(0.003, 1.12)
+blend_point_0/name = &"caminar"
+blend_point_1/node = SubResource("AnimationNodeAnimation_fpdck")
+blend_point_1/pos = Vector2(0.045, 2.782)
+blend_point_1/name = &"trotar"
+blend_point_2/node = SubResource("AnimationNodeAnimation_rbav2")
+blend_point_2/pos = Vector2(0.004, 6.187)
+blend_point_2/name = &"correr"
+blend_point_3/node = SubResource("AnimationNodeAnimation_slamr")
+blend_point_3/pos = Vector2(0.017, -2.105)
+blend_point_3/name = &"atras"
+blend_point_4/node = SubResource("AnimationNodeAnimation_d74ew")
+blend_point_4/pos = Vector2(-0.045, -2.782)
+blend_point_4/name = &"atras_trote"
+blend_point_5/node = SubResource("AnimationNodeAnimation_r4u6u")
+blend_point_5/pos = Vector2(1.189, -0.028)
+blend_point_5/name = &"lado_der"
+blend_point_6/node = SubResource("AnimationNodeAnimation_8ko8o")
+blend_point_6/pos = Vector2(-1.229, 0.009)
+blend_point_6/name = &"lado_izq"
+blend_point_7/node = SubResource("AnimationNodeAnimation_aoev3")
+blend_point_7/pos = Vector2(2.782, -0.045)
+blend_point_7/name = &"lado_der_trote"
+blend_point_8/node = SubResource("AnimationNodeAnimation_frjs0")
+blend_point_8/pos = Vector2(-2.782, 0.045)
+blend_point_8/name = &"lado_izq_trote"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_3bcok"]
+animation = &"reposo"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_jb6wg"]
+animation = &"salto"
+
+[sub_resource type="AnimationNodeTimeScale" id="AnimationNodeTimeScale_0nn4q"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_reni4"]
+animation = &"susto"
+
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_ylj73"]
+filter_enabled = true
+filters = ["Skeleton3D:Chest", "Skeleton3D:Spine"]
+
+[resource]
+nodes/pasos/node = SubResource("AnimationNodeBlendSpace2D_cmx0t")
+nodes/pasos/position = Vector2(0, 200)
+nodes/cadencia/node = SubResource("AnimationNodeTimeScale_0iqig")
+nodes/cadencia/position = Vector2(200, 200)
+nodes/reposo/node = SubResource("AnimationNodeAnimation_3bcok")
+nodes/reposo/position = Vector2(200, 0)
+nodes/mover/node = SubResource("AnimationNodeBlend2_1pgq5")
+nodes/mover/position = Vector2(400, 100)
+nodes/apuntar/node = SubResource("AnimationNodeAnimation_4bfl7")
+nodes/apuntar/position = Vector2(400, 300)
+nodes/torso/node = SubResource("AnimationNodeBlend2_ylj73")
+nodes/torso/position = Vector2(600, 100)
+nodes/susto/node = SubResource("AnimationNodeAnimation_reni4")
+nodes/susto/position = Vector2(600, 300)
+nodes/impacto/node = SubResource("AnimationNodeOneShot_1k8vx")
+nodes/impacto/position = Vector2(800, 100)
+nodes/salto/node = SubResource("AnimationNodeAnimation_jb6wg")
+nodes/salto/position = Vector2(800, 300)
+nodes/salto_ritmo/node = SubResource("AnimationNodeTimeScale_0nn4q")
+nodes/salto_ritmo/position = Vector2(1000, 300)
+nodes/levantarse/node = SubResource("AnimationNodeAnimation_3weob")
+nodes/levantarse/position = Vector2(1000, 450)
+nodes/estado/node = SubResource("AnimationNodeTransition_ppt4s")
+nodes/estado/position = Vector2(1200, 200)
+nodes/aterrizar/node = SubResource("AnimationNodeAnimation_ds7xp")
+nodes/aterrizar/position = Vector2(1200, 400)
+nodes/aterrizaje/node = SubResource("AnimationNodeOneShot_125kj")
+nodes/aterrizaje/position = Vector2(1400, 200)
+node_connections = [&"output", 0, &"aterrizaje", &"cadencia", 0, &"pasos", &"mover", 0, &"reposo", &"mover", 1, &"cadencia", &"torso", 0, &"mover", &"torso", 1, &"apuntar", &"impacto", 0, &"torso", &"impacto", 1, &"susto", &"salto_ritmo", 0, &"salto", &"estado", 0, &"impacto", &"estado", 1, &"salto_ritmo", &"estado", 2, &"levantarse", &"aterrizaje", 0, &"estado", &"aterrizaje", 1, &"aterrizar"]

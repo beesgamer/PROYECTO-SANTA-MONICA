@@ -1,0 +1,146 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://entities/world/mission_marker.gd" id="1_marker"]
+[ext_resource type="Shader" path="res://entities/world/mission_marker.gdshader" id="2_shader"]
+[ext_resource type="Material" path="res://assets/materials/dark_trim.tres" id="3_dark"]
+[ext_resource type="Material" path="res://assets/materials/vehicle_rim.tres" id="4_metal"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_marker"]
+height = 2.0
+radius = 1.8
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ring"]
+render_priority = 0
+shader = ExtResource("2_shader")
+shader_parameter/half_size = Vector2(1.5, 1.5)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ring"]
+material = SubResource("ShaderMaterial_ring")
+top_radius = 1.5
+bottom_radius = 1.5
+height = 0.03
+radial_segments = 48
+rings = 1
+cap_bottom = false
+
+[sub_resource type="BoxMesh" id="BoxMesh_case"]
+material = ExtResource("3_dark")
+size = Vector3(0.48, 0.12, 0.34)
+
+[sub_resource type="BoxMesh" id="BoxMesh_handle"]
+material = ExtResource("3_dark")
+size = Vector3(0.16, 0.03, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_latches"]
+material = ExtResource("4_metal")
+size = Vector3(0.3, 0.025, 0.35)
+
+[sub_resource type="StandardMaterial3D" id="Mat_cardboard"]
+albedo_color = Color(0.42, 0.31, 0.21, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_box"]
+material = SubResource("Mat_cardboard")
+size = Vector3(0.46, 0.3, 0.36)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tape"]
+material = ExtResource("3_dark")
+size = Vector3(0.07, 0.306, 0.366)
+
+[sub_resource type="StandardMaterial3D" id="Mat_wood"]
+albedo_color = Color(0.36, 0.27, 0.18, 1)
+roughness = 0.95
+
+[sub_resource type="BoxMesh" id="BoxMesh_plank"]
+material = SubResource("Mat_wood")
+size = Vector3(0.24, 0.03, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_runner"]
+material = SubResource("Mat_wood")
+size = Vector3(1.04, 0.09, 0.1)
+
+[node name="MissionMarker" type="Area3D"]
+collision_layer = 0
+collision_mask = 3
+monitorable = false
+script = ExtResource("1_marker")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CylinderShape3D_marker")
+
+[node name="ArtRoot" type="Node3D" parent="."]
+
+[node name="Ring" type="MeshInstance3D" parent="ArtRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.017, 0)
+cast_shadow = 0
+visibility_range_end = 120.0
+mesh = SubResource("CylinderMesh_ring")
+
+[node name="Briefcase" type="Node3D" parent="ArtRoot"]
+
+[node name="Case" type="MeshInstance3D" parent="ArtRoot/Briefcase"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+visibility_range_end = 70.0
+mesh = SubResource("BoxMesh_case")
+
+[node name="Handle" type="MeshInstance3D" parent="ArtRoot/Briefcase"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0.2)
+visibility_range_end = 30.0
+mesh = SubResource("BoxMesh_handle")
+
+[node name="Latches" type="MeshInstance3D" parent="ArtRoot/Briefcase"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0)
+visibility_range_end = 30.0
+mesh = SubResource("BoxMesh_latches")
+
+[node name="Package" type="Node3D" parent="ArtRoot"]
+visible = false
+
+[node name="Box" type="MeshInstance3D" parent="ArtRoot/Package"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+visibility_range_end = 70.0
+mesh = SubResource("BoxMesh_box")
+
+[node name="Tape" type="MeshInstance3D" parent="ArtRoot/Package"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.152, 0)
+visibility_range_end = 30.0
+mesh = SubResource("BoxMesh_tape")
+
+[node name="Pallet" type="Node3D" parent="ArtRoot"]
+visible = false
+
+[node name="RunnerA" type="MeshInstance3D" parent="ArtRoot/Pallet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.045, -0.34)
+visibility_range_end = 70.0
+mesh = SubResource("BoxMesh_runner")
+
+[node name="RunnerB" type="MeshInstance3D" parent="ArtRoot/Pallet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.045, 0.34)
+visibility_range_end = 70.0
+mesh = SubResource("BoxMesh_runner")
+
+[node name="PlankA" type="MeshInstance3D" parent="ArtRoot/Pallet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.105, 0)
+visibility_range_end = 70.0
+mesh = SubResource("BoxMesh_plank")
+
+[node name="PlankB" type="MeshInstance3D" parent="ArtRoot/Pallet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.105, 0)
+visibility_range_end = 70.0
+mesh = SubResource("BoxMesh_plank")
+
+[node name="PlankC" type="MeshInstance3D" parent="ArtRoot/Pallet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.105, 0)
+visibility_range_end = 70.0
+mesh = SubResource("BoxMesh_plank")
+
+[node name="Label" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+visibility_range_end = 14.0
+billboard = 1
+modulate = Color(0.96, 0.96, 0.94, 0.9)
+outline_modulate = Color(0, 0, 0, 0.6)
+text = "ENCARGO"
+font_size = 32
+outline_size = 6

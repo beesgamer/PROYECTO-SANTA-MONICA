@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Sistema y cachés
+.DS_Store
+__pycache__/
+override.cfg
+
+# Fotos de referencia (750 MB) y respaldos internos de los generadores: solo en el disco
+/refs/
+/tools/la_piedad/respaldo_*/

@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="VehicleModel" format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/compacto_shell.res" id="1_jyfwg"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/compacto_taxi.res" id="2_5vawu"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/compacto_taxi_texto.res" id="3_60dxc"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/compacto_greenhouse.res" id="4_6cyph"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/compacto_headlight.res" id="5_km5ew"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/compacto_roof.res" id="6_l0fd7"]
+[ext_resource type="Script" path="res://entities/vehicles/vehicle_model.gd" id="7_10h5r"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/compacto_taillight.res" id="8_xyvyk"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/compacto_trim.res" id="9_ysfxo"]
+
+[resource]
+script = ExtResource("7_10h5r")
+body = ExtResource("1_jyfwg")
+glass = ExtResource("4_6cyph")
+roof = ExtResource("6_l0fd7")
+trim = ExtResource("9_ysfxo")
+headlight = ExtResource("5_km5ew")
+taillight = ExtResource("8_xyvyk")
+extras = Array[ArrayMesh]([ExtResource("2_5vawu"), ExtResource("3_60dxc")])
+half_length = 1.98
+width = 1.87
+height = 1.5450000000000002
+headlight_position = Vector3(0.63, 0.655, -1.952204)
+taillight_position = Vector3(0.735, 0.8, 1.9446023)
+hood_height = 0.9850000000000001
+colors = Array[Color]([Color(0.9, 0.9, 0.87, 1)])
+paint_parameters = Dictionary[StringName, Variant]({
+&"arch_radius": 0.45999999999999996,
+&"band_color": Color(0.05, 0.27, 0.15, 1),
+&"band_y": Vector2(0.6, 0.645),
+&"bed_line": 99.0,
+&"belt": 0.935,
+&"door_lines": Vector3(-0.86, 0.3, 1),
+&"fascia": Vector2(-1.71, 1.76),
+&"fuel": Vector2(1.46, 0.84),
+&"gate": Vector2(0.64, 0.6),
+&"hood": Vector2(-1.9, -1.12),
+&"sill": 0.285,
+&"tail_z": 1.78,
+&"trunk": Vector2(99, 99)
+})

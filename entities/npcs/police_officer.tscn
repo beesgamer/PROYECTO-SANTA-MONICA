@@ -1,0 +1,65 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://entities/characters/humanoid_body.gd" id="humanoid_body"]
+
+[ext_resource type="Script" path="res://entities/npcs/police_officer.gd" id="1_officer"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/dark_trim.tres" id="mat_dark_trim"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/gun_metal.tres" id="mat_gun_metal"]
+[ext_resource type="StandardMaterial3D" path="res://assets/materials/tracer_unshaded.tres" id="mat_tracer_unshaded"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_officer"]
+radius = 0.3
+height = 1.72
+
+[sub_resource type="BoxMesh" id="BoxMesh_gun"]
+material = ExtResource("mat_gun_metal")
+size = Vector3(0.06, 0.1, 0.26)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tracer"]
+material = ExtResource("mat_tracer_unshaded")
+size = Vector3(0.03, 0.03, 1)
+
+[node name="PoliceOfficer" type="CharacterBody3D"]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_officer")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86, 0)
+shape = SubResource("CapsuleShape3D_officer")
+
+[node name="VisualPivot" type="Node3D" parent="."]
+
+[node name="ArtRoot" type="Node3D" parent="VisualPivot"]
+
+[node name="Humanoid" type="Node3D" parent="VisualPivot/ArtRoot" node_paths=PackedStringArray("weapon_socket")]
+script = ExtResource("humanoid_body")
+outfit = 1
+shirt_color = Color(0.07, 0.11, 0.26, 1)
+skin_color = Color(0.6, 0.43, 0.31, 1)
+visibility_end = 90.0
+weapon_socket = NodePath("../../WeaponSocket")
+
+[node name="WeaponSocket" type="Marker3D" parent="VisualPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, 1.3, -0.38)
+
+[node name="GunMesh" type="MeshInstance3D" parent="VisualPivot/WeaponSocket"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+cast_shadow = 0
+visibility_range_end = 40.0
+mesh = SubResource("BoxMesh_gun")
+
+[node name="Muzzle" type="Marker3D" parent="VisualPivot/WeaponSocket"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, -0.17)
+
+[node name="LineOfSightRay" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0)
+enabled = false
+target_position = Vector3(0, 0, -16)
+collision_mask = 3
+
+[node name="Tracer" type="MeshInstance3D" parent="."]
+top_level = true
+visible = false
+cast_shadow = 0
+mesh = SubResource("BoxMesh_tracer")

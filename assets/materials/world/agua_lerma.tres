@@ -1,0 +1,41 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ba582qo6guy81"]
+
+[ext_resource type="Shader" uid="uid://cefcsrm3ab5ia" path="res://assets/materials/world/agua.gdshader" id="1_s"]
+
+[sub_resource type="FastNoiseLite" id="n_a"]
+seed = 11
+frequency = 0.02
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="t_a"]
+noise = SubResource("n_a")
+seamless = true
+as_normal_map = true
+bump_strength = 6.0
+
+[sub_resource type="FastNoiseLite" id="n_b"]
+seed = 47
+frequency = 0.035
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="t_b"]
+noise = SubResource("n_b")
+seamless = true
+as_normal_map = true
+bump_strength = 4.0
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_s")
+shader_parameter/wave_a = SubResource("t_a")
+shader_parameter/wave_b = SubResource("t_b")
+shader_parameter/deep_color = Color(0.07, 0.11, 0.08, 1)
+shader_parameter/shallow_color = Color(0.2, 0.24, 0.15, 1)
+shader_parameter/use_vertex_color = false
+shader_parameter/flow = Vector2(-0.05, 0.012)
+shader_parameter/scale_a = 0.09
+shader_parameter/scale_b = 0.23
+shader_parameter/normal_strength = 0.55
+shader_parameter/roughness = 0.04
+shader_parameter/fresnel_power = 4.0
+shader_parameter/tiempo = 0.0

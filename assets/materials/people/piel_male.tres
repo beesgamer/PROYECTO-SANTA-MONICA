@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/materials/people/persona_piel.gdshader" id="s"]
+[ext_resource type="Texture2D" path="res://assets/models/people/persona_male_normal.png" id="normal_tex"]
+[ext_resource type="Texture2D" path="res://assets/textures/architecture/ruido_muros.png" id="ruido"]
+
+[resource]
+shader = ExtResource("s")
+shader_parameter/normal_tex = ExtResource("normal_tex")
+shader_parameter/ruido = ExtResource("ruido")

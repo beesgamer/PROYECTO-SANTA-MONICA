@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="VehicleModel" format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/suv_shell.res" id="1_b35j2"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/suv_greenhouse.res" id="2_or4pi"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/suv_headlight.res" id="3_oetk2"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/suv_roof.res" id="4_shk7j"]
+[ext_resource type="Script" path="res://entities/vehicles/vehicle_model.gd" id="5_2fbcm"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/suv_taillight.res" id="6_wopmd"]
+[ext_resource type="ArrayMesh" path="res://assets/models/vehicles/suv_trim.res" id="7_j2vsk"]
+
+[resource]
+script = ExtResource("5_2fbcm")
+body = ExtResource("1_b35j2")
+glass = ExtResource("2_or4pi")
+roof = ExtResource("4_shk7j")
+trim = ExtResource("7_j2vsk")
+headlight = ExtResource("3_oetk2")
+taillight = ExtResource("6_wopmd")
+half_length = 2.32
+width = 1.93
+height = 1.785
+headlight_position = Vector3(0.68, 0.83, -2.2858434)
+taillight_position = Vector3(0.8, 0.92, 2.273864)
+hood_height = 1.115
+colors = Array[Color]([Color(0.055, 0.06, 0.065, 1), Color(0.5, 0.5, 0.48, 1), Color(0.22, 0.05, 0.06, 1), Color(0.88, 0.88, 0.86, 1)])
+paint_parameters = Dictionary[StringName, Variant]({
+&"arch_radius": 0.48,
+&"bed_line": 99.0,
+&"belt": 1.065,
+&"door_lines": Vector3(-0.86, 0.28, 1.06),
+&"fascia": Vector2(-2.05, 2.1),
+&"fuel": Vector2(1.62, 0.96),
+&"gate": Vector2(0.7, 0.68),
+&"hood": Vector2(-2.22, -1.1),
+&"sill": 0.345,
+&"tail_z": 2.1199999999999997,
+&"trunk": Vector2(99, 99)
+})

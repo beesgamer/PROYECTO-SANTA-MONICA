@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/materials/streets/detalle_calle.gdshader" id="s"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground/detalle_albedo.png" id="a"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground/detalle_normal.png" id="n"]
+
+[resource]
+shader = ExtResource("s")
+shader_parameter/albedo_tex = ExtResource("a")
+shader_parameter/normal_tex = ExtResource("n")

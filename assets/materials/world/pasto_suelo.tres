@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/materials/world/suelo_escaneado.gdshader" id="s"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground/leafy_grass_diff.jpg" id="albedo_a"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground/leafy_grass_nor_gl.jpg" id="normal_a"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground/leafy_grass_arm.jpg" id="arm_a"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground/leafy_grass_diff.jpg" id="albedo_b"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground/leafy_grass_nor_gl.jpg" id="normal_b"]
+[ext_resource type="Texture2D" path="res://assets/textures/ground/leafy_grass_arm.jpg" id="arm_b"]
+[ext_resource type="Texture2D" path="res://assets/textures/architecture/ruido_muros.png" id="ruido"]
+
+[resource]
+shader = ExtResource("s")
+shader_parameter/albedo_a = ExtResource("albedo_a")
+shader_parameter/normal_a = ExtResource("normal_a")
+shader_parameter/arm_a = ExtResource("arm_a")
+shader_parameter/albedo_b = ExtResource("albedo_b")
+shader_parameter/normal_b = ExtResource("normal_b")
+shader_parameter/arm_b = ExtResource("arm_b")
+shader_parameter/ruido = ExtResource("ruido")
+shader_parameter/metros_a = 2.3
+shader_parameter/metros_b = 3.7
+shader_parameter/mezcla = 0.5
+shader_parameter/relieve = 1.0
+shader_parameter/variacion = 0.5
+shader_parameter/tinte_a = Color(0.62, 0.8, 0.5, 1)
+shader_parameter/tinte_b = Color(0.78, 0.82, 0.6, 1)

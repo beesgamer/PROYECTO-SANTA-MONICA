@@ -1,0 +1,9 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_laurel_lejos.res" id="157_qew0p"]
+
+[resource]
+transform_format = 1
+instance_count = 2
+mesh = ExtResource("157_qew0p")
+buffer = PackedFloat32Array(0.9046388, 0, -0.61252326, -2.4700012, 0, 1.0925, 0, 0.07000065, 0.61252326, 0, 0.9046388, 2.112503, -0.28318635, 0, 1.0551596, 2.4700012, 0, 1.0925, 0, -0.069999695, -1.0551596, 0, -0.28318635, -2.1124954)

@@ -1,0 +1,988 @@
+[gd_scene format=3 uid="uid://d3hfw37ausll4"]
+
+[ext_resource type="PackedScene" path="res://entities/player/player.tscn" id="1_player"]
+[ext_resource type="PackedScene" path="res://ui/touch_controls.tscn" id="2_touch"]
+[ext_resource type="Script" uid="uid://updddcqgflp3" path="res://ui/debug_monitor.gd" id="3_debug"]
+[ext_resource type="PackedScene" path="res://entities/vehicles/sedan_base.tscn" id="4_sedan"]
+[ext_resource type="PackedScene" path="res://ui/hud.tscn" id="5_hud"]
+[ext_resource type="PackedScene" path="res://entities/pickups/pickup_item.tscn" id="6_pickup"]
+[ext_resource type="PackedScene" path="res://entities/props/target_box.tscn" id="7_target"]
+[ext_resource type="Script" uid="uid://3ua5boo0nhl2" path="res://core/population_manager.gd" id="8_population"]
+[ext_resource type="PackedScene" path="res://entities/npcs/civilian_pedestrian.tscn" id="9_pedestrian"]
+[ext_resource type="PackedScene" path="res://entities/vehicles/traffic_car.tscn" id="10_traffic"]
+[ext_resource type="PackedScene" path="res://entities/vehicles/police_car.tscn" id="11_police"]
+[ext_resource type="Script" uid="uid://cii56yh8memlx" path="res://core/mission_manager.gd" id="12_mission"]
+[ext_resource type="PackedScene" path="res://entities/world/mission_marker.tscn" id="13_marker"]
+[ext_resource type="PackedScene" path="res://entities/npcs/police_officer.tscn" id="14_officer"]
+[ext_resource type="Script" uid="uid://f6w4h41gerc2" path="res://core/day_night_cycle.gd" id="15_daynight"]
+[ext_resource type="PackedScene" path="res://entities/vehicles/police_sedan.tscn" id="16_police_sedan"]
+[ext_resource type="PackedScene" path="res://world/test_shop.tscn" id="17_shop"]
+[ext_resource type="Script" path="res://core/explosion_pool.gd" id="18_explosions"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMaterial_main"]
+use_debanding = false
+
+[sub_resource type="Sky" id="Sky_main"]
+sky_material = SubResource("SkyMaterial_main")
+radiance_size = 1
+
+[sub_resource type="Environment" id="Environment_main"]
+background_mode = 2
+sky = SubResource("Sky_main")
+ambient_light_source = 3
+reflected_light_source = 2
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="Mat_floor"]
+albedo_color = Color(0.36, 0.42, 0.34, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_120x1x120_floor"]
+material = SubResource("Mat_floor")
+size = Vector3(120, 1, 197.56348)
+
+[sub_resource type="BoxShape3D" id="Shape_120x1x120_floor"]
+size = Vector3(120, 1, 196.37744)
+
+[sub_resource type="StandardMaterial3D" id="Mat_ramp"]
+albedo_color = Color(0.78, 0.66, 0.48, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_ramp_gentle"]
+material = SubResource("Mat_ramp")
+size = Vector3(4, 0.4, 10.437)
+
+[sub_resource type="BoxShape3D" id="Shape_ramp_gentle"]
+size = Vector3(4, 0.4, 10.437)
+
+[sub_resource type="StandardMaterial3D" id="Mat_block"]
+albedo_color = Color(0.55, 0.58, 0.66, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_4x2_09x4_block"]
+material = SubResource("Mat_block")
+size = Vector3(4, 2.09, 4)
+
+[sub_resource type="BoxShape3D" id="Shape_4x2_09x4_block"]
+size = Vector3(4, 2.09, 4)
+
+[sub_resource type="BoxMesh" id="Mesh_ramp_medium"]
+material = SubResource("Mat_ramp")
+size = Vector3(4, 0.4, 10.267)
+
+[sub_resource type="BoxShape3D" id="Shape_ramp_medium"]
+size = Vector3(4, 0.4, 10.267)
+
+[sub_resource type="BoxMesh" id="Mesh_4x2_75x4_block"]
+material = SubResource("Mat_block")
+size = Vector3(4, 2.75, 4)
+
+[sub_resource type="BoxShape3D" id="Shape_4x2_75x4_block"]
+size = Vector3(4, 2.75, 4)
+
+[sub_resource type="BoxMesh" id="Mesh_ramp_steep"]
+material = SubResource("Mat_ramp")
+size = Vector3(7.4766846, 0.4, 9.967)
+
+[sub_resource type="BoxShape3D" id="Shape_ramp_steep"]
+size = Vector3(7.6466064, 0.4, 9.967)
+
+[sub_resource type="BoxMesh" id="Mesh_2x0_5x2_block"]
+material = SubResource("Mat_block")
+size = Vector3(2, 0.5, 2)
+
+[sub_resource type="BoxShape3D" id="Shape_2x0_5x2_block"]
+size = Vector3(2, 0.5, 2)
+
+[sub_resource type="BoxMesh" id="Mesh_2x1x2_block"]
+material = SubResource("Mat_block")
+size = Vector3(2, 1, 2)
+
+[sub_resource type="BoxShape3D" id="Shape_2x1x2_block"]
+size = Vector3(2, 1, 2)
+
+[sub_resource type="BoxMesh" id="Mesh_2x1_2x2_block"]
+material = SubResource("Mat_block")
+size = Vector3(2, 1.2, 2)
+
+[sub_resource type="BoxShape3D" id="Shape_2x1_2x2_block"]
+size = Vector3(2, 1.2, 2)
+
+[sub_resource type="BoxMesh" id="Mesh_2x2_5x2_block"]
+material = SubResource("Mat_block")
+size = Vector3(2, 2.5, 2)
+
+[sub_resource type="BoxShape3D" id="Shape_2x2_5x2_block"]
+size = Vector3(2, 2.5, 2)
+
+[sub_resource type="StandardMaterial3D" id="Mat_wall"]
+albedo_color = Color(0.72, 0.36, 0.3, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_12x4x0_5_wall"]
+material = SubResource("Mat_wall")
+size = Vector3(12, 4, 0.5)
+
+[sub_resource type="BoxShape3D" id="Shape_12x4x0_5_wall"]
+size = Vector3(12, 4, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="Mat_boundary"]
+albedo_color = Color(0.45, 0.45, 0.48, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_122x2x1_boundary"]
+material = SubResource("Mat_boundary")
+size = Vector3(122, 2, 1)
+
+[sub_resource type="BoxShape3D" id="Shape_122x2x1_boundary"]
+size = Vector3(122, 2, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_1x2x120_boundary"]
+material = SubResource("Mat_boundary")
+size = Vector3(1, 2, 120)
+
+[sub_resource type="BoxShape3D" id="Shape_1x2x120_boundary"]
+size = Vector3(1, 2, 120)
+
+[sub_resource type="StandardMaterial3D" id="Mat_kerb_red"]
+albedo_color = Color(0.8, 0.12, 0.1, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_2_841x0_5x0_5_kerb_red"]
+material = SubResource("Mat_kerb_red")
+size = Vector3(2.841, 0.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="Shape_2_841x0_5x0_5_kerb_red"]
+size = Vector3(2.841, 0.5, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="Mat_kerb_white"]
+albedo_color = Color(0.92, 0.92, 0.92, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_2_841x0_5x0_5_kerb_white"]
+material = SubResource("Mat_kerb_white")
+size = Vector3(2.841, 0.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="Shape_2_841x0_5x0_5_kerb_white"]
+size = Vector3(2.841, 0.5, 0.5)
+
+[sub_resource type="BoxMesh" id="Mesh_3_082x0_5x0_5_kerb_red"]
+material = SubResource("Mat_kerb_red")
+size = Vector3(3.082, 0.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="Shape_3_082x0_5x0_5_kerb_red"]
+size = Vector3(3.082, 0.5, 0.5)
+
+[sub_resource type="BoxMesh" id="Mesh_3_082x0_5x0_5_kerb_white"]
+material = SubResource("Mat_kerb_white")
+size = Vector3(3.082, 0.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="Shape_3_082x0_5x0_5_kerb_white"]
+size = Vector3(3.082, 0.5, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="Mat_asphalt"]
+albedo_color = Color(0.16, 0.16, 0.18, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_3_023x0_02x10_asphalt"]
+material = SubResource("Mat_asphalt")
+size = Vector3(3.023, 0.02, 10)
+
+[sub_resource type="BoxMesh" id="Mesh_2_603x0_5x0_5_kerb_red"]
+material = SubResource("Mat_kerb_red")
+size = Vector3(2.603, 0.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="Shape_2_603x0_5x0_5_kerb_red"]
+size = Vector3(2.603, 0.5, 0.5)
+
+[sub_resource type="BoxMesh" id="Mesh_2_603x0_5x0_5_kerb_white"]
+material = SubResource("Mat_kerb_white")
+size = Vector3(2.603, 0.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="Shape_2_603x0_5x0_5_kerb_white"]
+size = Vector3(2.603, 0.5, 0.5)
+
+[sub_resource type="BoxMesh" id="Mesh_2_938x0_5x0_5_kerb_red"]
+material = SubResource("Mat_kerb_red")
+size = Vector3(2.938, 0.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="Shape_2_938x0_5x0_5_kerb_red"]
+size = Vector3(2.938, 0.5, 0.5)
+
+[sub_resource type="BoxMesh" id="Mesh_2_938x0_5x0_5_kerb_white"]
+material = SubResource("Mat_kerb_white")
+size = Vector3(2.938, 0.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="Shape_2_938x0_5x0_5_kerb_white"]
+size = Vector3(2.938, 0.5, 0.5)
+
+[sub_resource type="BoxMesh" id="Mesh_2_881x0_02x10_asphalt"]
+material = SubResource("Mat_asphalt")
+size = Vector3(2.881, 0.02, 10)
+
+[sub_resource type="BoxMesh" id="Mesh_113x0_02x5_asphalt"]
+material = SubResource("Mat_asphalt")
+size = Vector3(113, 0.02, 5)
+
+[sub_resource type="BoxMesh" id="Mesh_5x0_02x103_asphalt"]
+material = SubResource("Mat_asphalt")
+size = Vector3(5, 0.02, 103)
+
+[sub_resource type="Curve3D" id="Curve3D_circuit"]
+_data = {
+"points": PackedVector3Array(0, 0, 3.31, 0, 0, 0, 54, 0, 48, 0, 0, 0, 0, 0, -3.31, 54, 0, -48, 3.31, 0, 0, 0, 0, 0, 48, 0, -54, 0, 0, 0, -3.31, 0, 0, -48, 0, -54, 0, 0, -3.31, 0, 0, 0, -54, 0, -48, 0, 0, 0, 0, 0, 3.31, -54, 0, 48, -3.31, 0, 0, 0, 0, 0, -48, 0, 54, 0, 0, 0, 3.31, 0, 0, 48, 0, 54, 0, 0, 3.31, 0, 0, 0, 54, 0, 48),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 9
+
+[node name="Sprint1Arena" type="Node3D" unique_id=571979879]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=195448270]
+environment = SubResource("Environment_main")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=743382896]
+transform = Transform3D(0.819152, 0, -0.573576, -0.469846, 0.573576, -0.67101, 0.32899, 0.819152, 0.469846, 0, 10, 0)
+shadow_enabled = true
+directional_shadow_mode = 1
+directional_shadow_max_distance = 50.0
+
+[node name="DayNightCycle" type="Node" parent="." unique_id=23559460 node_paths=PackedStringArray("sun", "world_environment")]
+script = ExtResource("15_daynight")
+sun = NodePath("../DirectionalLight3D")
+world_environment = NodePath("../WorldEnvironment")
+
+[node name="Geometry" type="Node3D" parent="." unique_id=1683562765]
+
+[node name="Floor" type="StaticBody3D" parent="Geometry" unique_id=641213743]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Floor" unique_id=892050455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -38.78174)
+mesh = SubResource("Mesh_120x1x120_floor")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/Floor" unique_id=1301811012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -38.18872)
+shape = SubResource("Shape_120x1x120_floor")
+
+[node name="RampGentle" type="StaticBody3D" parent="Geometry" unique_id=1586838201]
+transform = Transform3D(1, 0, 0, 0, 0.978148, -0.207912, 0, 0.207912, 0.978148, 0, 0.8094, -9.8271)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/RampGentle" unique_id=2125112285]
+mesh = SubResource("Mesh_ramp_gentle")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/RampGentle" unique_id=1141764757]
+shape = SubResource("Shape_ramp_gentle")
+
+[node name="RampGentleTop" type="StaticBody3D" parent="Geometry" unique_id=10607632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.045, -16.89)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/RampGentleTop" unique_id=823594639]
+mesh = SubResource("Mesh_4x2_09x4_block")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/RampGentleTop" unique_id=342039415]
+shape = SubResource("Shape_4x2_09x4_block")
+
+[node name="RampMedium" type="StaticBody3D" parent="Geometry" unique_id=314212145]
+transform = Transform3D(1, 0, 0, 0, 0.961262, -0.275637, 0, 0.275637, 0.961262, -8, 1.1427, -6.8805)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/RampMedium" unique_id=770058739]
+mesh = SubResource("Mesh_ramp_medium")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/RampMedium" unique_id=357230080]
+shape = SubResource("Shape_ramp_medium")
+
+[node name="RampMediumTop" type="StaticBody3D" parent="Geometry" unique_id=1349369391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 1.375, -13.76)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/RampMediumTop" unique_id=1998975940]
+mesh = SubResource("Mesh_4x2_75x4_block")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/RampMediumTop" unique_id=571617237]
+shape = SubResource("Shape_4x2_75x4_block")
+
+[node name="RampSteep" type="StaticBody3D" parent="Geometry" unique_id=1028833677]
+transform = Transform3D(1, 0, 0, 0, 0.951057, -0.309017, 0, 0.309017, 0.951057, 8, 1.2698, -8.8222)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/RampSteep" unique_id=1066085263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2383423, 0, 0)
+mesh = SubResource("Mesh_ramp_steep")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/RampSteep" unique_id=915087667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3233032, 0, 0)
+shape = SubResource("Shape_ramp_steep")
+
+[node name="Step05" type="StaticBody3D" parent="Geometry" unique_id=965568772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0.25, 6)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Step05" unique_id=1838446729]
+mesh = SubResource("Mesh_2x0_5x2_block")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/Step05" unique_id=871191254]
+shape = SubResource("Shape_2x0_5x2_block")
+
+[node name="Step10" type="StaticBody3D" parent="Geometry" unique_id=1417431516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.5, 6)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Step10" unique_id=224143915]
+mesh = SubResource("Mesh_2x1x2_block")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/Step10" unique_id=578254706]
+shape = SubResource("Shape_2x1x2_block")
+
+[node name="Step12" type="StaticBody3D" parent="Geometry" unique_id=1706919414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 6)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Step12" unique_id=853359635]
+mesh = SubResource("Mesh_2x1_2x2_block")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/Step12" unique_id=1034389784]
+shape = SubResource("Shape_2x1_2x2_block")
+
+[node name="Block25" type="StaticBody3D" parent="Geometry" unique_id=488145076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.25, 6)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/Block25" unique_id=378235231]
+mesh = SubResource("Mesh_2x2_5x2_block")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/Block25" unique_id=1958899937]
+shape = SubResource("Shape_2x2_5x2_block")
+
+[node name="CameraWall" type="StaticBody3D" parent="Geometry" unique_id=895889252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 14)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/CameraWall" unique_id=1360623169]
+mesh = SubResource("Mesh_12x4x0_5_wall")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/CameraWall" unique_id=301657189]
+shape = SubResource("Shape_12x4x0_5_wall")
+
+[node name="BoundarySouth" type="StaticBody3D" parent="Geometry" unique_id=1981898707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 60.5)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/BoundarySouth" unique_id=940285120]
+mesh = SubResource("Mesh_122x2x1_boundary")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/BoundarySouth" unique_id=64571783]
+shape = SubResource("Shape_122x2x1_boundary")
+
+[node name="BoundaryWest" type="StaticBody3D" parent="Geometry" unique_id=1479174611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60.5, 1, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/BoundaryWest" unique_id=712683878]
+mesh = SubResource("Mesh_1x2x120_boundary")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/BoundaryWest" unique_id=445206330]
+shape = SubResource("Shape_1x2x120_boundary")
+
+[node name="BoundaryEast" type="StaticBody3D" parent="Geometry" unique_id=1204729314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.5, 1, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Geometry/BoundaryEast" unique_id=1202988846]
+mesh = SubResource("Mesh_1x2x120_boundary")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Geometry/BoundaryEast" unique_id=850084199]
+shape = SubResource("Shape_1x2x120_boundary")
+
+[node name="CurveHairpin" type="StaticBody3D" parent="Geometry" unique_id=2111476630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, 30)
+
+[node name="Kerb00" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=43376929]
+transform = Transform3D(0.980785, 0, 0.19509, 0, 1, 0, -0.19509, 0, 0.980785, 1.3656, 0.25, -6.8655)
+mesh = SubResource("Mesh_2_841x0_5x0_5_kerb_red")
+
+[node name="KerbShape00" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1544739369]
+transform = Transform3D(0.980785, 0, 0.19509, 0, 1, 0, -0.19509, 0, 0.980785, 1.3656, 0.25, -6.8655)
+shape = SubResource("Shape_2_841x0_5x0_5_kerb_red")
+
+[node name="Kerb01" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=809273644]
+transform = Transform3D(0.83147, 0, 0.55557, 0, 1, 0, -0.55557, 0, 0.83147, 3.889, 0.25, -5.8203)
+mesh = SubResource("Mesh_2_841x0_5x0_5_kerb_white")
+
+[node name="KerbShape01" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=28478401]
+transform = Transform3D(0.83147, 0, 0.55557, 0, 1, 0, -0.55557, 0, 0.83147, 3.889, 0.25, -5.8203)
+shape = SubResource("Shape_2_841x0_5x0_5_kerb_white")
+
+[node name="Kerb02" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=554140441]
+transform = Transform3D(0.55557, 0, 0.83147, 0, 1, 0, -0.83147, 0, 0.55557, 5.8203, 0.25, -3.889)
+mesh = SubResource("Mesh_2_841x0_5x0_5_kerb_red")
+
+[node name="KerbShape02" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1957057773]
+transform = Transform3D(0.55557, 0, 0.83147, 0, 1, 0, -0.83147, 0, 0.55557, 5.8203, 0.25, -3.889)
+shape = SubResource("Shape_2_841x0_5x0_5_kerb_red")
+
+[node name="Kerb03" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1894051319]
+transform = Transform3D(0.19509, 0, 0.980785, 0, 1, 0, -0.980785, 0, 0.19509, 6.8655, 0.25, -1.3656)
+mesh = SubResource("Mesh_2_841x0_5x0_5_kerb_white")
+
+[node name="KerbShape03" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=281725347]
+transform = Transform3D(0.19509, 0, 0.980785, 0, 1, 0, -0.980785, 0, 0.19509, 6.8655, 0.25, -1.3656)
+shape = SubResource("Shape_2_841x0_5x0_5_kerb_white")
+
+[node name="Kerb04" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1627716153]
+transform = Transform3D(-0.19509, 0, 0.980785, 0, 1, 0, -0.980785, 0, -0.19509, 6.8655, 0.25, 1.3656)
+mesh = SubResource("Mesh_2_841x0_5x0_5_kerb_red")
+
+[node name="KerbShape04" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=245823960]
+transform = Transform3D(-0.19509, 0, 0.980785, 0, 1, 0, -0.980785, 0, -0.19509, 6.8655, 0.25, 1.3656)
+shape = SubResource("Shape_2_841x0_5x0_5_kerb_red")
+
+[node name="Kerb05" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=678921655]
+transform = Transform3D(-0.55557, 0, 0.83147, 0, 1, 0, -0.83147, 0, -0.55557, 5.8203, 0.25, 3.889)
+mesh = SubResource("Mesh_2_841x0_5x0_5_kerb_white")
+
+[node name="KerbShape05" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=65101648]
+transform = Transform3D(-0.55557, 0, 0.83147, 0, 1, 0, -0.83147, 0, -0.55557, 5.8203, 0.25, 3.889)
+shape = SubResource("Shape_2_841x0_5x0_5_kerb_white")
+
+[node name="Kerb06" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1228788633]
+transform = Transform3D(-0.83147, 0, 0.55557, 0, 1, 0, -0.55557, 0, -0.83147, 3.889, 0.25, 5.8203)
+mesh = SubResource("Mesh_2_841x0_5x0_5_kerb_red")
+
+[node name="KerbShape06" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1791102831]
+transform = Transform3D(-0.83147, 0, 0.55557, 0, 1, 0, -0.55557, 0, -0.83147, 3.889, 0.25, 5.8203)
+shape = SubResource("Shape_2_841x0_5x0_5_kerb_red")
+
+[node name="Kerb07" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1230587986]
+transform = Transform3D(-0.980785, 0, 0.19509, 0, 1, 0, -0.19509, 0, -0.980785, 1.3656, 0.25, 6.8655)
+mesh = SubResource("Mesh_2_841x0_5x0_5_kerb_white")
+
+[node name="KerbShape07" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=53854818]
+transform = Transform3D(-0.980785, 0, 0.19509, 0, 1, 0, -0.19509, 0, -0.980785, 1.3656, 0.25, 6.8655)
+shape = SubResource("Shape_2_841x0_5x0_5_kerb_white")
+
+[node name="Kerb08" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1550326957]
+transform = Transform3D(0.996195, 0, 0.0871557, 0, 1, 0, -0.0871557, 0, 0.996195, 1.4816, 0.25, -16.9353)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_red")
+
+[node name="KerbShape08" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1219911171]
+transform = Transform3D(0.996195, 0, 0.0871557, 0, 1, 0, -0.0871557, 0, 0.996195, 1.4816, 0.25, -16.9353)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_red")
+
+[node name="Kerb09" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1674075739]
+transform = Transform3D(0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, 0.965926, 4.3999, 0.25, -16.4207)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_white")
+
+[node name="KerbShape09" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1511223922]
+transform = Transform3D(0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, 0.965926, 4.3999, 0.25, -16.4207)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_white")
+
+[node name="Kerb10" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1785188198]
+transform = Transform3D(0.906308, 0, 0.422618, 0, 1, 0, -0.422618, 0, 0.906308, 7.1845, 0.25, -15.4072)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_red")
+
+[node name="KerbShape10" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=2121549545]
+transform = Transform3D(0.906308, 0, 0.422618, 0, 1, 0, -0.422618, 0, 0.906308, 7.1845, 0.25, -15.4072)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_red")
+
+[node name="Kerb11" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1639672524]
+transform = Transform3D(0.819152, 0, 0.573576, 0, 1, 0, -0.573576, 0, 0.819152, 9.7508, 0.25, -13.9256)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_white")
+
+[node name="KerbShape11" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1182252369]
+transform = Transform3D(0.819152, 0, 0.573576, 0, 1, 0, -0.573576, 0, 0.819152, 9.7508, 0.25, -13.9256)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_white")
+
+[node name="Kerb12" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=635603322]
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 12.0208, 0.25, -12.0208)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_red")
+
+[node name="KerbShape12" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=860810512]
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 12.0208, 0.25, -12.0208)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_red")
+
+[node name="Kerb13" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1326703486]
+transform = Transform3D(0.573576, 0, 0.819152, 0, 1, 0, -0.819152, 0, 0.573576, 13.9256, 0.25, -9.7508)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_white")
+
+[node name="KerbShape13" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=501232869]
+transform = Transform3D(0.573576, 0, 0.819152, 0, 1, 0, -0.819152, 0, 0.573576, 13.9256, 0.25, -9.7508)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_white")
+
+[node name="Kerb14" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1641070334]
+transform = Transform3D(0.422618, 0, 0.906308, 0, 1, 0, -0.906308, 0, 0.422618, 15.4072, 0.25, -7.1845)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_red")
+
+[node name="KerbShape14" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1169573499]
+transform = Transform3D(0.422618, 0, 0.906308, 0, 1, 0, -0.906308, 0, 0.422618, 15.4072, 0.25, -7.1845)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_red")
+
+[node name="Kerb15" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1722305904]
+transform = Transform3D(0.258819, 0, 0.965926, 0, 1, 0, -0.965926, 0, 0.258819, 16.4207, 0.25, -4.3999)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_white")
+
+[node name="KerbShape15" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1239191410]
+transform = Transform3D(0.258819, 0, 0.965926, 0, 1, 0, -0.965926, 0, 0.258819, 16.4207, 0.25, -4.3999)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_white")
+
+[node name="Kerb16" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1362120536]
+transform = Transform3D(0.0871557, 0, 0.996195, 0, 1, 0, -0.996195, 0, 0.0871557, 16.9353, 0.25, -1.4816)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_red")
+
+[node name="KerbShape16" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=686410068]
+transform = Transform3D(0.0871557, 0, 0.996195, 0, 1, 0, -0.996195, 0, 0.0871557, 16.9353, 0.25, -1.4816)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_red")
+
+[node name="Kerb17" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1008796154]
+transform = Transform3D(-0.0871557, 0, 0.996195, 0, 1, 0, -0.996195, 0, -0.0871557, 16.9353, 0.25, 1.4816)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_white")
+
+[node name="KerbShape17" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1997826870]
+transform = Transform3D(-0.0871557, 0, 0.996195, 0, 1, 0, -0.996195, 0, -0.0871557, 16.9353, 0.25, 1.4816)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_white")
+
+[node name="Kerb18" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=976574362]
+transform = Transform3D(-0.258819, 0, 0.965926, 0, 1, 0, -0.965926, 0, -0.258819, 16.4207, 0.25, 4.3999)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_red")
+
+[node name="KerbShape18" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=150485773]
+transform = Transform3D(-0.258819, 0, 0.965926, 0, 1, 0, -0.965926, 0, -0.258819, 16.4207, 0.25, 4.3999)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_red")
+
+[node name="Kerb19" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1636442706]
+transform = Transform3D(-0.422618, 0, 0.906308, 0, 1, 0, -0.906308, 0, -0.422618, 15.4072, 0.25, 7.1845)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_white")
+
+[node name="KerbShape19" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1539095377]
+transform = Transform3D(-0.422618, 0, 0.906308, 0, 1, 0, -0.906308, 0, -0.422618, 15.4072, 0.25, 7.1845)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_white")
+
+[node name="Kerb20" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=563811721]
+transform = Transform3D(-0.573576, 0, 0.819152, 0, 1, 0, -0.819152, 0, -0.573576, 13.9256, 0.25, 9.7508)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_red")
+
+[node name="KerbShape20" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=97236667]
+transform = Transform3D(-0.573576, 0, 0.819152, 0, 1, 0, -0.819152, 0, -0.573576, 13.9256, 0.25, 9.7508)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_red")
+
+[node name="Kerb21" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1348795518]
+transform = Transform3D(-0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, -0.707107, 12.0208, 0.25, 12.0208)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_white")
+
+[node name="KerbShape21" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=868028082]
+transform = Transform3D(-0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, -0.707107, 12.0208, 0.25, 12.0208)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_white")
+
+[node name="Kerb22" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1945394750]
+transform = Transform3D(-0.819152, 0, 0.573576, 0, 1, 0, -0.573576, 0, -0.819152, 9.7508, 0.25, 13.9256)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_red")
+
+[node name="KerbShape22" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1899709604]
+transform = Transform3D(-0.819152, 0, 0.573576, 0, 1, 0, -0.573576, 0, -0.819152, 9.7508, 0.25, 13.9256)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_red")
+
+[node name="Kerb23" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=253646194]
+transform = Transform3D(-0.906308, 0, 0.422618, 0, 1, 0, -0.422618, 0, -0.906308, 7.1845, 0.25, 15.4072)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_white")
+
+[node name="KerbShape23" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=345936938]
+transform = Transform3D(-0.906308, 0, 0.422618, 0, 1, 0, -0.422618, 0, -0.906308, 7.1845, 0.25, 15.4072)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_white")
+
+[node name="Kerb24" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=773680510]
+transform = Transform3D(-0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, -0.965926, 4.3999, 0.25, 16.4207)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_red")
+
+[node name="KerbShape24" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=532648789]
+transform = Transform3D(-0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, -0.965926, 4.3999, 0.25, 16.4207)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_red")
+
+[node name="Kerb25" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=79447947]
+transform = Transform3D(-0.996195, 0, 0.0871557, 0, 1, 0, -0.0871557, 0, -0.996195, 1.4816, 0.25, 16.9353)
+mesh = SubResource("Mesh_3_082x0_5x0_5_kerb_white")
+
+[node name="KerbShape25" type="CollisionShape3D" parent="Geometry/CurveHairpin" unique_id=1635237431]
+transform = Transform3D(-0.996195, 0, 0.0871557, 0, 1, 0, -0.0871557, 0, -0.996195, 1.4816, 0.25, 16.9353)
+shape = SubResource("Shape_3_082x0_5x0_5_kerb_white")
+
+[node name="Asphalt00" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1484165079]
+transform = Transform3D(0.996195, 0, 0.0871557, 0, 1, 0, -0.0871557, 0, 0.996195, 1.0459, 0.011, -11.9543)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt01" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1749013938]
+transform = Transform3D(0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, 0.965926, 3.1058, 0.011, -11.5911)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt02" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=883435820]
+transform = Transform3D(0.906308, 0, 0.422618, 0, 1, 0, -0.422618, 0, 0.906308, 5.0714, 0.011, -10.8757)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt03" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=16215155]
+transform = Transform3D(0.819152, 0, 0.573576, 0, 1, 0, -0.573576, 0, 0.819152, 6.8829, 0.011, -9.8298)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt04" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=485847597]
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 8.4853, 0.011, -8.4853)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt05" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=2108202633]
+transform = Transform3D(0.573576, 0, 0.819152, 0, 1, 0, -0.819152, 0, 0.573576, 9.8298, 0.011, -6.8829)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt06" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1616389378]
+transform = Transform3D(0.422618, 0, 0.906308, 0, 1, 0, -0.906308, 0, 0.422618, 10.8757, 0.011, -5.0714)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt07" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=982196883]
+transform = Transform3D(0.258819, 0, 0.965926, 0, 1, 0, -0.965926, 0, 0.258819, 11.5911, 0.011, -3.1058)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt08" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=2093026059]
+transform = Transform3D(0.0871557, 0, 0.996195, 0, 1, 0, -0.996195, 0, 0.0871557, 11.9543, 0.011, -1.0459)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt09" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1040092996]
+transform = Transform3D(-0.0871557, 0, 0.996195, 0, 1, 0, -0.996195, 0, -0.0871557, 11.9543, 0.011, 1.0459)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt10" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1581601360]
+transform = Transform3D(-0.258819, 0, 0.965926, 0, 1, 0, -0.965926, 0, -0.258819, 11.5911, 0.011, 3.1058)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt11" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=845322279]
+transform = Transform3D(-0.422618, 0, 0.906308, 0, 1, 0, -0.906308, 0, -0.422618, 10.8757, 0.011, 5.0714)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt12" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=2076614312]
+transform = Transform3D(-0.573576, 0, 0.819152, 0, 1, 0, -0.819152, 0, -0.573576, 9.8298, 0.011, 6.8829)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt13" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=33327302]
+transform = Transform3D(-0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, -0.707107, 8.4853, 0.011, 8.4853)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt14" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=854616802]
+transform = Transform3D(-0.819152, 0, 0.573576, 0, 1, 0, -0.573576, 0, -0.819152, 6.8829, 0.011, 9.8298)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt15" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=1820494116]
+transform = Transform3D(-0.906308, 0, 0.422618, 0, 1, 0, -0.422618, 0, -0.906308, 5.0714, 0.011, 10.8757)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt16" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=540721073]
+transform = Transform3D(-0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, -0.965926, 3.1058, 0.011, 11.5911)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="Asphalt17" type="MeshInstance3D" parent="Geometry/CurveHairpin" unique_id=475305400]
+transform = Transform3D(-0.996195, 0, 0.0871557, 0, 1, 0, -0.0871557, 0, -0.996195, 1.0459, 0.011, 11.9543)
+mesh = SubResource("Mesh_3_023x0_02x10_asphalt")
+
+[node name="CurveNinety" type="StaticBody3D" parent="Geometry" unique_id=892646700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30, 0, 32)
+
+[node name="Kerb00" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1575637840]
+transform = Transform3D(-0.987688, 0, -0.156434, 0, 1, 0, 0.156434, 0, -0.987688, -1.2515, 0.25, 7.9015)
+mesh = SubResource("Mesh_2_603x0_5x0_5_kerb_red")
+
+[node name="KerbShape00" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=343105276]
+transform = Transform3D(-0.987688, 0, -0.156434, 0, 1, 0, 0.156434, 0, -0.987688, -1.2515, 0.25, 7.9015)
+shape = SubResource("Shape_2_603x0_5x0_5_kerb_red")
+
+[node name="Kerb01" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1033959834]
+transform = Transform3D(-0.891007, 0, -0.45399, 0, 1, 0, 0.45399, 0, -0.891007, -3.6319, 0.25, 7.1281)
+mesh = SubResource("Mesh_2_603x0_5x0_5_kerb_white")
+
+[node name="KerbShape01" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=2113597724]
+transform = Transform3D(-0.891007, 0, -0.45399, 0, 1, 0, 0.45399, 0, -0.891007, -3.6319, 0.25, 7.1281)
+shape = SubResource("Shape_2_603x0_5x0_5_kerb_white")
+
+[node name="Kerb02" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1570455029]
+transform = Transform3D(-0.707107, 0, -0.707107, 0, 1, 0, 0.707107, 0, -0.707107, -5.6569, 0.25, 5.6569)
+mesh = SubResource("Mesh_2_603x0_5x0_5_kerb_red")
+
+[node name="KerbShape02" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=1594160385]
+transform = Transform3D(-0.707107, 0, -0.707107, 0, 1, 0, 0.707107, 0, -0.707107, -5.6569, 0.25, 5.6569)
+shape = SubResource("Shape_2_603x0_5x0_5_kerb_red")
+
+[node name="Kerb03" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1248852537]
+transform = Transform3D(-0.45399, 0, -0.891007, 0, 1, 0, 0.891007, 0, -0.45399, -7.1281, 0.25, 3.6319)
+mesh = SubResource("Mesh_2_603x0_5x0_5_kerb_white")
+
+[node name="KerbShape03" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=905812582]
+transform = Transform3D(-0.45399, 0, -0.891007, 0, 1, 0, 0.891007, 0, -0.45399, -7.1281, 0.25, 3.6319)
+shape = SubResource("Shape_2_603x0_5x0_5_kerb_white")
+
+[node name="Kerb04" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1068966391]
+transform = Transform3D(-0.156434, 0, -0.987688, 0, 1, 0, 0.987688, 0, -0.156434, -7.9015, 0.25, 1.2515)
+mesh = SubResource("Mesh_2_603x0_5x0_5_kerb_red")
+
+[node name="KerbShape04" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=93520011]
+transform = Transform3D(-0.156434, 0, -0.987688, 0, 1, 0, 0.987688, 0, -0.156434, -7.9015, 0.25, 1.2515)
+shape = SubResource("Shape_2_603x0_5x0_5_kerb_red")
+
+[node name="Kerb05" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=322911606]
+transform = Transform3D(-0.996917, 0, -0.0784591, 0, 1, 0, 0.0784591, 0, -0.996917, -1.4123, 0.25, 17.9445)
+mesh = SubResource("Mesh_2_938x0_5x0_5_kerb_red")
+
+[node name="KerbShape05" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=1441022581]
+transform = Transform3D(-0.996917, 0, -0.0784591, 0, 1, 0, 0.0784591, 0, -0.996917, -1.4123, 0.25, 17.9445)
+shape = SubResource("Shape_2_938x0_5x0_5_kerb_red")
+
+[node name="Kerb06" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=398968943]
+transform = Transform3D(-0.97237, 0, -0.233445, 0, 1, 0, 0.233445, 0, -0.97237, -4.202, 0.25, 17.5027)
+mesh = SubResource("Mesh_2_938x0_5x0_5_kerb_white")
+
+[node name="KerbShape06" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=698228813]
+transform = Transform3D(-0.97237, 0, -0.233445, 0, 1, 0, 0.233445, 0, -0.97237, -4.202, 0.25, 17.5027)
+shape = SubResource("Shape_2_938x0_5x0_5_kerb_white")
+
+[node name="Kerb07" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1757575161]
+transform = Transform3D(-0.92388, 0, -0.382683, 0, 1, 0, 0.382683, 0, -0.92388, -6.8883, 0.25, 16.6298)
+mesh = SubResource("Mesh_2_938x0_5x0_5_kerb_red")
+
+[node name="KerbShape07" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=2136188802]
+transform = Transform3D(-0.92388, 0, -0.382683, 0, 1, 0, 0.382683, 0, -0.92388, -6.8883, 0.25, 16.6298)
+shape = SubResource("Shape_2_938x0_5x0_5_kerb_red")
+
+[node name="Kerb08" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=908719507]
+transform = Transform3D(-0.85264, 0, -0.522499, 0, 1, 0, 0.522499, 0, -0.85264, -9.405, 0.25, 15.3475)
+mesh = SubResource("Mesh_2_938x0_5x0_5_kerb_white")
+
+[node name="KerbShape08" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=597781262]
+transform = Transform3D(-0.85264, 0, -0.522499, 0, 1, 0, 0.522499, 0, -0.85264, -9.405, 0.25, 15.3475)
+shape = SubResource("Shape_2_938x0_5x0_5_kerb_white")
+
+[node name="Kerb09" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=297143517]
+transform = Transform3D(-0.760406, 0, -0.649448, 0, 1, 0, 0.649448, 0, -0.760406, -11.6901, 0.25, 13.6873)
+mesh = SubResource("Mesh_2_938x0_5x0_5_kerb_red")
+
+[node name="KerbShape09" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=866695565]
+transform = Transform3D(-0.760406, 0, -0.649448, 0, 1, 0, 0.649448, 0, -0.760406, -11.6901, 0.25, 13.6873)
+shape = SubResource("Shape_2_938x0_5x0_5_kerb_red")
+
+[node name="Kerb10" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=411179243]
+transform = Transform3D(-0.649448, 0, -0.760406, 0, 1, 0, 0.760406, 0, -0.649448, -13.6873, 0.25, 11.6901)
+mesh = SubResource("Mesh_2_938x0_5x0_5_kerb_white")
+
+[node name="KerbShape10" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=567183040]
+transform = Transform3D(-0.649448, 0, -0.760406, 0, 1, 0, 0.760406, 0, -0.649448, -13.6873, 0.25, 11.6901)
+shape = SubResource("Shape_2_938x0_5x0_5_kerb_white")
+
+[node name="Kerb11" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1192889961]
+transform = Transform3D(-0.522499, 0, -0.85264, 0, 1, 0, 0.85264, 0, -0.522499, -15.3475, 0.25, 9.405)
+mesh = SubResource("Mesh_2_938x0_5x0_5_kerb_red")
+
+[node name="KerbShape11" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=1515764632]
+transform = Transform3D(-0.522499, 0, -0.85264, 0, 1, 0, 0.85264, 0, -0.522499, -15.3475, 0.25, 9.405)
+shape = SubResource("Shape_2_938x0_5x0_5_kerb_red")
+
+[node name="Kerb12" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1251847489]
+transform = Transform3D(-0.382683, 0, -0.92388, 0, 1, 0, 0.92388, 0, -0.382683, -16.6298, 0.25, 6.8883)
+mesh = SubResource("Mesh_2_938x0_5x0_5_kerb_white")
+
+[node name="KerbShape12" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=1297903955]
+transform = Transform3D(-0.382683, 0, -0.92388, 0, 1, 0, 0.92388, 0, -0.382683, -16.6298, 0.25, 6.8883)
+shape = SubResource("Shape_2_938x0_5x0_5_kerb_white")
+
+[node name="Kerb13" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1487786908]
+transform = Transform3D(-0.233445, 0, -0.97237, 0, 1, 0, 0.97237, 0, -0.233445, -17.5027, 0.25, 4.202)
+mesh = SubResource("Mesh_2_938x0_5x0_5_kerb_red")
+
+[node name="KerbShape13" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=164200916]
+transform = Transform3D(-0.233445, 0, -0.97237, 0, 1, 0, 0.97237, 0, -0.233445, -17.5027, 0.25, 4.202)
+shape = SubResource("Shape_2_938x0_5x0_5_kerb_red")
+
+[node name="Kerb14" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=151255757]
+transform = Transform3D(-0.0784591, 0, -0.996917, 0, 1, 0, 0.996917, 0, -0.0784591, -17.9445, 0.25, 1.4123)
+mesh = SubResource("Mesh_2_938x0_5x0_5_kerb_white")
+
+[node name="KerbShape14" type="CollisionShape3D" parent="Geometry/CurveNinety" unique_id=274504404]
+transform = Transform3D(-0.0784591, 0, -0.996917, 0, 1, 0, 0.996917, 0, -0.0784591, -17.9445, 0.25, 1.4123)
+shape = SubResource("Shape_2_938x0_5x0_5_kerb_white")
+
+[node name="Asphalt00" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=489274121]
+transform = Transform3D(-0.996917, 0, -0.0784591, 0, 1, 0, 0.0784591, 0, -0.996917, -1.02, 0.011, 12.9599)
+mesh = SubResource("Mesh_2_881x0_02x10_asphalt")
+
+[node name="Asphalt01" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=94323555]
+transform = Transform3D(-0.97237, 0, -0.233445, 0, 1, 0, 0.233445, 0, -0.97237, -3.0348, 0.011, 12.6408)
+mesh = SubResource("Mesh_2_881x0_02x10_asphalt")
+
+[node name="Asphalt02" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=690849695]
+transform = Transform3D(-0.92388, 0, -0.382683, 0, 1, 0, 0.382683, 0, -0.92388, -4.9749, 0.011, 12.0104)
+mesh = SubResource("Mesh_2_881x0_02x10_asphalt")
+
+[node name="Asphalt03" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=668410520]
+transform = Transform3D(-0.85264, 0, -0.522499, 0, 1, 0, 0.522499, 0, -0.85264, -6.7925, 0.011, 11.0843)
+mesh = SubResource("Mesh_2_881x0_02x10_asphalt")
+
+[node name="Asphalt04" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1263515007]
+transform = Transform3D(-0.760406, 0, -0.649448, 0, 1, 0, 0.649448, 0, -0.760406, -8.4428, 0.011, 9.8853)
+mesh = SubResource("Mesh_2_881x0_02x10_asphalt")
+
+[node name="Asphalt05" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1364414651]
+transform = Transform3D(-0.649448, 0, -0.760406, 0, 1, 0, 0.760406, 0, -0.649448, -9.8853, 0.011, 8.4428)
+mesh = SubResource("Mesh_2_881x0_02x10_asphalt")
+
+[node name="Asphalt06" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1324179776]
+transform = Transform3D(-0.522499, 0, -0.85264, 0, 1, 0, 0.85264, 0, -0.522499, -11.0843, 0.011, 6.7925)
+mesh = SubResource("Mesh_2_881x0_02x10_asphalt")
+
+[node name="Asphalt07" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=463814961]
+transform = Transform3D(-0.382683, 0, -0.92388, 0, 1, 0, 0.92388, 0, -0.382683, -12.0104, 0.011, 4.9749)
+mesh = SubResource("Mesh_2_881x0_02x10_asphalt")
+
+[node name="Asphalt08" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=1883391840]
+transform = Transform3D(-0.233445, 0, -0.97237, 0, 1, 0, 0.97237, 0, -0.233445, -12.6408, 0.011, 3.0348)
+mesh = SubResource("Mesh_2_881x0_02x10_asphalt")
+
+[node name="Asphalt09" type="MeshInstance3D" parent="Geometry/CurveNinety" unique_id=2076254507]
+transform = Transform3D(-0.0784591, 0, -0.996917, 0, 1, 0, 0.996917, 0, -0.0784591, -12.9599, 0.011, 1.02)
+mesh = SubResource("Mesh_2_881x0_02x10_asphalt")
+
+[node name="RoadNorth" type="MeshInstance3D" parent="Geometry" unique_id=437902308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.011, -54)
+mesh = SubResource("Mesh_113x0_02x5_asphalt")
+
+[node name="RoadSouth" type="MeshInstance3D" parent="Geometry" unique_id=59037015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.011, 54)
+mesh = SubResource("Mesh_113x0_02x5_asphalt")
+
+[node name="RoadWest" type="MeshInstance3D" parent="Geometry" unique_id=1643750521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -54, 0.012, 0)
+mesh = SubResource("Mesh_5x0_02x103_asphalt")
+
+[node name="RoadEast" type="MeshInstance3D" parent="Geometry" unique_id=1871535796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54, 0.012, 0)
+mesh = SubResource("Mesh_5x0_02x103_asphalt")
+
+[node name="Player" parent="." unique_id=354736717 node_paths=PackedStringArray("safe_point") instance=ExtResource("1_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+safe_point = NodePath("../SafePoint")
+
+[node name="SafePoint" type="Marker3D" parent="." unique_id=894954684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 2)
+
+[node name="SedanBase" parent="." unique_id=2101856639 instance=ExtResource("4_sedan")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.3, -1)
+
+[node name="Pickups" type="Node3D" parent="." unique_id=1132837069]
+
+[node name="PickupMoney" parent="Pickups" unique_id=1442445431 instance=ExtResource("6_pickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 2.5)
+
+[node name="PickupHealth" parent="Pickups" unique_id=258982628 instance=ExtResource("6_pickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 2.5)
+pickup_type = "health"
+
+[node name="PickupAmmo" parent="Pickups" unique_id=309080673 instance=ExtResource("6_pickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -2.5)
+pickup_type = "ammo"
+amount = 30
+
+[node name="Targets" type="Node3D" parent="." unique_id=1536792163]
+
+[node name="TargetBoxA" parent="Targets" unique_id=1715421721 instance=ExtResource("7_target")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0.5, -10)
+
+[node name="TargetBoxB" parent="Targets" unique_id=2057066873 instance=ExtResource("7_target")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3, 0.5, -10)
+
+[node name="TrafficCircuit" type="Path3D" parent="." unique_id=885601830]
+curve = SubResource("Curve3D_circuit")
+
+[node name="PedestrianWaypoints" type="Node3D" parent="." unique_id=739917250]
+
+[node name="WP00" type="Marker3D" parent="PedestrianWaypoints" unique_id=1964222074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25, 0, -25)
+
+[node name="WP01" type="Marker3D" parent="PedestrianWaypoints" unique_id=124054755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -30)
+
+[node name="WP02" type="Marker3D" parent="PedestrianWaypoints" unique_id=1772287720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, -25)
+
+[node name="WP03" type="Marker3D" parent="PedestrianWaypoints" unique_id=663576495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -10)
+
+[node name="WP04" type="Marker3D" parent="PedestrianWaypoints" unique_id=827620686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 5)
+
+[node name="WP05" type="Marker3D" parent="PedestrianWaypoints" unique_id=377370003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -5)
+
+[node name="WP06" type="Marker3D" parent="PedestrianWaypoints" unique_id=45244999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, -5)
+
+[node name="WP07" type="Marker3D" parent="PedestrianWaypoints" unique_id=2098519479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, 0)
+
+[node name="WP08" type="Marker3D" parent="PedestrianWaypoints" unique_id=236623897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -38)
+
+[node name="WP09" type="Marker3D" parent="PedestrianWaypoints" unique_id=1469803434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, -40)
+
+[node name="WP10" type="Marker3D" parent="PedestrianWaypoints" unique_id=1420052854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 15)
+
+[node name="WP11" type="Marker3D" parent="PedestrianWaypoints" unique_id=1505141171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 20)
+
+[node name="WP12" type="Marker3D" parent="PedestrianWaypoints" unique_id=382600648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 30)
+
+[node name="WP13" type="Marker3D" parent="PedestrianWaypoints" unique_id=859089626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 42)
+
+[node name="WP14" type="Marker3D" parent="PedestrianWaypoints" unique_id=163971074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 42)
+
+[node name="WP15" type="Marker3D" parent="PedestrianWaypoints" unique_id=1518479583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 8)
+
+[node name="Police" type="Node3D" parent="." unique_id=223889411]
+
+[node name="PoliceCar1" parent="Police" unique_id=1948713254 instance=ExtResource("11_police")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -47, 0, -16)
+
+[node name="PoliceCar2" parent="Police" unique_id=1828181899 instance=ExtResource("11_police")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54, 0, 20)
+start_state = 1
+
+[node name="MissionManager" type="Node3D" parent="." unique_id=1347100888 node_paths=PackedStringArray("start_marker", "pickup_marker", "dropoff_marker")]
+script = ExtResource("12_mission")
+start_marker = NodePath("StartMarker")
+pickup_marker = NodePath("PickupMarker")
+dropoff_marker = NodePath("DropoffMarker")
+
+[node name="StartMarker" parent="MissionManager" unique_id=1376095383 instance=ExtResource("13_marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -2)
+
+[node name="PickupMarker" parent="MissionManager" unique_id=1542270864 instance=ExtResource("13_marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 0, -44)
+label_text = "RECOGIDA A"
+marker_color = Color(0.6, 0.76, 0.86, 0.35)
+prop = 1
+start_active = false
+
+[node name="DropoffMarker" parent="MissionManager" unique_id=208201921 instance=ExtResource("13_marker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 38)
+label_text = "ENTREGA B"
+marker_color = Color(0.58, 0.78, 0.62, 0.35)
+prop = 2
+start_active = false
+
+[node name="PopulationManager" type="Node3D" parent="." unique_id=1435861474 node_paths=PackedStringArray("player", "traffic_path", "waypoint_root", "police_root")]
+script = ExtResource("8_population")
+player = NodePath("../Player")
+traffic_path = NodePath("../TrafficCircuit")
+waypoint_root = NodePath("../PedestrianWaypoints")
+police_root = NodePath("../Police")
+pedestrian_scene = ExtResource("9_pedestrian")
+traffic_car_scene = ExtResource("10_traffic")
+drivable_car_scene = ExtResource("4_sedan")
+money_pickup_scene = ExtResource("6_pickup")
+police_officer_scene = ExtResource("14_officer")
+police_sedan_scene = ExtResource("16_police_sedan")
+traffic_pool_size = 9
+
+[node name="TestShop" parent="." instance=ExtResource("17_shop")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41, 0, 20)
+
+[node name="InteriorZone" parent="TestShop" index="2" node_paths=PackedStringArray("hide_when_inside")]
+hide_when_inside = [NodePath("../../Geometry/CurveNinety"), NodePath("../../Geometry/CurveHairpin"), NodePath("../../Targets")]
+
+[node name="ExplosionPool" type="Node3D" parent="."]
+script = ExtResource("18_explosions")
+
+[node name="TouchControls" parent="." unique_id=60826538 instance=ExtResource("2_touch")]
+
+[node name="HUD" parent="." unique_id=1194686103 instance=ExtResource("5_hud")]
+
+[node name="DebugMonitor" type="CanvasLayer" parent="." unique_id=58559566]
+layer = 100
+script = ExtResource("3_debug")
+
+[editable path="TestShop"]

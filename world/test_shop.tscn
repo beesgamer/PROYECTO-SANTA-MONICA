@@ -1,0 +1,179 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://world/interior_zone.tscn" id="1_zone"]
+[ext_resource type="PackedScene" path="res://world/shop_point.tscn" id="2_shop"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_wall"]
+albedo_color = Color(0.82, 0.7, 0.55, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_roof"]
+albedo_color = Color(0.5, 0.24, 0.18, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_tile"]
+albedo_color = Color(0.62, 0.6, 0.56, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_counter"]
+albedo_color = Color(0.36, 0.24, 0.15, 1)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_0p2_3p2_8"]
+material = SubResource("Mat_wall")
+size = Vector3(0.2, 3.2, 8)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_0p2_3p2_8"]
+size = Vector3(0.2, 3.2, 8)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_9p6_3p2_0p2"]
+material = SubResource("Mat_wall")
+size = Vector3(9.6, 3.2, 0.2)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_9p6_3p2_0p2"]
+size = Vector3(9.6, 3.2, 0.2)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_0p2_3p2_2p8"]
+material = SubResource("Mat_wall")
+size = Vector3(0.2, 3.2, 2.8)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_0p2_3p2_2p8"]
+size = Vector3(0.2, 3.2, 2.8)
+
+[sub_resource type="BoxMesh" id="Mesh_wall_0p2_0p7_2p4"]
+material = SubResource("Mat_wall")
+size = Vector3(0.2, 0.7, 2.4)
+
+[sub_resource type="BoxShape3D" id="Shape_wall_0p2_0p7_2p4"]
+size = Vector3(0.2, 0.7, 2.4)
+
+[sub_resource type="BoxMesh" id="Mesh_roof_10p4_0p2_8p4"]
+material = SubResource("Mat_roof")
+size = Vector3(10.4, 0.2, 8.4)
+
+[sub_resource type="BoxShape3D" id="Shape_roof_10p4_0p2_8p4"]
+size = Vector3(10.4, 0.2, 8.4)
+
+[sub_resource type="BoxMesh" id="Mesh_counter_0p8_1_6"]
+material = SubResource("Mat_counter")
+size = Vector3(0.8, 1, 6)
+
+[sub_resource type="BoxShape3D" id="Shape_counter_0p8_1_6"]
+size = Vector3(0.8, 1, 6)
+
+[sub_resource type="BoxMesh" id="Mesh_counter_3_1p6_0p5"]
+material = SubResource("Mat_counter")
+size = Vector3(3, 1.6, 0.5)
+
+[sub_resource type="BoxShape3D" id="Shape_counter_3_1p6_0p5"]
+size = Vector3(3, 1.6, 0.5)
+
+[sub_resource type="BoxMesh" id="Mesh_floor"]
+material = SubResource("Mat_tile")
+size = Vector3(9.6, 0.04, 7.6)
+
+[node name="TestShop" type="Node3D"]
+
+[node name="Structure" type="StaticBody3D" parent="."]
+
+[node name="FloorTiles" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+visibility_range_end = 120.0
+mesh = SubResource("Mesh_floor")
+
+[node name="WallWest" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9, 1.6, 0)
+visibility_range_end = 150.0
+mesh = SubResource("Mesh_wall_0p2_3p2_8")
+
+[node name="WallWestShape" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9, 1.6, 0)
+shape = SubResource("Shape_wall_0p2_3p2_8")
+
+[node name="WallNorth" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -3.9)
+visibility_range_end = 150.0
+mesh = SubResource("Mesh_wall_9p6_3p2_0p2")
+
+[node name="WallNorthShape" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -3.9)
+shape = SubResource("Shape_wall_9p6_3p2_0p2")
+
+[node name="WallSouth" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 3.9)
+visibility_range_end = 150.0
+mesh = SubResource("Mesh_wall_9p6_3p2_0p2")
+
+[node name="WallSouthShape" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 3.9)
+shape = SubResource("Shape_wall_9p6_3p2_0p2")
+
+[node name="WallEastA" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9, 1.6, -2.6)
+visibility_range_end = 150.0
+mesh = SubResource("Mesh_wall_0p2_3p2_2p8")
+
+[node name="WallEastAShape" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9, 1.6, -2.6)
+shape = SubResource("Shape_wall_0p2_3p2_2p8")
+
+[node name="WallEastB" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9, 1.6, 2.6)
+visibility_range_end = 150.0
+mesh = SubResource("Mesh_wall_0p2_3p2_2p8")
+
+[node name="WallEastBShape" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9, 1.6, 2.6)
+shape = SubResource("Shape_wall_0p2_3p2_2p8")
+
+[node name="Lintel" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9, 2.85, 0)
+visibility_range_end = 150.0
+mesh = SubResource("Mesh_wall_0p2_0p7_2p4")
+
+[node name="LintelShape" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9, 2.85, 0)
+shape = SubResource("Shape_wall_0p2_0p7_2p4")
+
+[node name="Roof" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3, 0)
+visibility_range_end = 150.0
+mesh = SubResource("Mesh_roof_10p4_0p2_8p4")
+
+[node name="RoofShape" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3, 0)
+shape = SubResource("Shape_roof_10p4_0p2_8p4")
+
+[node name="Counter" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7, 0.5, 0)
+visibility_range_end = 150.0
+mesh = SubResource("Mesh_counter_0p8_1_6")
+
+[node name="CounterShape" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.7, 0.5, 0)
+shape = SubResource("Shape_counter_0p8_1_6")
+
+[node name="Shelf" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.8, -3.5)
+visibility_range_end = 150.0
+mesh = SubResource("Mesh_counter_3_1p6_0p5")
+
+[node name="ShelfShape" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.8, -3.5)
+shape = SubResource("Shape_counter_3_1p6_0p5")
+
+[node name="Sign" type="Label3D" parent="."]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 5.02, 2.85, 0)
+visibility_range_end = 70.0
+text = "ABARROTES"
+font_size = 96
+outline_size = 18
+
+[node name="InteriorZone" parent="." instance=ExtResource("1_zone")]
+interior_name = "Tienda de Abarrotes"
+zone_size = Vector3(9.4, 3, 7.4)
+
+[node name="ShopAmmo" parent="." instance=ExtResource("2_shop")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2, 0.02, -1.6)
+
+[node name="ShopHealth" parent="." instance=ExtResource("2_shop")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2, 0.02, 1.6)
+item_type = "health"
+item_label = "BOTIQUÍN"
+amount = 50
