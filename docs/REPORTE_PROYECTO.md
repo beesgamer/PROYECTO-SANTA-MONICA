@@ -148,7 +148,7 @@ Haz una copia de seguridad antes de empezar.
 2. Jugar una partida completa en AUTO y anotar fallos.
 3. Arbustos de la plaza y cuartos acordes con el letrero.
 4. (Hecho) Audio básico: motor, pasos, disparos y ambiente. Sigue: música y voces.
-5. Manejo propio para cada vehículo (la pickup más pesada, el compacto más ágil).
+5. (Hecho) Manejo propio para cada vehículo (la pickup más pesada, el compacto más ágil).
 6. Iluminación nocturna.
 7. Más misiones y una historia corta.
 
