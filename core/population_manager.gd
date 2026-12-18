@@ -183,6 +183,9 @@ var _police_spawn_points: PackedVector3Array = PackedVector3Array()
 var _wanted_stars: int = 0
 var _player_vehicle: Node3D = null
 var _check_timer: float = 0.0
+## Turno de la revisión repartida: siguiente peatón y siguiente coche.
+var _next_pedestrian: int = 0
+var _next_traffic: int = 0
 var _is_built: bool = false
 var _rng: RandomNumberGenerator = RandomNumberGenerator.new()
 
@@ -202,14 +205,16 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if not _is_built:
 		return
+	# Cada peatón y cada coche se revisa una vez por check_interval, unos pocos en cada paso: todos
+	# a la vez daban un tirón de 20 ms con 100 peatones y 50 coches.
+	var focus: Vector3 = _get_focus_position()
+	var share: float = minf(delta / check_interval, 1.0)
+	_update_pedestrians(check_interval, focus, ceili(_pedestrians.size() * share))
+	_update_traffic(focus, ceili(_traffic.size() * share))
 	_check_timer += delta
 	if _check_timer < check_interval:
 		return
-	var elapsed: float = _check_timer
 	_check_timer = 0.0
-	var focus: Vector3 = _get_focus_position()
-	_update_pedestrians(elapsed, focus)
-	_update_traffic(focus)
 	_update_level_sedans(focus)
 	_update_police()
 
@@ -377,8 +382,10 @@ func _create_container(container_name: String) -> Node3D:
 
 # --- Reciclado ---------------------------------------------------------------------
 
-func _update_pedestrians(elapsed: float, focus: Vector3) -> void:
-	for index: int in _pedestrians.size():
+func _update_pedestrians(elapsed: float, focus: Vector3, count: int) -> void:
+	for step: int in count:
+		var index: int = _next_pedestrian
+		_next_pedestrian = (_next_pedestrian + 1) % _pedestrians.size()
 		var pedestrian: CivilianPedestrian = _pedestrians[index]
 		if not pedestrian.is_active():
 			_pedestrian_timers[index] -= elapsed
@@ -438,9 +445,12 @@ func _find_pedestrian_spawn(focus: Vector3, require_hidden: bool) -> int:
 		var index: int = (start + step) % _waypoints.size()
 		var point: Vector3 = _waypoints[index]
 		var distance: float = point.distance_to(focus)
-		if distance < spawn_min_distance or distance > spawn_max_distance or _is_occupied(point):
+		if distance < spawn_min_distance or distance > spawn_max_distance:
 			continue
-		if not _is_in_view(point + Vector3.UP):
+		var is_hidden: bool = not _is_in_view(point + Vector3.UP)
+		if (require_hidden and not is_hidden) or _is_occupied(point):
+			continue
+		if is_hidden:
 			return index
 		if fallback == -1:
 			fallback = index
@@ -455,8 +465,10 @@ func _is_occupied(point: Vector3) -> bool:
 	return false
 
 
-func _update_traffic(focus: Vector3) -> void:
-	for car: TrafficCar in _traffic:
+func _update_traffic(focus: Vector3, count: int) -> void:
+	for step: int in count:
+		var car: TrafficCar = _traffic[_next_traffic]
+		_next_traffic = (_next_traffic + 1) % _traffic.size()
 		if car.is_stolen():
 			var sedan: SedanBase = car.get_drivable_vehicle()
 			if sedan.is_driven():
