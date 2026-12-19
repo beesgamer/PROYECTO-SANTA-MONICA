@@ -166,6 +166,7 @@ func _ready() -> void:
 		_taillight_omni.position.z = model.half_length + 0.6
 		_health.hood_offset = Vector3(0.0, model.hood_height, -1.5)
 	_headlight.set_lenses(_art.get_headlight_lenses())
+	_headlight.lit_changed.connect(_art.set_tail_lights)
 	_headlight.set_powered(true)
 	_health.setup(self, _art)
 	_health.critical_reached.connect(_on_critical_reached)

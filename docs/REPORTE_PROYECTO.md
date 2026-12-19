@@ -71,7 +71,7 @@ Meta: 60 FPS a 1080p. Medido a 2912×1489 en la M5, recorriendo el circuito de l
 3. Variedad de vehículos: ya hay sedán, compacto, taxi, camioneta y pickup. Cada uno tiene su manejo (peso, aceleración, frenos y volante). Faltan moto y camión.
 4. Animación: ya hay movimientos capturados y caída física. Falta captura propia de pistola, pies adaptados a las cuestas y animación de subir y bajar del coche.
 5. Calles: flechas, líneas gastadas, basura, cables y mobiliario.
-6. Iluminación nocturna.
+6. Noche: cielo, ventanas y faros ya están. Faltan las luces de calle y fachada, que se colocan a mano.
 
 **Juego**
 1. Audio: faltan música, voces con diálogo, radio y sonidos de interfaz. Lo básico ya existe (`SoundDirector`).
@@ -149,7 +149,7 @@ Haz una copia de seguridad antes de empezar.
 3. Arbustos de la plaza y cuartos acordes con el letrero.
 4. (Hecho) Audio básico: motor, pasos, disparos y ambiente. Sigue: música y voces.
 5. (Hecho) Manejo propio para cada vehículo (la pickup más pesada, el compacto más ágil).
-6. Iluminación nocturna.
+6. (Hecho, salvo las luces de calle) Noche: luna, estrellas, ventanas y faros.
 7. Más misiones y una historia corta.
 
 ## 10. Ficha técnica

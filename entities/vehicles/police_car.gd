@@ -246,6 +246,7 @@ func _ready() -> void:
 	_art = VehicleArt.new(self, _art_root, _taillight_omni)
 	_art.add_mount(_siren)
 	_headlight.set_lenses(_art.get_headlight_lenses())
+	_headlight.lit_changed.connect(_art.set_tail_lights)
 	_build_door_zone()
 	_health.setup(self, _art)
 	_health.critical_reached.connect(_on_critical_reached)

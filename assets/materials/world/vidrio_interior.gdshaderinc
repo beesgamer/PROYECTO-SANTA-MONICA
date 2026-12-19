@@ -12,8 +12,9 @@ uniform sampler2D interiores : source_color, filter_linear_mipmap, repeat_disabl
 uniform sampler2D reflejo_calle : source_color, filter_linear_mipmap, repeat_enable, hint_default_transparent;
 uniform float luz_dia : hint_range(0.0, 1.0) = 1.0;
 uniform float encendidos : hint_range(0.0, 1.0) = 0.0;
+uniform float tiendas_abiertas : hint_range(0.0, 1.0) = 0.0;
 uniform float brillo_interior = 0.2;
-uniform float brillo_noche = 0.75;
+uniform float brillo_noche = 0.85;
 group_uniforms;
 
 const vec3 CUARTO = vec3(4.0, 3.0, 4.0);
@@ -93,8 +94,14 @@ vec3 interior_vidrio(vec2 vidrio, vec2 uv, float base, vec3 d, vec3 id, float hu
 	d.xy *= 0.75;
 	vec3 color = ver_cuarto(p, vec3(d.x * espejo, d.y, d.z), celda, huella / escala, distancia < 22.0 ? 20 : 6);
 	color *= mix(vec3(0.92, 0.97, 1.05), vec3(1.08, 1.0, 0.88), r3);
-	float prendida = step(r2, encendidos);
-	float luz = mix(prendida > 0.5 ? brillo_noche : 0.012, brillo_interior * mix(0.75, 1.15, r3), luz_dia);
+	float prendida = step(r2, tienda ? tiendas_abiertas : encendidos);
+	// De noche cada foco tiene su color (cálido en casi todas las casas, frío en algunas tiendas) y su fuerza.
+	float calidez = tienda ? smoothstep(0.25, 0.75, r3) : smoothstep(-0.5, 0.35, r3);
+	vec3 foco = mix(vec3(0.9, 1.0, 1.06), vec3(1.25, 0.88, 0.52), calidez) * mix(0.65, 1.2, fract(r3 * 7.0));
+	color *= mix(foco, vec3(1.0), luz_dia);
+	// Tienda cerrada: queda una luz de noche al fondo.
+	float apagada = tienda ? 0.035 : 0.012;
+	float luz = mix(prendida > 0.5 ? brillo_noche : apagada, brillo_interior * mix(0.75, 1.15, r3), luz_dia);
 	if (!tienda) {
 		float dentro = x + d.x / max(d.z, 0.2) * 0.1;
 		vec4 tela = cortina(dentro / (0.5 * vidrio.x), dentro, r2, r3);

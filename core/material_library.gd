@@ -16,6 +16,7 @@ static var _flashes: Dictionary[Color, StandardMaterial3D] = {}
 static var _brake_light: StandardMaterial3D
 static var _dust_mesh: QuadMesh
 static var _headlight_on: StandardMaterial3D
+static var _tail_light: StandardMaterial3D
 static var _spark_mesh: BoxMesh
 static var _charred: StandardMaterial3D
 static var _fade_ramp: Gradient
@@ -106,8 +107,19 @@ static func get_headlight_on() -> StandardMaterial3D:
 		_headlight_on.albedo_color = Color(1.0, 0.96, 0.85)
 		_headlight_on.emission_enabled = true
 		_headlight_on.emission = Color(1.0, 0.94, 0.8)
-		_headlight_on.emission_energy_multiplier = 2.5
+		_headlight_on.emission_energy_multiplier = 7.0
 	return _headlight_on
+
+
+## Luz trasera de posición: se ve roja de noche sin confundirse con el freno.
+static func get_tail_light() -> StandardMaterial3D:
+	if _tail_light == null:
+		_tail_light = StandardMaterial3D.new()
+		_tail_light.albedo_color = Color(0.35, 0.02, 0.015)
+		_tail_light.emission_enabled = true
+		_tail_light.emission = Color(1.0, 0.015, 0.01)
+		_tail_light.emission_energy_multiplier = 0.42
+	return _tail_light
 
 
 ## Chapa quemada de un vehículo destruido.

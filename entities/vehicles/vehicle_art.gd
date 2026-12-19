@@ -37,6 +37,8 @@ var _mount_rests: Array[Transform3D] = []
 var _lean: Vector3 = Vector3.ZERO
 var _wheel_spin: float = 0.0
 var _is_braking: bool = false
+## De noche y en marcha: luces traseras de posición.
+var _are_tail_lights_on: bool = false
 ## Destruido: todas las mallas con el material quemado y sus overrides guardados.
 var _is_wrecked: bool = false
 var _all_meshes: Array[MeshInstance3D] = []
@@ -148,10 +150,25 @@ func set_brake_lights(is_braking_now: bool) -> void:
 	if is_braking_now == _is_braking or _is_wrecked:
 		return
 	_is_braking = is_braking_now
-	var material: Material = MaterialLibrary.get_brake_light() if is_braking_now else null
+	_refresh_taillights()
+	_taillight_omni.set_lit(is_braking_now)
+
+
+## Luces de posición: las sigue VehicleHeadlight.lit_changed.
+func set_tail_lights(is_on: bool) -> void:
+	_are_tail_lights_on = is_on
+	if not _is_wrecked:
+		_refresh_taillights()
+
+
+func _refresh_taillights() -> void:
+	var material: Material = null
+	if _is_braking:
+		material = MaterialLibrary.get_brake_light()
+	elif _are_tail_lights_on:
+		material = MaterialLibrary.get_tail_light()
 	for lens: MeshInstance3D in _taillights:
 		lens.material_override = material
-	_taillight_omni.set_lit(is_braking_now)
 
 
 func is_braking() -> bool:

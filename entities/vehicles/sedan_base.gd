@@ -222,6 +222,7 @@ func _ready() -> void:
 	if model != null:
 		_fit_model()
 	_headlight.set_lenses(_art.get_headlight_lenses())
+	_headlight.lit_changed.connect(_art.set_tail_lights)
 	_health.setup(self, _art)
 	_health.critical_reached.connect(_on_critical_reached)
 	_health.wrecked.connect(_on_wrecked)
@@ -579,6 +580,7 @@ func _set_driven(is_driven: bool) -> void:
 	_touch_steer = 0.0
 	_touch_handbrake = false
 	_reverse_timer = 0.0
+	_headlight.set_main(is_driven)
 	_headlight.set_powered(is_driven)
 	set_deferred(&"contact_monitor", is_driven)
 	set_process(is_driven)

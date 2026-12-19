@@ -55,7 +55,7 @@ const DAYLIGHT_HOURS: float = SUNSET_HOUR - SUNRISE_HOUR
 
 const SUN_COLOR: Color = Color(1.0, 0.86, 0.66)
 const GOLDEN_COLOR: Color = Color(1.0, 0.6, 0.3)
-const MOON_COLOR: Color = Color(0.55, 0.68, 1.0)
+const MOON_COLOR: Color = Color(0.64, 0.75, 1.0)
 
 const DAY_TOP: Color = Color(0.16, 0.34, 0.66)
 const DAY_HORIZON: Color = Color(0.66, 0.74, 0.82)
@@ -63,8 +63,8 @@ const CLOUD_LIGHT: Color = Color(1.0, 0.98, 0.95)
 const CLOUD_SHADOW: Color = Color(0.5, 0.57, 0.67)
 const DUSK_TOP: Color = Color(0.2, 0.29, 0.52)
 const DUSK_HORIZON: Color = Color(0.96, 0.64, 0.38)
-const NIGHT_TOP: Color = Color(0.03, 0.045, 0.11)
-const NIGHT_HORIZON: Color = Color(0.09, 0.12, 0.22)
+const NIGHT_TOP: Color = Color(0.032, 0.045, 0.1)
+const NIGHT_HORIZON: Color = Color(0.1, 0.12, 0.19)
 ## El suelo del cielo es el color del horizonte oscurecido.
 const GROUND_DARKENING: float = 0.55
 
@@ -315,6 +315,7 @@ func _update_sky() -> void:
 	_set_sky_color(&"ground_bottom_color", ground)
 	var shader_sky: ShaderMaterial = _sky_material as ShaderMaterial
 	if shader_sky != null:
+		shader_sky.set_shader_parameter(&"noche", 1.0 - smoothstep(-14.0, -3.0, elevation))
 		shader_sky.set_shader_parameter(&"cloud_light", NIGHT_HORIZON.lerp(CLOUD_LIGHT, daylight).lerp(DUSK_HORIZON, dusk * 0.8).darkened(0.45 * twilight))
 		shader_sky.set_shader_parameter(&"cloud_shadow", NIGHT_TOP.lerp(CLOUD_SHADOW, daylight).lerp(DUSK_TOP, dusk * 0.5))
 
@@ -333,15 +334,19 @@ func _update_haze(elevation: float, daylight: float) -> void:
 		attributes.auto_exposure_max_sensitivity = lerpf(exposure_max_night, exposure_max_day, daylight)
 
 
-## Los cuartos se prenden al caer el sol (hasta 6 de cada 10) y de madrugada casi todos están apagados.
+## Las tiendas prenden al caer el sol y cierran entre las 20:30 y las 23:00. Las casas se van prendiendo
+## (hasta 6 de cada 10) y de madrugada casi todas están apagadas.
 func _update_windows(elevation: float) -> void:
 	var sunlight: float = smoothstep(-7.0, 12.0, elevation)
 	var evening: float = 0.6 * (1.0 - smoothstep(2.0, 12.0, elevation))
 	var late_hour: float = _hour if _hour > 12.0 else _hour + HOURS_PER_DAY
 	var late: float = smoothstep(22.0, 24.5, late_hour) * (1.0 - smoothstep(28.5, 30.0, late_hour))
+	var closing: float = smoothstep(20.5, 23.0, late_hour) * (1.0 - smoothstep(30.5, 32.0, late_hour))
+	var shops: float = lerpf(1.4 * evening, 0.14, closing)
 	for material: ShaderMaterial in GLASS_MATERIALS:
 		material.set_shader_parameter(&"luz_dia", sunlight)
-		material.set_shader_parameter(&"encendidos", lerpf(evening, 0.12, late))
+		material.set_shader_parameter(&"encendidos", lerpf(evening, 0.1, late))
+		material.set_shader_parameter(&"tiendas_abiertas", shops)
 
 
 func _on_debug_time_shift_requested(hours: float) -> void:
