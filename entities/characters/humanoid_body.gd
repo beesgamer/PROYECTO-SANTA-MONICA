@@ -27,6 +27,8 @@ extends Node3D
 
 enum Outfit { CIVILIAN, POLICE, PLAYER }
 enum FallState { NONE, FALLING, LYING, RISING }
+## Gestos de susto (los pone quien decide: CivilianPedestrian).
+enum Gesture { NONE, HANDS_UP, COWER }
 enum Weave { PLAIN, STRIPES, PLAID, DENIM, SHOE }
 
 const MODELS: Array[PackedScene] = [
@@ -59,6 +61,7 @@ const BACK_GAIT: Array[StringName] = [&"atras", &"atras_trote"]
 const SIDE_GAIT: Array[StringName] = [&"lado_der", &"lado_der_trote"]
 ## Duración del salto del jugador frente a la del actor.
 const JUMP_RATE: float = 0.62
+const EYE_HEIGHT: float = 1.6
 const AIR_GRACE: float = 0.1
 ## El ragdoll se congela cuando ningún hueso pasa de esta velocidad, o al cumplir el máximo.
 const REST_SPEED: float = 0.12
@@ -119,6 +122,10 @@ var _fall_state: FallState = FallState.NONE
 var _fall_time: float = 0.0
 var _rng: RandomNumberGenerator = RandomNumberGenerator.new()
 var _weapon_weight: float = 0.0
+var _gesture: Gesture = Gesture.NONE
+var _look_point: Vector3 = Vector3.ZERO
+var _is_looking: bool = false
+var _look: Vector2 = Vector2.ZERO  # giro y elevación (rad) ya suavizados
 var _aim_weight: float = 0.0
 
 
@@ -203,6 +210,7 @@ func _animate(delta: float, camera: Camera3D) -> void:
 	_lean = _lean.lerp(Vector2(bank, pitch), 1.0 - exp(-7.0 * delta))
 	_model.basis = Basis(Vector3.BACK, _lean.x) * Basis(Vector3.RIGHT, _lean.y) * Basis(Vector3.UP, PI)
 	_update_rig(camera)
+	_update_gesture(delta)
 	_tree.advance(delta)
 	_skeleton.advance(delta)
 
@@ -264,6 +272,40 @@ func _update_rig(camera: Camera3D) -> void:
 	_rig.aim_pitch = pitch * _aim_weight
 
 
+func _update_gesture(delta: float) -> void:
+	var ease_in: float = 1.0 - exp(-9.0 * delta)
+	_rig.hands_up_weight = lerpf(_rig.hands_up_weight, 1.0 if _gesture == Gesture.HANDS_UP else 0.0, ease_in)
+	_rig.cower_weight = lerpf(_rig.cower_weight, 1.0 if _gesture == Gesture.COWER else 0.0, ease_in)
+	_rig.look_weight = lerpf(_rig.look_weight, 1.0 if _is_looking else 0.0, 1.0 - exp(-6.0 * delta))
+	if not _is_looking:
+		return
+	var local: Vector3 = to_local(_look_point) - Vector3.UP * EYE_HEIGHT
+	var flat: float = Vector2(local.x, local.z).length()
+	if flat < 0.2:
+		return
+	# Justo a la espalda el lado no cambia de un cuadro a otro: sigue por donde iba.
+	var yaw: float = atan2(-local.x, -local.z)
+	if absf(yaw) > 2.6 and signf(yaw) != signf(_look.x):
+		yaw = -yaw
+	_look = _look.lerp(Vector2(clampf(yaw, -HumanoidRig.LOOK_YAW_MAX, HumanoidRig.LOOK_YAW_MAX), atan2(local.y, flat)), 1.0 - exp(-7.0 * delta))
+	_rig.look_yaw = _look.x
+	_rig.look_pitch = _look.y
+
+
+## Cuello y cabeza siguen este punto (global) hasta clear_look().
+func look_at_point(point: Vector3) -> void:
+	_look_point = point
+	_is_looking = true
+
+
+func clear_look() -> void:
+	_is_looking = false
+
+
+func set_gesture(gesture: Gesture) -> void:
+	_gesture = gesture
+
+
 func _held_gun() -> MeshInstance3D:
 	for child: Node in weapon_socket.get_children():
 		var mesh_instance: MeshInstance3D = child as MeshInstance3D
@@ -294,6 +336,7 @@ func react_to_hit(push: Vector3) -> void:
 func start_ragdoll(push: Vector3, height: float = 1.2) -> void:
 	if _fall_state == FallState.FALLING:
 		return
+	_reset_gestures()
 	var was_lying: bool = _fall_state == FallState.LYING
 	_fall_state = FallState.FALLING
 	_fall_time = 0.0
@@ -322,6 +365,7 @@ func is_fallen() -> bool:
 
 ## Vuelve a la animación sin transición (reciclado del pool).
 func revive() -> void:
+	_reset_gestures()
 	_velocity = Vector3.ZERO
 	_acceleration = Vector3.ZERO
 	_lean = Vector2.ZERO
@@ -334,6 +378,15 @@ func revive() -> void:
 	_fall_state = FallState.NONE
 	_skeleton.reset_bone_poses()
 	_tree.set(P_STATE, "suelo")
+
+
+func _reset_gestures() -> void:
+	_gesture = Gesture.NONE
+	_is_looking = false
+	_look = Vector2.ZERO
+	_rig.hands_up_weight = 0.0
+	_rig.cower_weight = 0.0
+	_rig.look_weight = 0.0
 
 
 ## Se levanta de donde quedó. Gira `pivot` para que la animación empiece con la cabeza hacia donde

@@ -278,6 +278,7 @@ func _connect_events() -> void:
 	EventBus.weapon_dry_fired.connect(_on_weapon_dry_fired)
 	EventBus.pedestrian_hit.connect(_on_pedestrian_hit)
 	EventBus.pedestrian_panicked.connect(_on_pedestrian_panicked)
+	EventBus.pedestrian_shoved.connect(_on_pedestrian_shoved)
 	EventBus.player_damaged.connect(_on_player_damaged)
 	EventBus.vehicle_crashed.connect(_on_vehicle_crashed)
 	EventBus.vehicle_exploded.connect(_on_vehicle_exploded)
@@ -358,6 +359,13 @@ func _on_pedestrian_panicked(origin: Vector3) -> void:
 			nearest = witness
 	if nearest != null:
 		_scream(nearest)
+
+
+func _on_pedestrian_shoved(pedestrian: Node3D) -> void:
+	var civilian: CivilianPedestrian = pedestrian as CivilianPedestrian
+	if civilian == null or civilian.is_female():
+		return  # No hay quejido suave de mujer: mejor nada que un grito.
+	_play_at(_pick(GROANS), pedestrian.global_position + Vector3.UP * 1.6, -14.0, 1.0, 0.1, 5.0)
 
 
 func _scream(pedestrian: Node3D) -> void:

@@ -244,6 +244,14 @@ Estilo sobrio y cinematográfico (GTA V / VI). **Prohibido:**
 - Buses creados por código: `Ambiente`, `Motores` (vehículos y sirenas), `Efectos`, `Disparos` (→ `Efectos`) → `Master` con limitador. Volumen en la pausa (`sound_volume_requested` / `sound_volume_changed`), guardado en `user://sonido.cfg`.
 - **Los sonidos no se sintetizan: se buscan grabados y con licencia CC0.** Se recortan con `tools/preparar_sonidos.py` y se anotan en `docs/CREDITOS_ARTE.md`.
 
+## Percepción y reacciones de la gente
+
+- **`CrowdSenses`** (`core/crowd_senses.gd`, lo crea `PopulationManager`): único que escucha los sucesos (disparos, explosiones, choques, golpes, claxon, sirena, apuntar) en nombre de peatones y conductores. Comprueba vista (campo de visión y rayo contra paredes) y oído (la mitad tras un muro), y avisa con `CivilianPedestrian.perceive()` o `TrafficCar.hear_danger()`. Un suceso nuevo = un valor en `Stimulus` + sus alcances en `SIGHT`, `HEARING` y `DRIVER_FEAR` + su caso en `perceive()`. **No conectar peatones ni coches al EventBus uno por uno.** Reparte el trabajo: 8 rayos por paso y una vuelta completa cada 0.2 s.
+- **`CivilianPedestrian`**: además de caminar, `WATCH` (mira o charla), `COWER`, `HANDS_UP` y `DODGE`. La respuesta depende de la distancia y de `_nerve` (temple al azar). Cambiar de estado siempre con `_set_state()` (limpia gesto y reacción pendiente). Huye por la red de banquetas. Antes de cruzar (`is_crossing()`: el tramo de banqueta corta `RoadGraph`) espera a que no venga nadie.
+- **Conductores:** `set_person_ahead()` frena con tiempo ante quien está en la calzada o espera para cruzar, pita si no se quita y rodea los cuerpos.
+- **Oficiales:** no saben dónde está el jugador si nadie lo ve; tras `TRACK_MEMORY` van a `_last_seen` por las banquetas y buscan. Lo actualiza cualquier `police_sighting` o un disparo a menos de 45 m.
+- **Gestos y mirada:** `HumanoidBody.set_gesture()` y `look_at_point()` / `clear_look()`; los dibuja `HumanoidRig` con IK. La mirada es absoluta (`_steer`), no sumada a la animación: el reposo capturado ya mueve la cabeza.
+
 ## Revisión del PopulationManager
 
 - Peatones y coches se revisan por turnos, unos pocos por paso de física (`check_interval` es la vuelta completa). No volver a recorrerlos todos en un paso: con 100 peatones y 50 coches daba un tirón de 20 ms cada medio segundo.

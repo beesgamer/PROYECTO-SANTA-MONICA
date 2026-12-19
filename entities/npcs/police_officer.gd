@@ -79,6 +79,13 @@ const SURRENDER_DISTANCE: float = 12.0
 const AGGRESSIVE_FIRE_INTERVAL_SCALE: float = 0.6
 const TARGET_SPEED_SMOOTHING: float = 8.0
 const SIGHT_INTERVAL: float = 0.25
+## Segundos que sigue al jugador de memoria tras perderlo de vista, y a qué distancia (m) del
+## último sitio donde se le vio se para a buscar.
+const TRACK_MEMORY: float = 1.0
+const SEARCH_DISTANCE: float = 2.5
+const ROUTE_INTERVAL: float = 0.5
+const ROUTE_LOOK_AHEAD: float = 6.0
+const HEARING_DISTANCE: float = 45.0
 const STUCK_SPEED_RATIO: float = 0.25
 const STUCK_TIME: float = 0.6
 const VEHICLE_HIT_IMPULSE: float = 120.0
@@ -129,6 +136,14 @@ var _burst_timer: float = 0.0
 var _tracer_timer: float = 0.0
 var _sight_timer: float = 0.0
 var _strafe_sign: float = 1.0
+## Red de banquetas para rodear manzanas (null = en línea recta).
+var _graph: WaypointGraph
+## Dónde se vio (o se oyó disparar) al jugador por última vez y hace cuánto.
+var _last_seen: Vector3 = Vector3.ZERO
+var _blind_time: float = 0.0
+var _route_point: Vector3 = Vector3.ZERO
+var _route_timer: float = 0.0
+var _search_yaw: float = 0.0
 var _strafe_timer: float = 0.0
 var _stuck_timer: float = 0.0
 var _knocked_timer: float = 0.0
@@ -172,13 +187,16 @@ func _ready() -> void:
 	_health = max_health
 	EventBus.player_entered_vehicle.connect(_on_player_entered_vehicle)
 	EventBus.player_exited_vehicle.connect(_on_player_exited_vehicle)
+	EventBus.police_sighting.connect(_on_police_sighting)
+	EventBus.weapon_fired.connect(_on_weapon_fired)
 	_store()
 	ArtUtils.set_dynamic_gi(self)
 
 
 ## Lo llama PopulationManager una vez al crear el pool.
-func setup(player: Node3D) -> void:
+func setup(player: Node3D, graph: WaypointGraph = null) -> void:
 	_player = player
+	_graph = graph
 	_set_target(player)
 
 
@@ -228,7 +246,12 @@ func _physics_process(delta: float) -> void:
 	if _target == null:
 		return
 
-	var to_target: Vector3 = _target.global_position - global_position
+	_blind_time += delta
+	if _blind_time > TRACK_MEMORY:
+		_search(delta)
+		return
+	_last_seen = _target.global_position
+	var to_target: Vector3 = _last_seen - global_position
 	to_target.y = 0.0
 	var distance: float = to_target.length()
 	var toward: Vector3 = to_target / distance if distance > 0.01 else -_visual_pivot.global_basis.z
@@ -259,8 +282,10 @@ func deploy_at(world_position: Vector3, facing: Vector3) -> void:
 	_strafe_timer = _rng.randf_range(2.0, 4.0)
 	_stuck_timer = 0.0
 	_sight_timer = 0.0
+	_blind_time = 0.0
 	if _target != null:
 		_last_target_position = _target.global_position
+		_last_seen = _last_target_position
 	_collision_shape.set_deferred(&"disabled", false)
 	_line_of_sight_ray.enabled = true
 	visible = true
@@ -385,6 +410,37 @@ func _update_movement(delta: float, toward: Vector3, distance: float) -> void:
 	if _burst_left > 0:
 		direction = Vector3.ZERO
 
+	_move(delta, direction, speed)
+
+
+## Nadie ve al jugador: va adonde se le vio por última vez y allí mira alrededor.
+func _search(delta: float) -> void:
+	_burst_left = 0
+	var offset: Vector3 = _last_seen - global_position
+	offset.y = 0.0
+	var direction: Vector3 = Vector3.ZERO
+	if offset.length() > SEARCH_DISTANCE:
+		_route_timer -= delta
+		if _route_timer <= 0.0:
+			_route_timer = ROUTE_INTERVAL
+			_route_point = _last_seen
+			if _graph != null and offset.length() > ROUTE_LOOK_AHEAD * 1.5:
+				_route_point = _graph.get_steering_point(global_position, _last_seen, ROUTE_LOOK_AHEAD)
+		direction = _route_point - global_position
+		direction.y = 0.0
+		direction = direction.normalized()
+		_search_yaw = atan2(-direction.x, -direction.z)
+	else:
+		_strafe_timer -= delta
+		if _strafe_timer <= 0.0:
+			_strafe_timer = _rng.randf_range(0.9, 1.8)
+			_search_yaw += _rng.randf_range(0.8, 2.2) * _strafe_sign
+	_move(delta, direction, run_speed)
+	_visual_pivot.rotation.y = lerp_angle(_visual_pivot.rotation.y, _search_yaw, 1.0 - exp(-turn_smoothing * 0.5 * delta))
+	_update_sight(delta, global_position.distance_to(_target.global_position))
+
+
+func _move(delta: float, direction: Vector3, speed: float) -> void:
 	var horizontal: Vector3 = Vector3(velocity.x, 0.0, velocity.z).move_toward(direction * speed, acceleration * delta)
 	velocity.x = horizontal.x
 	velocity.z = horizontal.z
@@ -561,6 +617,16 @@ func _update_sight(delta: float, distance: float) -> void:
 	_sight_timer = SIGHT_INTERVAL
 	if distance <= sight_range and _has_clear_shot():
 		EventBus.police_sighting.emit(distance, _target_speed)
+
+
+## Cualquier policía que lo vea (él mismo, un compañero o una patrulla) lo canta por radio.
+func _on_police_sighting(_distance: float, _target_speed_seen: float) -> void:
+	_blind_time = 0.0
+
+
+func _on_weapon_fired(shooter: Node3D, _weapon_id: StringName, origin: Vector3, _direction: Vector3) -> void:
+	if shooter == _player and _state == State.COMBAT_FOOT and global_position.distance_to(origin) < HEARING_DISTANCE:
+		_last_seen = origin
 
 
 # --- Estados -------------------------------------------------------------------

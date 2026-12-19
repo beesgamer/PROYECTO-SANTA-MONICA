@@ -57,6 +57,7 @@ extends Node3D
 ##
 ## Nodos creados en tiempo de ejecución (no crear a mano):
 ##   PopulationManager
+##   ├── CrowdSenses (CrowdSenses) ← vista y oído de peatones y conductores
 ##   ├── Pedestrians (Node3D) → CivilianPedestrian × pedestrian_pool_size
 ##   ├── Traffic (Node3D)     → TrafficCar × traffic_pool_size
 ##   ├── StolenCars (Node3D)  → SedanBase × traffic_pool_size (ocultos)
@@ -187,11 +188,15 @@ var _check_timer: float = 0.0
 var _next_pedestrian: int = 0
 var _next_traffic: int = 0
 var _is_built: bool = false
+var _senses: CrowdSenses
 var _rng: RandomNumberGenerator = RandomNumberGenerator.new()
 
 
 func _ready() -> void:
 	_rng.randomize()
+	_senses = CrowdSenses.new()
+	_senses.name = "CrowdSenses"
+	add_child(_senses)
 	# Diferido: añade PathFollow3D al Path3D hermano, que puede no estar listo aún.
 	_build_pools.call_deferred()
 	EventBus.pedestrian_hit.connect(_on_pedestrian_hit)
@@ -314,6 +319,7 @@ func _build_pools() -> void:
 			car.respawn_at(length * float(index) / float(traffic_pool_size))
 			_traffic.append(car)
 	_build_police()
+	_senses.setup(player, _pedestrians, _traffic, _officers, road_graph, sidewalk_graph)
 	_is_built = true
 
 
@@ -346,7 +352,7 @@ func _build_police() -> void:
 			officer.name = "%s_Officer%d" % [police_car.name, seat]
 			officer_container.add_child(officer)
 			officer.global_position = police_car.global_position
-			officer.setup(player)
+			officer.setup(player, sidewalk_graph)
 			crew.append(officer)
 			_officers.append(officer)
 		police_car.assign_officers(crew)

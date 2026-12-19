@@ -12,6 +12,10 @@ extends AnimatableBody3D
 ## paso más de honk_delay segundos, toca el claxon (EventBus.vehicle_honked).
 ## En las curvas reduce a corner_speed.
 ##
+## Personas: CrowdSenses le dice a qué distancia tiene a alguien en la calzada, o a punto de
+## bajar a ella (set_person_ahead()): frena con tiempo, cede el paso y pita si tarda en quitarse.
+## A un cuerpo tendido lo rodea despacio.
+##
 ## Robo: DoorZone emite EventBus.player_near_vehicle(self, ...). El jugador llama a
 ## hijack(): este coche desaparece (sale de la física y deja su ruta) y en su lugar
 ## aparece, parado en el mismo sitio, el SedanBase conducible que le asignó
@@ -21,9 +25,9 @@ extends AnimatableBody3D
 ## PopulationManager lo devuelve al circuito con respawn_at() cuando el sedán
 ## robado queda abandonado lejos del jugador.
 ##
-## Pánico del conductor: si el jugador dispara a menos de panic_radius, acelera
-## durante panic_duration segundos o, con probabilidad
-## bail_out_chance o si no puede avanzar, frena (BAILING), se baja huyendo y deja el
+## Pánico del conductor (hear_danger(), de CrowdSenses): con disparos o una explosión cerca acelera
+## durante panic_duration segundos o, con probabilidad bail_out_chance (mayor si el peligro está
+## delante) o si no puede avanzar, frena (BAILING), se baja huyendo y deja el
 ## coche vacío en la calle (ABANDONED) hasta que alguien lo tome o el manager lo recicle.
 ##
 ## Choques: el coche del jugador llama a receive_impact(). Sale despedido (IMPACTED) con
@@ -54,6 +58,8 @@ const PLAYER_GROUP: StringName = &"player"
 ## Altura (m) de la base de la caja de colisión.
 const COLLISION_BOTTOM: float = 0.14
 const STOPPED_SPEED: float = 0.5
+## Medio ancho y medio largo (m) del sedán (model null).
+const DEFAULT_HALF_SIZE: Vector2 = Vector2(0.9, 2.15)
 ## Altura (m, sobre la raíz) a la que aparece el sedán robado: la de su reposo.
 const STOLEN_SEDAN_SPAWN_HEIGHT: float = 0.0
 ## Distancias (m) por delante en el circuito para medir cuánto gira la ruta.
@@ -69,6 +75,17 @@ const KNOCKBACK_RATIO: float = 0.6
 const KNOCKBACK_SPIN_RATIO: float = 0.14
 const KNOCKBACK_MAX_SPIN: float = 2.5
 const KNOCKBACK_STOP_SPEED: float = 0.2
+## Frenada cómoda (m/s²) ante una persona, y hueco (m) que le deja.
+const PERSON_BRAKING: float = 4.0
+const PERSON_GAP: float = 2.2
+## Segundos parado ante alguien antes de pitarle, y ante un cuerpo antes de rodearlo.
+const PERSON_HONK_TIME: float = 2.5
+const BODY_WAIT_TIME: float = 2.5
+const BYPASS_TIME: float = 6.0
+const BYPASS_OFFSET: float = 1.8
+const CAUTION_SPEED: float = 2.5
+const CAUTION_TIME: float = 2.5
+const CAUTION_HONK_CHANCE: float = 0.3
 
 ## Aspecto y medidas; null = sedán. Se asigna antes de entrar al árbol.
 @export var model: VehicleModel
@@ -88,10 +105,9 @@ const KNOCKBACK_STOP_SPEED: float = 0.2
 @export_group("Conductor")
 ## Punto local (lado izquierdo, -X) donde aparece el conductor al bajar.
 @export var driver_exit_offset: Vector3 = Vector3(-1.7, 0.1, -0.3)
-## Distancia (m) a la que un disparo del jugador asusta al conductor.
-@export var panic_radius: float = 16.0
-## Probabilidad de que abandone el coche en vez de acelerar.
+## Probabilidad de que abandone el coche en vez de acelerar, y si tiene el peligro delante.
 @export_range(0.0, 1.0) var bail_out_chance: float = 0.35
+@export_range(0.0, 1.0) var bail_out_chance_ahead: float = 0.65
 @export var panic_duration: float = 6.0
 @export var panic_speed_multiplier: float = 1.5
 ## Segundos detenido en pleno pánico antes de bajarse y huir.
@@ -139,6 +155,14 @@ var _flees_after_impact: bool = false
 ## Desvío respecto a la ruta tras un choque; se reduce a cero mientras vuelve a ella.
 var _path_offset: Transform3D = Transform3D.IDENTITY
 var _yield_timer: float = 0.0
+var _heading: Vector3 = Vector3.FORWARD
+## Persona en la calzada y metros desde la defensa (-1 = nadie).
+var _person: Node3D
+var _person_distance: float = -1.0
+var _person_block_time: float = 0.0
+var _bypass_timer: float = 0.0
+var _bypass_side: float = 1.0  # 1 = lo rodea por la derecha
+var _caution_timer: float = 0.0
 
 @onready var _front_ray: RayCast3D = $FrontRay
 @onready var _door_zone: Area3D = $DoorZone
@@ -166,7 +190,6 @@ func _ready() -> void:
 	_health.critical_reached.connect(_on_critical_reached)
 	_door_zone.body_entered.connect(_on_door_zone_body_entered)
 	_door_zone.body_exited.connect(_on_door_zone_body_exited)
-	EventBus.weapon_fired.connect(_on_weapon_fired)
 	EventBus.siren_pulse.connect(_on_siren_pulse)
 	ArtUtils.set_dynamic_gi(self)
 
@@ -194,6 +217,8 @@ func _physics_process(delta: float) -> void:
 
 	_panic_timer = maxf(_panic_timer - delta, 0.0)
 	_yield_timer = maxf(_yield_timer - delta, 0.0)
+	_bypass_timer = maxf(_bypass_timer - delta, 0.0)
+	_caution_timer = maxf(_caution_timer - delta, 0.0)
 	var target_speed: float = 0.0
 	var blocker: Node3D = null
 	var obstacle_distance: float = -1.0
@@ -203,17 +228,26 @@ func _physics_process(delta: float) -> void:
 			target_speed *= panic_speed_multiplier
 		if _yield_timer > 0.0:
 			target_speed = minf(target_speed, yield_speed)
+		if _bypass_timer > 0.0 or _caution_timer > 0.0:
+			target_speed = minf(target_speed, CAUTION_SPEED)
 		obstacle_distance = _scan_obstacle()
 	if obstacle_distance >= 0.0:
 		blocker = _front_ray.get_collider() as Node3D
 		var free_ratio: float = clampf((obstacle_distance - stop_distance) / (sensor_length - stop_distance), 0.0, 1.0)
 		target_speed = minf(target_speed, cruise_speed * free_ratio)
+	if _state == State.DRIVING and _person_distance >= 0.0 and _bypass_timer <= 0.0:
+		target_speed = minf(target_speed, sqrt(2.0 * PERSON_BRAKING * maxf(_person_distance - PERSON_GAP, 0.0)))
+		_person_distance = maxf(_person_distance - _speed * delta, 0.0)  # Hasta el próximo aviso.
+		if blocker == null:
+			blocker = _person
 
 	var rate: float = acceleration if target_speed > _speed else braking
 	var previous_speed: float = _speed
 	_speed = move_toward(_speed, target_speed, rate * delta)
 	_path_follow.progress += _speed * delta
 	var side_offset: float = yield_side_offset if _yield_timer > 0.0 else 0.0
+	if _bypass_timer > 0.0:
+		side_offset = BYPASS_OFFSET * _bypass_side
 	_path_follow.h_offset = move_toward(_path_follow.h_offset, side_offset, 2.0 * delta)
 	if _path_offset != Transform3D.IDENTITY:
 		_path_offset = _path_offset.interpolate_with(Transform3D.IDENTITY, 1.0 - exp(-path_return_smoothing * delta))
@@ -262,6 +296,7 @@ func _aim_front_ray() -> void:
 	var ahead: Vector3 = _path.global_transform * ahead_local
 	ahead.y += _front_ray.position.y  # Paralelo a la calle, también en cuesta.
 	var to_ahead: Vector3 = ahead - _front_ray.global_position
+	_heading = Vector3(to_ahead.x, 0.0, to_ahead.z).normalized()
 	_front_ray.target_position = _front_ray.global_basis.inverse() * to_ahead.limit_length(sensor_length)
 
 
@@ -289,13 +324,67 @@ func _update_honk(delta: float, blocker: Node3D) -> void:
 		_player_block_time += delta
 	else:
 		_player_block_time = 0.0
+	var is_person: bool = is_stopped and blocker != null and blocker == _person
+	_person_block_time = _person_block_time + delta if is_person else 0.0
 	if _player_block_time >= honk_delay and _honk_timer <= 0.0:
+		_honk()
+	elif is_person and _person.has_method(&"is_dead") and bool(_person.call(&"is_dead")):
+		if _person_block_time > BODY_WAIT_TIME:
+			_bypass_timer = BYPASS_TIME
+			_bypass_side = -1.0 if to_local(_person.global_position).x > 0.0 else 1.0
+	elif _person_block_time >= PERSON_HONK_TIME and _honk_timer <= 0.0:
 		_honk()
 
 
 func _honk() -> void:
 	_honk_timer = honk_cooldown
 	EventBus.vehicle_honked.emit(self, global_position)
+
+
+# --- Personas y sustos (CrowdSenses) ----------------------------------------------------
+
+func is_driving() -> bool:
+	return _state == State.DRIVING
+
+
+## true si circula con calma: frena ante la gente.
+func is_under_control() -> bool:
+	return _state == State.DRIVING and _panic_timer <= 0.0
+
+
+## Rumbo horizontal hacia el punto de la ruta que mira el sensor.
+func get_heading() -> Vector3:
+	return _heading
+
+
+func get_half_width() -> float:
+	return model.width * 0.5 if model != null else DEFAULT_HALF_SIZE.x
+
+
+func get_half_length() -> float:
+	return model.half_length if model != null else DEFAULT_HALF_SIZE.y
+
+
+func set_person_ahead(distance: float, person: Node3D) -> void:
+	_person = person
+	_person_distance = maxf(distance, 0.0) if person != null else -1.0
+
+
+## Disparos o una explosión cerca (`is_deadly`), o un choque, ante el que solo frena.
+func hear_danger(where: Vector3, is_deadly: bool) -> void:
+	if _state != State.DRIVING:
+		return
+	var is_ahead: bool = global_position.direction_to(where).dot(_heading) > 0.4
+	if not is_deadly:
+		if is_ahead and _caution_timer <= 0.0:
+			_caution_timer = CAUTION_TIME
+			if _honk_timer <= 0.0 and randf() < CAUTION_HONK_CHANCE:
+				_honk()
+		return
+	# La decisión se toma con el primer disparo; los siguientes solo alargan el susto.
+	if _panic_timer <= 0.0 and randf() < (bail_out_chance_ahead if is_ahead else bail_out_chance):
+		_state = State.BAILING
+	_panic_timer = panic_duration
 
 
 # --- Choques ---------------------------------------------------------------------
@@ -441,6 +530,9 @@ func respawn_at(progress: float) -> void:
 	has_driver = true
 	_panic_timer = 0.0
 	_yield_timer = 0.0
+	_bypass_timer = 0.0
+	_caution_timer = 0.0
+	set_person_ahead(-1.0, null)
 	_reset_impact()
 	_path_offset = Transform3D.IDENTITY
 	_path_follow.h_offset = 0.0
@@ -498,17 +590,6 @@ func _on_critical_reached(_is_player_fault: bool) -> void:
 	if _state == State.IMPACTED:
 		_reset_impact()
 	_abandon()
-
-
-func _on_weapon_fired(shooter: Node3D, _weapon_id: StringName, origin: Vector3, _direction: Vector3) -> void:
-	if _state != State.DRIVING or shooter == null or not shooter.is_in_group(PLAYER_GROUP):
-		return
-	if global_position.distance_squared_to(origin) > panic_radius * panic_radius:
-		return
-	# La decisión se toma con el primer disparo; los siguientes solo alargan el susto.
-	if _panic_timer <= 0.0 and randf() < bail_out_chance:
-		_state = State.BAILING
-	_panic_timer = panic_duration
 
 
 func _on_siren_pulse(origin: Vector3, direction: Vector3) -> void:
