@@ -1,6 +1,5 @@
 [gd_scene format=3]
 
-[ext_resource type="Material" path="res://assets/materials/streets/pintura_vial.tres" id="pintura_vial"]
 [ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/ribera_asfalto_15.res" id="1_df878"]
 [ext_resource type="Material" path="res://assets/materials/streets/asfalto_escaneado.tres" id="1_p6l6v"]
 [ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/ribera_asfalto_16.res" id="2_2f3qh"]
@@ -497,15 +496,11 @@
 [ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/rio_agua.res" id="209_t6uuy"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_35_-2_-14.res" id="210_dpd4t"]
 [ext_resource type="PackedScene" path="res://assets/models/streets/hidalgo_norte/barda_ladrillo_arbol.glb" id="210_s4ans"]
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/puentecabadas_calzada.res" id="210_w7pwu"]
 [ext_resource type="PackedScene" path="res://assets/models/streets/hidalgo_norte/gris_amarilla_descarapelada.glb" id="211_iy5bk"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_35_-1_-7.res" id="211_vtqws"]
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/puentecabadas_pretiles.res" id="211_xbo82"]
 [ext_resource type="PackedScene" path="res://assets/models/streets/hidalgo_norte/naranja_balcon_bajo.glb" id="212_4emf5"]
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/puentecabadas_arcos.res" id="212_87hb0"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_35_-1_-8.res" id="212_ugie2"]
 [ext_resource type="PackedScene" path="res://assets/models/streets/hidalgo_norte/menta_reja_celosia.glb" id="213_b71ca"]
-[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/puentecabadas_arcos_col.res" id="213_oatu2"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_35_-1_-9.res" id="213_yaqe2"]
 [ext_resource type="Shape3D" path="res://world/santa_monica/meshes/puentecabadas_calzada_col.res" id="214_6mm23"]
 [ext_resource type="PackedScene" path="res://assets/models/streets/hidalgo_norte/rosa_balcon_arco.glb" id="214_gkw8x"]
@@ -517,10 +512,7 @@
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_35_-1_-12.res" id="216_j6chn"]
 [ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/puentepadrehidalgo_calzada.res" id="216_u7ddg"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_35_-1_-13.res" id="217_2ukin"]
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/puentepadrehidalgo_pretiles.res" id="217_e0wi5"]
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/puentepadrehidalgo_pilas.res" id="218_5pp4q"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_35_-1_-14.res" id="218_k48vd"]
-[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/puentepadrehidalgo_pilas_col.res" id="219_23j51"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_36_-6_-14.res" id="219_io00o"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_36_-7_-15.res" id="220_55lbp"]
 [ext_resource type="Shape3D" path="res://world/santa_monica/meshes/puentepadrehidalgo_calzada_col.res" id="220_yd2xt"]
@@ -831,6 +823,10 @@
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_74_20_-2.res" id="499_4vi0v"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_74_20_-3.res" id="500_paryh"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/pasto_zone_03_ribera_puente_tierra_74_20_-4.res" id="501_2ay0m"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/puentecabadas_estructura.res" id="1040_6jqho"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/puentecabadas_estructura_col.res" id="1041_5lw0e"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/puentepadrehidalgo_estructura.res" id="1045_1jb08"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/puentepadrehidalgo_estructura_col.res" id="1046_6jx0h"]
 [ext_resource type="Script" path="res://world/lejana_fusionada.gd" id="lejana_gd"]
 [ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_ribera_02_calle_hidalgo_norte_0.res" id="lej_block_ribera_02_calle_hidalgo_norte_0"]
 [ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/lejanas/block_ribera_02_calle_hidalgo_norte_1.res" id="lej_block_ribera_02_calle_hidalgo_norte_1"]
@@ -1052,6 +1048,7 @@
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/ribera_arbolado_artroot_arbolb_22_13_ykt3r.tres" id="mm_ykt3r"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/ribera_arbolado_artroot_arbolblejos_26_15_yq4sx.tres" id="mm_yq4sx"]
 [ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/ribera_arbolado_artroot_arbolblejos_28_23_yrr35.tres" id="mm_yrr35"]
+[ext_resource type="Material" path="res://assets/materials/streets/pintura_vial.tres" id="pintura_vial"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5nv3v"]
 size = Vector3(0.28, 1, 4.9996347)
@@ -1130,6 +1127,10 @@ size = Vector3(0.28, 1, 5.006915)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_o0fk6"]
 size = Vector3(0.28, 1, 5.002625)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_6jqho"]
+height = 1.0
+radius = 0.17
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0f2n2"]
 size = Vector3(0.28, 1, 6.0768967)
@@ -7354,21 +7355,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.219, 6.482, -209.658)
 
 [node name="ArtRoot" type="Node3D" parent="PuenteCabadas" unique_id=1504816953]
 
-[node name="Calzada" type="MeshInstance3D" parent="PuenteCabadas/ArtRoot" unique_id=2118434804]
-material_override = ExtResource("1_p6l6v")
-cast_shadow = 0
-mesh = ExtResource("210_w7pwu")
-
-[node name="Pretiles" type="MeshInstance3D" parent="PuenteCabadas/ArtRoot" unique_id=309951430]
-mesh = ExtResource("211_xbo82")
-
-[node name="Arcos" type="MeshInstance3D" parent="PuenteCabadas/ArtRoot" unique_id=1856605213]
-mesh = ExtResource("212_87hb0")
+[node name="Estructura" type="MeshInstance3D" parent="PuenteCabadas/ArtRoot" unique_id=403550120]
+mesh = ExtResource("1040_6jqho")
 
 [node name="Collision" type="StaticBody3D" parent="PuenteCabadas" unique_id=1752619487]
 
 [node name="Arcos" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=1276325480]
-shape = ExtResource("213_oatu2")
+shape = ExtResource("1041_5lw0e")
 
 [node name="Pretil02" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=913724606]
 transform = Transform3D(0.99051344, 0.0012643187, -0.13741009, 0, 0.99995774, 0.009200673, 0.1374159, -0.00911339, 0.99047154, -8.371498, 0.5970001, 29.126007)
@@ -7474,6 +7467,46 @@ shape = SubResource("BoxShape3D_7sm5p")
 transform = Transform3D(0.99051714, 0.0040920326, -0.13732795, 0, 0.9995563, 0.029784301, 0.1373889, -0.029501861, 0.99007773, 8.372498, -1.3824997, -29.125504)
 shape = SubResource("BoxShape3D_o0fk6")
 
+[node name="Bolardo01" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=656570197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.953705, 0.42714357, 29.020035)
+shape = SubResource("CylinderShape3D_6jqho")
+
+[node name="Bolardo02" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=1324801217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5174637, 0.39603233, 29.2193)
+shape = SubResource("CylinderShape3D_6jqho")
+
+[node name="Bolardo03" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=228846010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.0812187, 0.39603233, 29.418564)
+shape = SubResource("CylinderShape3D_6jqho")
+
+[node name="Bolardo04" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=1710270282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6449738, 0.39603233, 29.617828)
+shape = SubResource("CylinderShape3D_6jqho")
+
+[node name="Bolardo05" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=1216905929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2087326, 0.42714357, 29.817093)
+shape = SubResource("CylinderShape3D_6jqho")
+
+[node name="Bolardo06" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=1565566644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2092323, -1.5491557, -29.816574)
+shape = SubResource("CylinderShape3D_6jqho")
+
+[node name="Bolardo07" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=770937410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6454735, -1.580267, -29.61731)
+shape = SubResource("CylinderShape3D_6jqho")
+
+[node name="Bolardo08" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=1106687345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0817184, -1.580267, -29.418045)
+shape = SubResource("CylinderShape3D_6jqho")
+
+[node name="Bolardo09" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=1644376484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5179634, -1.580267, -29.21878)
+shape = SubResource("CylinderShape3D_6jqho")
+
+[node name="Bolardo10" type="CollisionShape3D" parent="PuenteCabadas/Collision" unique_id=1016160251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.9542046, -1.5491557, -29.019516)
+shape = SubResource("CylinderShape3D_6jqho")
+
 [node name="ColisionCalzada" type="StaticBody3D" parent="PuenteCabadas" unique_id=650353508]
 
 [node name="Calzada" type="CollisionShape3D" parent="PuenteCabadas/ColisionCalzada" unique_id=350447228]
@@ -7492,16 +7525,13 @@ material_override = ExtResource("1_p6l6v")
 cast_shadow = 0
 mesh = ExtResource("216_u7ddg")
 
-[node name="Pretiles" type="MeshInstance3D" parent="PuentePadreHidalgo/ArtRoot" unique_id=1382626160]
-mesh = ExtResource("217_e0wi5")
-
-[node name="Pilas" type="MeshInstance3D" parent="PuentePadreHidalgo/ArtRoot" unique_id=933224356]
-mesh = ExtResource("218_5pp4q")
+[node name="Estructura" type="MeshInstance3D" parent="PuentePadreHidalgo/ArtRoot" unique_id=544362653]
+mesh = ExtResource("1045_1jb08")
 
 [node name="Collision" type="StaticBody3D" parent="PuentePadreHidalgo" unique_id=1189443736]
 
 [node name="Pilas" type="CollisionShape3D" parent="PuentePadreHidalgo/Collision" unique_id=60457449]
-shape = ExtResource("219_23j51")
+shape = ExtResource("1046_6jx0h")
 
 [node name="Pretil02" type="CollisionShape3D" parent="PuentePadreHidalgo/Collision" unique_id=1348922963]
 transform = Transform3D(0.79750544, 0.0072474056, -0.6032682, 0, 0.99992776, 0.012012703, 0.6033118, -0.009580196, 0.79744786, -26.533998, 0.5835004, 25.647003)

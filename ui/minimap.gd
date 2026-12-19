@@ -35,6 +35,8 @@ const VEHICLE_COLOR: Color = Color(0.78, 0.8, 0.82, 0.85)
 const WRECK_COLOR: Color = Color(0.32, 0.32, 0.32)
 const ROAD_COLOR: Color = Color(0.78, 0.8, 0.82, 0.42)
 const ROAD_WIDTH: float = 7.0
+## Puentes y pasos peatonales: más finos que una calle.
+const FOOTPATH_SCALE: float = 0.45
 const OUTLINE_COLOR: Color = Color(0.0, 0.0, 0.0, 0.7)
 
 ## Radio del mundo (m) que abarca el radar.
@@ -123,24 +125,30 @@ func _draw() -> void:
 
 ## Calles cercanas, recortadas al círculo del radar.
 func _add_roads(batch: ShapeBatch, middle: Vector2) -> void:
-	var limit: float = RADIUS - ROAD_WIDTH * 0.5
 	for pair: int in floori(_road_graph.links.size() / 2.0):
-		var from: Vector2 = world_to_map(_road_graph.points[_road_graph.links[pair * 2]]) - middle
-		var to: Vector2 = world_to_map(_road_graph.points[_road_graph.links[pair * 2 + 1]]) - middle
-		var along: Vector2 = to - from
-		var length: float = along.length()
-		if length < 0.01:
-			continue
-		along /= length
-		var nearest: float = -from.dot(along)
-		var offset: float = (from + along * nearest).length()
-		if offset >= limit:
-			continue
-		var half_chord: float = sqrt(limit * limit - offset * offset)
-		var start: float = maxf(nearest - half_chord, 0.0)
-		var end: float = minf(nearest + half_chord, length)
-		if end > start:
-			batch.add_line(middle + from + along * start, middle + from + along * end, ROAD_WIDTH, ROAD_COLOR)
+		_add_road(batch, middle, _road_graph.points[_road_graph.links[pair * 2]], _road_graph.points[_road_graph.links[pair * 2 + 1]], ROAD_WIDTH)
+	for pair: int in floori(_road_graph.footpaths.size() / 2.0):
+		_add_road(batch, middle, _road_graph.footpaths[pair * 2], _road_graph.footpaths[pair * 2 + 1], ROAD_WIDTH * FOOTPATH_SCALE)
+
+
+func _add_road(batch: ShapeBatch, middle: Vector2, start_point: Vector3, end_point: Vector3, width: float) -> void:
+	var limit: float = RADIUS - ROAD_WIDTH * 0.5
+	var from: Vector2 = world_to_map(start_point) - middle
+	var to: Vector2 = world_to_map(end_point) - middle
+	var along: Vector2 = to - from
+	var length: float = along.length()
+	if length < 0.01:
+		return
+	along /= length
+	var nearest: float = -from.dot(along)
+	var offset: float = (from + along * nearest).length()
+	if offset >= limit:
+		return
+	var half_chord: float = sqrt(limit * limit - offset * offset)
+	var start: float = maxf(nearest - half_chord, 0.0)
+	var end: float = minf(nearest + half_chord, length)
+	if end > start:
+		batch.add_line(middle + from + along * start, middle + from + along * end, width, ROAD_COLOR)
 
 
 func _add_vehicle(batch: ShapeBatch, vehicle: Node3D) -> void:

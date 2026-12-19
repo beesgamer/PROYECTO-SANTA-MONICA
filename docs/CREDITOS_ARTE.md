@@ -6,6 +6,7 @@ Todo es CC0 (no obliga a acreditar; se deja constancia del origen), salvo los mo
 |---|---|---|
 | Human Base Meshes 1.4.1, cuerpos realistas (Dan Ulrich, Blender Studio) | blender.org, demo files | `tools/personas/cuerpos_base.blend` → `assets/models/people/` |
 | `asphalt_02`, `asphalt_04`, `leafy_grass` | Poly Haven | `assets/textures/ground/` |
+| `concrete_layers_02` | Poly Haven | `assets/textures/world/concreto_*` (puente Padre Hidalgo) |
 | `metal_trash_can` | Poly Haven | `tools/detalle_calles/bote.py` → `assets/models/props/bote_basura.glb` |
 | `denim_fabric`, `cotton_jersey` | Poly Haven | `assets/textures/people/` |
 | `kloofendal_48d_partly_cloudy_puresky` (HDRI) | Poly Haven | `assets/textures/sky/nubes.png` |

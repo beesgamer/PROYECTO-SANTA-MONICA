@@ -12,6 +12,8 @@ const ROAD_GROUP: StringName = &"road_graph"
 
 @export var points: PackedVector3Array = PackedVector3Array()
 @export var links: PackedInt32Array = PackedInt32Array()
+## Pasos solo para peatones (parejas de puntos): el minimapa los dibuja, pero nadie conduce por ellos.
+@export var footpaths: PackedVector3Array = PackedVector3Array()
 
 var _astar: AStar3D
 

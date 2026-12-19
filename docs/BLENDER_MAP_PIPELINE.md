@@ -205,19 +205,13 @@ Contenedor `PuenteCabadas`. No está girado: su eje corre en diagonal, usa el `.
 | Banquetas | 1.3 m por lado |
 | Pretiles | 0.35 m de ancho, 1.0 m sobre la banqueta |
 | Calzada en el extremo sur / centro / norte | Y = 6.48 / 6.34 / 4.4 |
-| Arcos | 5, elípticos, claro de 10.0 m, flecha de 3.6 m |
-| Pilas / estribos | 4 de 2.2 m con tajamares de 1.8 m / 3.1 m |
-| Espesor en la clave | 0.8 m |
+| Arcos | 7, de medio punto, claro de 6.4 m |
+| Pilas / estribos | 6 de 2.5 m con contrafuertes redondos de 1.12 m de radio / 2.6 m |
+| Espesor en la clave | 0.85 m |
 
-| Arco (de sur a norte) | Centro, desde el extremo sur (m) | Clave (Y) | Arranque (Y) |
-|---|---|---|---|
-| 1 | 8.1 | 5.64 | 2.04 |
-| 2 | 20.3 | 5.74 | 2.14 |
-| 3 | 32.5 | 5.54 | 1.94 |
-| 4 | 44.7 | 4.79 | 1.19 |
-| 5 | 56.9 | 3.91 | 0.31 |
+Es peatonal. Lo modela `tools/build_puentes.gd`, igual que el Padre Hidalgo.
 
-La calzada por la que circulan los coches es `ColisionCalzada`, aparte del arte.
+La colisión del piso es `ColisionCalzada`, aparte del arte.
 
 `PuentePadreHidalgo` (el moderno): 79.0 m de largo, 11.7 m de ancho, calzada de 8.4 m.
 

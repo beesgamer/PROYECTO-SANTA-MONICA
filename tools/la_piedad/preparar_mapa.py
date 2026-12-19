@@ -1073,7 +1073,7 @@ class Red:
 def hacer_red_calles():
     r = Red()
     util = JUEGO.buffer(-4)
-    lineas = [l for l, *_ in VIAS] + [l for l, _, v in PEATONAL if v["id"] not in (277216960, 735373569, 557114141)] + [LineString([p.a, p.b]) for p in PUENTES_]
+    lineas = [l for l, *_ in VIAS] + [l for l, _, v in PEATONAL if v["id"] not in (277216960, 735373569, 557114141)] + [LineString([P2.a, P2.b])]  # el Cabadas es peatonal
     # unary_union parte las líneas donde se cruzan: todo cruce a nivel queda conectado.
     for l in polis_linea(unary_union([shapely.set_precision(l, 0.01) for l in lineas])):
         q = list(l.coords)
@@ -1089,7 +1089,10 @@ def hacer_red_calles():
                 if ant is not None:
                     r.une(ant, k)
                 ant = k
+    # Andador entre las jardineras de la Plaza Principal: no cabe un coche.
+    r.e = {(a, b) for a, b in r.e if math.dist([(r.p[a][k] + r.p[b][k]) / 2 for k in (0, 1)], (-215.1, 14.8)) > 1.5}
     SALIDA["red_calles"] = r.principal()
+    SALIDA["pasos_peatonales"] = [g3(*P1.a, P1.y0), g3(*P1.b, P1.y1)]  # solo los dibuja el minimapa
 
 
 def hacer_red_banquetas():
@@ -1157,9 +1160,11 @@ def hacer_red_banquetas():
 
 def hacer_circuito():
     """Vuelta completa respetando los sentidos reales. (punto, carril a la eje_x del eje)."""
-    c, d = tuple(CAV[1]), tuple(CAV[2])
+    # El Puente Cabadas y sus accesos son peatonales (OSM): se cruza por Padre Hidalgo, de ida y vuelta, y
+    # el retorno en Santa Ana es por Cuatro Milpas.
     ruta = [(296, -60, 0), (237, 77, 0), (229, 93, 0), (219, 105, 0), (209, 112, 0), (189, 121, 0), (178, 125, 0), (153, 130, 0), (139, 129, 0), (125, 125, 0), (108, 115, 0), (65, 87, 0), (57, 83.5, 0), (44.4, 83, 0),
-            (38, 136, 0), (*c, 0), (*d, 0), (53.2, 247, 0), (54, 256, 0), (64.5, 298, 0), (66, 308, 0), (60, 314, 0), (54.5, 308, 0), (51, 292, 1.6), (31, 263, 1.7), (-28, 185, 1.7), (-53, 160, 1.7), (-66, 148, 1.7), (-83, 131, 1.0), (-92, 122, 0),
+            (36, 83.6, 0), (20, 85.5, 0), (7, 90, 0), (-63, 122, 0), (-67, 132, 0), (-67, 141, 0), (-64.5, 149.5, 1.2), (-53, 160, 1.9), (-28, 185, 1.9), (31, 263, 1.9), (51, 292, 1.9), (65, 311, 0.6), (74.5, 327.5, 0), (61, 333.5, 0), (54.5, 308, 0), (51, 292, 1.9),
+            (31, 263, 1.9), (-28, 185, 1.9), (-53, 160, 1.9), (-66, 148, 1.9), (-83, 131, 1.4), (-92, 122, 0),
             (4, 80, 0), (18, 75, 0), (44, 71, 0), (-19, 21, 0), (-58, -9, 0), (-100, -45, 0), (-103, -56, 0), (-56, -112, 0), (23, -214, 0), (32, -231, 0), (83, -194, 1.6), (146, -156, 1.6), (198, -120, 1.6), (236, -95, 1.6), (281, -67, 1.6)]
     q = np.array(ruta, float)
     p = q[:, :2]
