@@ -38,6 +38,10 @@ const GLASS_MATERIALS: Array[ShaderMaterial] = [
 	preload("res://assets/materials/streets/calles_muros.tres"),
 	preload("res://assets/materials/world/fachada_generica.tres"),
 ]
+## Vidrio y foco de farolas y faroles: solo brillan, la luz de la calle son nodos colocados a mano.
+const LAMP_GLASS: ShaderMaterial = preload("res://assets/materials/world/vidrio_farol.tres")
+const LAMP_BULB: StandardMaterial3D = preload("res://assets/materials/world/foco_farol.tres")
+const LAMP_BULB_ENERGY: float = 5.0
 ## Materiales animados (uniform `tiempo`): se mueven solo con el juego en marcha. Con TIME, el editor
 ## abierto redibujaba la ciudad sin parar y se quedaba con la mayor parte de la GPU.
 const ANIMATED_MATERIALS: Array[ShaderMaterial] = [
@@ -305,6 +309,7 @@ func _update_sky() -> void:
 	_apply_energies()
 	_update_haze(elevation, daylight)
 	_update_windows(elevation)
+	_update_lamps(elevation)
 	if _sky_material == null:
 		return
 	var horizon: Color = NIGHT_HORIZON.lerp(DAY_HORIZON, daylight).lerp(DUSK_HORIZON, dusk)
@@ -348,6 +353,14 @@ func _update_windows(elevation: float) -> void:
 		material.set_shader_parameter(&"luz_dia", sunlight)
 		material.set_shader_parameter(&"encendidos", lerpf(evening, 0.1, late))
 		material.set_shader_parameter(&"tiendas_abiertas", shops)
+
+
+## Las farolas prenden al ponerse el sol, a la vez que los faros de los coches.
+func _update_lamps(elevation: float) -> void:
+	var lit: float = 1.0 - smoothstep(-1.5, 2.0, elevation)
+	LAMP_GLASS.set_shader_parameter(&"encendido", lit)
+	LAMP_BULB.set(&"emission_energy_multiplier", LAMP_BULB_ENERGY * lit)
+	GLASS_MATERIALS[0].set_shader_parameter(&"farol_encendido", lit)
 
 
 func _on_debug_time_shift_requested(hours: float) -> void:

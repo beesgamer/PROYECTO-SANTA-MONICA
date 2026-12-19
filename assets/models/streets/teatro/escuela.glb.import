@@ -61,7 +61,7 @@ _subresources={
 "mesh_instance/visibility_range_end": 230.0
 },
 "PATH:MuroPiedra": {
-"mesh_instance/visibility_range_end": 45.0
+"mesh_instance/visibility_range_end": 230.0
 }
 }
 }

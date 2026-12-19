@@ -15,6 +15,8 @@ uniform sampler2D atlas_orm : hint_default_white, filter_linear_mipmap_anisotrop
 group_uniforms rotulos;
 uniform float desgaste_pintado : hint_range(0.0, 1.0) = 0.28;
 uniform float decolorado : hint_range(0.0, 1.0) = 0.3;
+group_uniforms;
+uniform float farol_encendido : hint_range(0.0, 1.0) = 0.0; // lo escribe DayNightCycle
 
 varying vec3 mundo;
 varying vec3 normal_mundo;
@@ -95,11 +97,13 @@ void fragment() {
 	vec2 medida = vec2(0.0);
 	vec3 eje_u = vec3(0.0);
 	vec3 eje_v = vec3(0.0);
+	bool es_farol = false;
 	if (es_vidrio) {
 		eje_u = (px * uy.y - py * ux.y) / det;
 		eje_v = (py * ux.x - px * uy.x) / det;
 		medida = vec2(length(eje_u), length(eje_v));
-		es_vidrio = min(medida.x, medida.y) > 0.4; // medidores y focos no llevan cuarto dentro
+		es_farol = abs(n.y) > 0.1 && min(tinte.r, tinte.g) > 0.9; // calles_kit.farol() de lejos (de cerca, tools/faroles.gd)
+		es_vidrio = !es_farol && min(medida.x, medida.y) > 0.4; // medidores y focos no llevan cuarto dentro
 	}
 	ALBEDO = color;
 	ROUGHNESS = rugosidad;
@@ -122,6 +126,22 @@ void fragment() {
 		ALBEDO = vec3(0.012);
 		EMISSION = dentro * (1.0 - fresnel) + calle.rgb * calle.a * fresnel;
 		ROUGHNESS = 0.05;
+		METALLIC = 0.0;
+		SPECULAR = 0.5 * (1.0 - calle.a);
+		AO = 1.0;
+		NORMAL_MAP_DEPTH = 0.0;
+	}
+	if (es_farol) {
+		// Vidrio chico y delgado en un material opaco: pinta un fondo neutro (muro o cielo) y el foco.
+		vec3 vista = normalize(mundo - CAMERA_POSITION_WORLD);
+		float fresnel = 0.04 + 0.96 * pow(1.0 - clamp(-dot(vista, n), 0.0, 1.0), 5.0);
+		vec4 calle = calle_reflejada(reflect(vista, n), mundo);
+		vec3 detras = mix(vec3(0.2, 0.19, 0.17), vec3(0.34, 0.38, 0.42), clamp(vista.y * 1.5, 0.0, 1.0)) * luz_dia;
+		float foco = pow(clamp(-dot(vista, n), 0.0, 1.0), 6.0);
+		vec3 luz = vec3(1.0, 0.62, 0.3) * farol_encendido * (0.8 + 2.2 * foco);
+		ALBEDO = vec3(0.05);
+		EMISSION = detras * 0.6 * (1.0 - fresnel) + calle.rgb * calle.a * fresnel + luz;
+		ROUGHNESS = 0.08;
 		METALLIC = 0.0;
 		SPECULAR = 0.5 * (1.0 - calle.a);
 		AO = 1.0;

@@ -359,6 +359,7 @@ def casa_verde_muro(c):
 def casa_rosada(c):
     """Esquina con Guillermo Prieto: planta baja con visera de herrería y balcones corridos arriba."""
     n = c.edificio("CasaRosada", frentes=(0, 1, 2))
+    n.desde = n.bajo  # su fondo queda a la vista por el hueco con CocheraConcreto
     rosa, cant, top, y2 = (0.93, 0.66, 0.53), (0.72, 0.58, 0.48), 8.1, 4.75
     f, g, k = n.f[:3]
     p1 = n.puerta(0.75, 3.25, 2.85, de_cortina((0.3, 0.28, 0.26)))

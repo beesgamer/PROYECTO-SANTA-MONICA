@@ -27,7 +27,7 @@ def main():
         for n in nodos:
             lejos = f'"name":"{n}Lejos"' in texto
             extra = '"mesh_instance/cast_shadow": 0,\n' if n in ("Interior", "Guarnicion", "Puertas") else ""  # las hojas van hundidas: su sombra no se ve
-            filas.append(f'"PATH:{n}": {{\n{extra}"mesh_instance/visibility_range_end": {LEJOS if n == "Guarnicion" else CERCA}\n}}')
+            filas.append(f'"PATH:{n}": {{\n{extra}"mesh_instance/visibility_range_end": {LEJOS if n in ("Guarnicion", "MuroPiedra") else CERCA}\n}}')
             if lejos:
                 sombra = '"mesh_instance/cast_shadow": 0,\n' if n == "Mobiliario" else ""
                 filas.append(f'"PATH:{n}Lejos": {{\n{sombra}"mesh_instance/visibility_range_begin": {CERCA},\n"mesh_instance/visibility_range_end": {LEJOS}\n}}')

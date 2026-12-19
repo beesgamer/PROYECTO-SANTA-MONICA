@@ -9,8 +9,7 @@ extends AnimatableBody3D
 ## Sensor frontal: FrontRay apunta a un punto del circuito sensor_length metros más
 ## adelante (así "ve" también en las curvas). Si encuentra al jugador, otro coche o
 ## un peatón, frena hasta detenerse a stop_distance. Si el jugador le bloquea el
-## paso más de honk_delay segundos, toca el claxon: EventBus.vehicle_honked y el
-## letrero "¡PIII!" sobre el coche.
+## paso más de honk_delay segundos, toca el claxon (EventBus.vehicle_honked).
 ## En las curvas reduce a corner_speed.
 ##
 ## Robo: DoorZone emite EventBus.player_near_vehicle(self, ...). El jugador llama a
@@ -46,13 +45,11 @@ extends AnimatableBody3D
 ##   ├── HeadlightSpot (VehicleHeadlight), TaillightOmni (VehicleTaillight)
 ##   ├── VehicleHealth (VehicleHealth) ← salud, humo y explosión
 ##   ├── FrontRay (RayCast3D)
-##   ├── DoorZone (Area3D) → CollisionShape3D (SphereShape3D)
-##   └── HonkLabel (Label3D)
+##   └── DoorZone (Area3D) → CollisionShape3D (SphereShape3D)
 
 enum State { DRIVING, BAILING, ABANDONED, STOLEN, IMPACTED }
 
 const PLAYER_GROUP: StringName = &"player"
-const HONK_LABEL_TIME: float = 0.7
 ## Velocidad (m/s) por debajo de la cual se considera que el coche está parado.
 ## Altura (m) de la base de la caja de colisión.
 const COLLISION_BOTTOM: float = 0.14
@@ -129,7 +126,6 @@ var _drivable_vehicle: SedanBase
 var _player_block_time: float = 0.0
 var _blocked_time: float = 0.0
 var _honk_timer: float = 0.0
-var _honk_label_timer: float = 0.0
 var _player_near: bool = false
 var _panic_timer: float = 0.0
 var _brake_light_timer: float = 0.0
@@ -146,7 +142,6 @@ var _yield_timer: float = 0.0
 
 @onready var _front_ray: RayCast3D = $FrontRay
 @onready var _door_zone: Area3D = $DoorZone
-@onready var _honk_label: Label3D = $HonkLabel
 @onready var _art_root: Node3D = $ArtRoot
 @onready var _headlight: VehicleHeadlight = $HeadlightSpot
 @onready var _health: VehicleHealth = $VehicleHealth
@@ -157,7 +152,6 @@ func _ready() -> void:
 	add_to_group(GameManager.WITNESS_GROUP)
 	_front_ray.collision_mask = PhysicsLayers.HITTABLE
 	_front_ray.add_exception(self)
-	_honk_label.visible = false
 	_art = VehicleArt.new(self, _art_root, _taillight_omni, model)
 	if model != null:
 		model.fit_box($CollisionShape3D as CollisionShape3D, COLLISION_BOTTOM)
@@ -298,17 +292,10 @@ func _update_honk(delta: float, blocker: Node3D) -> void:
 	if _player_block_time >= honk_delay and _honk_timer <= 0.0:
 		_honk()
 
-	if _honk_label_timer > 0.0:
-		_honk_label_timer -= delta
-		if _honk_label_timer <= 0.0:
-			_honk_label.visible = false
-
 
 func _honk() -> void:
 	_honk_timer = honk_cooldown
-	_honk_label_timer = HONK_LABEL_TIME
-	_honk_label.visible = true
-	EventBus.vehicle_honked.emit(global_position)
+	EventBus.vehicle_honked.emit(self, global_position)
 
 
 # --- Choques ---------------------------------------------------------------------
@@ -466,8 +453,6 @@ func respawn_at(progress: float) -> void:
 	_speed = cruise_speed * 0.5
 	_player_block_time = 0.0
 	_blocked_time = 0.0
-	_honk_label_timer = 0.0
-	_honk_label.visible = false
 	_path_follow.progress = progress
 	global_transform = _path_follow.global_transform
 	_previous_yaw = global_rotation.y
@@ -497,7 +482,6 @@ func _abandon() -> void:
 	_speed = 0.0
 	_blocked_time = 0.0
 	_panic_timer = 0.0
-	_honk_label.visible = false
 	_art.set_brake_lights(false)
 	_headlight.set_powered(false)
 	if has_driver:

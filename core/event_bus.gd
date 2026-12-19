@@ -181,9 +181,9 @@ signal pedestrian_hit(pedestrian: Node3D, damage: float, is_fatal: bool)
 @warning_ignore("unused_signal")
 signal pedestrian_panicked(origin: Vector3)
 
-## Un coche de tráfico tocó el claxon (el jugador le bloquea el paso).
+## Un coche de tráfico tocó el claxon (el jugador le bloquea el paso). `vehicle` decide su timbre.
 @warning_ignore("unused_signal")
-signal vehicle_honked(position: Vector3)
+signal vehicle_honked(vehicle: Node3D, position: Vector3)
 
 
 # --- Policía -----------------------------------------------------------------

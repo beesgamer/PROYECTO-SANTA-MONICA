@@ -295,8 +295,11 @@ func _on_vehicle_exploded(_vehicle: Node3D, where: Vector3) -> void:
 	_play_at(_sounds["explosion"], where, -2.0, 1.0, 0.08, 30.0)
 
 
-func _on_vehicle_honked(where: Vector3) -> void:
-	_play_at(_pick(HORNS), where, -4.0, 1.0, 0.1, 10.0)
+## Cada coche pita siempre igual: grabación y tono salen de su identidad, no del azar.
+func _on_vehicle_honked(vehicle: Node3D, where: Vector3) -> void:
+	var voice: int = hash(String(vehicle.name))
+	var pitch: float = 0.92 + 0.16 * float((voice / HORNS.size()) % 9) / 8.0
+	_play_at(HORNS[voice % HORNS.size()], where, -4.0, pitch, 0.0, 10.0)
 
 
 func _on_money_collected(_amount: int) -> void:
