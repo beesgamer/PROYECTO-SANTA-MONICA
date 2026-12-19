@@ -62,7 +62,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Ejecutar
 
-`godot` no está en el PATH; el binario es `/Applications/Godot.app/Contents/MacOS/Godot` (4.7.x). La escena principal (`run/main_scene`) es `res://levels/sprint1_arena.tscn` (por su UID `uid://d3hfw37ausll4`): si se regenera ese `.tscn`, conservar el `uid` de su cabecera.
+`godot` no está en el PATH; el binario es `/Applications/Godot.app/Contents/MacOS/Godot` (4.7.x). La escena principal (`run/main_scene`) es `res://levels/santa_monica_alpha.tscn`, buscada por su UID: si se regenera ese `.tscn`, conservar el `uid` de su cabecera.
 
 ```sh
 GODOT=/Applications/Godot.app/Contents/MacOS/Godot
@@ -181,6 +181,7 @@ $GODOT --headless --path . res://levels/sprint1_arena.tscn --quit-after 120  # e
 - **Caras dobles en Blender:** usar `Malla.doble()`; dos caras con los mismos vértices se pierden al soldar la malla (así desaparecían las hojas de las palmas).
 - **`WaypointGraph`** (`core/waypoint_graph.gd`): `RoadGraph` (grupo `road_graph`: patrullas sin visión del jugador y calles del minimapa) y `SidewalkGraph` (peatones). Son opcionales en `PopulationManager`: la arena funciona sin ellos.
 - **`TrafficCircuit`:** vuelta de 1.9 km con los sentidos de OSM, sin cruzarse: boulevard → Padre Hidalgo (ida y vuelta, un carril por sentido) → retorno en Cuatro Milpas → boulevard → Pedro Chavolla → Hidalgo → Zaragoza. **El Puente Cabadas es peatonal** (bolardos; fuera de `RoadGraph`; el minimapa lo dibuja con `footpaths`).
+- **Casa segura y taller:** van dentro de edificios reales de calle (`CasaTejaVerde` en `riva_palacio_ote`, `LlanteraBlanca` en `boulevard_norte`): el edificio pone muros, piso y entrada (`Pu(..., libre=True)`); `tools/build_interiores_juego.py` (Blender) hace los muebles en `assets/models/interiors/` y `tools/place_interiores.gd` escribe las dos escenas de `world/santa_monica/interiors/` y las coloca. Ejecutarlo después de `place_calle.gd` de esas calles. `tools/sembrar_pasto.gd` no siembra dentro ni al pie de los edificios.
 - **Puentes:** `tools/build_puentes.gd` (headless, repetible; después de `build_santa_monica.gd` y `suelo_zona.gd`) modela los dos, los coloca y escribe en el nivel circuito, red y pasos peatonales desde `datos/mapa.json`. No guardar `santa_monica_alpha.tscn` con `PackedScene.pack()` desde un script `-s`: pierde los `uid`. Rutas: `tools/validar_vehiculos.gd` y `tools/validar_peatones.gd`.
 - **Patrullas en ciudad:** persiguen por la red mientras no ven al jugador, solo despliegan con línea de visión y reanudan si nadie lo ve en 6 s. En ruta, las fachadas solo empujan el volante a menos de `ROUTE_WALL_RANGE`. Atascadas a la vista del jugador, despliegan antes (`JAM_*`). Al colocar un vehículo por código, dejar margen de altura (`POLICE_SPAWN_HEIGHT`): en una cuesta la caja nace hundida y atraviesa el suelo. `traffic_recycle_distance` acerca el tráfico lejano.
 - **Puntos de uso:** `world/save_point.tscn` (cura y emite `save_requested`), `world/repair_point.tscn` (coche detenido encima, $100). `InteriorZone.include_vehicles` para locales a los que se entra en coche.

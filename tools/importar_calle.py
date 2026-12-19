@@ -37,7 +37,7 @@ def main():
         res = "res://" + os.path.relpath(glb, RAIZ)
         cabeza = '[remap]\n\nimporter="scene"\nimporter_version=1\ntype="PackedScene"\n' + (uid.group(0) + "\n" if uid else "") + f'\n[deps]\n\nsource_file="{res}"\n\n'
         # tools/post_import_calle.gd: material del Interior y, en árboles y fuentes, post_import_follaje.gd.
-        guion = "res://tools/post_import_calle.gd" if ('"name":"Arbolado"' in texto or '"name":"Interior"' in texto or '"name":"Guarnicion"' in texto or os.path.basename(glb) == "fuente.glb") else ""
+        guion = "res://tools/post_import_calle.gd" if ('"name":"Arbolado"' in texto or '"name":"Interior"' in texto or '"name":"Fachada"' in texto or '"name":"Guarnicion"' in texto or os.path.basename(glb) == "fuente.glb") else ""
         parametros_ = re.sub(r'^import_script/path=".*"$', f'import_script/path="{guion}"', parametros, flags=re.M)
         open(destino, "w").write(cabeza + parametros_ + '_subresources={\n"materials": {\n' + m + '\n},\n"nodes": {\n' + ",\n".join(filas) + "\n}\n}\n" + final)
         print(os.path.basename(glb), mats, nodos)

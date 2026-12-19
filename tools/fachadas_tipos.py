@@ -32,7 +32,7 @@ def media_cortina(baja=0.9, color=GRIS, marco=ALUMINIO, cols=3):
 
 
 def Pu(u0, u1, alto, hoja, marco=None, **k):
-    """Puerta. marco: None = el de la casa, 0 = sin marco."""
+    """Puerta. marco: None = el de la casa, 0 = sin marco; libre=True: hueco abierto, se puede entrar."""
     return dict(t="puerta", u=(u0, u1), alto=alto, hoja=hoja, marco=marco, **k)
 
 
@@ -297,21 +297,23 @@ def pieza(m, f, n, q, marco):
 
 
 def casa(nombre, top, color, piezas, lados=None, marco=CANTERA, g=0.16, reg="estuco", zocalo=None, cornisa_=0.0, c_cornisa=None, fajas=(),
-         gargola=None, faroles=(), medidores=(), manchas=(), alto=3.3, piedra=None, dentellon=False, clave=False, tinacos=(), pretil=0.5, frentes=None, semilla=None, extra=None, bajo=None):
+         gargola=None, faroles=(), medidores=(), manchas=(), alto=3.3, piedra=None, dentellon=False, clave=False, tinacos=(), pretil=0.5, frentes=None, semilla=None, extra=None, bajo=None, sube=0.0):
     """Receta de un edificio. lados: {índice de lado: piezas}; piedra: juego de sillares ("silleria", "mamposteria") en lugar de estuco.
 
     zocalo: (alto, color[, región]); fajas: (y0, y1, sale, color); bajo: (alto, color) pinta de otro color la planta baja.
+    sube: metros que se levanta el piso, cuando el terreno asoma dentro del local.
     """
     def receta(c):
         todos = {0: piezas, **(lados or {})}
         n = c.edificio(nombre, frentes=frentes or tuple(sorted(todos)), alto=alto, **({"piedra": piedra} if piedra else {}))
+        n.piso = round(n.piso + sube, 3)
         n.desde = n.bajo  # los costados llegan al suelo: no quedan huecos negros entre vecinos
         Y = n.piso
         huecos = {}
         for i, ps in todos.items():
             for q in ps:
                 if q["t"] == "puerta":
-                    huecos.setdefault(i, []).append((n.puerta(*q["u"], q["alto"], q["hoja"], lado=i), q))
+                    huecos.setdefault(i, []).append((n.puerta(*q["u"], q["alto"], q["hoja"], lado=i, libre=q.get("libre", False)), q))
                 elif q["t"] == "ventana":
                     huecos.setdefault(i, []).append(((*q["u"], Y + q["y"][0], Y + q["y"][1]), q))
         sem = semilla if semilla is not None else sum(map(ord, nombre))

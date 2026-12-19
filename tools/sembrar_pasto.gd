@@ -15,6 +15,12 @@ const RANGE: float = 42.0
 const EDGE: float = 0.17
 const OUT: String = "res://world/santa_monica/multimesh/"
 const HOLDER: String = "PastoSembrado"
+const STREET_DATA: String = "res://tools/la_piedad/datos/"
+## Franja sin pasto alrededor de cada edificio: crecía dentro de los locales y en sus puertas.
+const LOT_MARGIN: float = 0.9
+
+var _lots: Array[PackedVector2Array] = []
+var _lot_bounds: Array[Rect2] = []
 
 
 func _init() -> void:
@@ -22,6 +28,7 @@ func _init() -> void:
 
 
 func _run() -> void:
+	_read_lots()
 	var tuft: ArrayMesh = _tuft()
 	ResourceSaver.save(tuft, OUT + "mata_pasto.res", ResourceSaver.FLAG_COMPRESS)
 	tuft = load(OUT + "mata_pasto.res") as ArrayMesh
@@ -86,6 +93,8 @@ func _seed(source: MeshInstance3D, holder: Node3D, zone: Node, tuft: ArrayMesh, 
 				continue  # la mata se saldría sobre la guarnición
 			var size: float = rng.randf_range(0.7, 1.25) * (1.9 if is_bank else 1.0)
 			var basis: Basis = Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3(size, size * rng.randf_range(0.6, 1.2), size))
+			if _is_built(Vector2(at.x, at.z)):
+				continue
 			var key: Vector2i = Vector2i(floori(at.x / CHUNK), floori(at.z / CHUNK))
 			if not chunks.has(key):
 				chunks[key] = PackedFloat32Array()
@@ -120,6 +129,36 @@ func _seed(source: MeshInstance3D, holder: Node3D, zone: Node, tuft: ArrayMesh, 
 		holder.add_child(node, true)
 		node.owner = zone
 	return total
+
+
+## Plantas de los edificios de calle, en el plano del suelo y ensanchadas LOT_MARGIN.
+func _read_lots() -> void:
+	for file: String in DirAccess.get_files_at(STREET_DATA):
+		if not file.begins_with("calle_") or not file.ends_with(".json"):
+			continue
+		var data: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(STREET_DATA + file)) as Dictionary
+		for lot: Dictionary in data.get("negocios", []):
+			var at: Array = lot["p"]
+			var yaw: float = float(lot["yaw"])
+			var outline: PackedVector2Array = PackedVector2Array()
+			for corner: Array in lot["planta"]:
+				var point: Vector3 = Vector3(-float(corner[0]), 0.0, float(corner[1])).rotated(Vector3.UP, yaw)
+				outline.append(Vector2(point.x + float(at[0]), point.z + float(at[2])))
+			if Geometry2D.is_polygon_clockwise(outline):
+				outline.reverse()
+			for wide: PackedVector2Array in Geometry2D.offset_polygon(outline, LOT_MARGIN):
+				var bounds: Rect2 = Rect2(wide[0], Vector2.ZERO)
+				for point: Vector2 in wide:
+					bounds = bounds.expand(point)
+				_lots.append(wide)
+				_lot_bounds.append(bounds)
+
+
+func _is_built(at: Vector2) -> bool:
+	for index: int in _lots.size():
+		if _lot_bounds[index].has_point(at) and Geometry2D.is_point_in_polygon(at, _lots[index]):
+			return true
+	return false
 
 
 ## Tres planos cruzados de 0.42 × 0.17 m: pasto podado de camellón.

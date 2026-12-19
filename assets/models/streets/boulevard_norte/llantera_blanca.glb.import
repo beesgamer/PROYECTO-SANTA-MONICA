@@ -58,10 +58,6 @@ _subresources={
 "PATH:Interior": {
 "mesh_instance/cast_shadow": 0,
 "mesh_instance/visibility_range_end": 45.0
-},
-"PATH:Puertas": {
-"mesh_instance/cast_shadow": 0,
-"mesh_instance/visibility_range_end": 45.0
 }
 }
 }

@@ -2,7 +2,7 @@
 
     /Applications/Blender.app/Contents/MacOS/Blender --background --python-exit-code 1 --python tools/build_calle_riva_palacio_ote.py [-- CoralCantera ...]
 
-Acera norte (Block_Cuestas_02) y acera sur (Block_Cuestas_04); CasaSegura se queda en su sitio. Marcas ficticias. Sin luces.
+Acera norte (Block_Cuestas_02) y acera sur (Block_Cuestas_04); dentro de CasaTejaVerde va la CasaSegura del juego (tools/place_interiores.gd). Marcas ficticias. Sin luces.
 """
 import os
 import sys
@@ -17,6 +17,39 @@ lamina = corre(CLARA)
 blanca_l = de_tableros((0.85, 0.86, 0.86), 0.45, 1)
 parda = corre((0.2, 0.14, 0.11))
 E_ = lambda u, y=1.6: R(u - 0.28, u + 0.28, y, y + 0.56, BLANCA, ("E", 0.5, 0.34, ROJA), d=0.03)
+
+VERDE_AGUA, PORTON = (0.56, 0.8, 0.64), (0.36, 0.22, 0.09)
+
+
+def altos_teja(m, f, n):
+    """Segundo piso remetido tras la terraza: teja corrida, ventanal, chimenea de piedra, macetas y el costado alto."""
+    Y, atras = n.piso + 3.7, lambda k: Frente(tuple(np.array(f.a) - np.array(f.n) * k), tuple(np.array(f.b) - np.array(f.n) * k))
+    g = atras(3.4)
+    hs = [(5.0, 6.6, Y + 0.5, Y + 1.9), (7.0, 9.4, Y + 0.5, Y + 1.9)]
+    muro(m, g, 4.0, 10.28, Y - 0.4, Y + 2.5, hs, color=VERDE_AGUA)
+    for u, e in ((4.0, -1), (10.28, 1)):
+        m.plano(lambda k, y: g(u, y, -k), 0, 5.55, Y - 0.4, Y + 2.5, g.dir(e, 0, 0), "estuco", VERDE_AGUA)
+    m.plano(lambda u, y: g(u, y, -5.55), 4.0, 10.28, Y - 0.4, Y + 2.5, g.dir(0, 0, -1), "estuco", VERDE_AGUA)
+    m.plano(lambda u, k: g(u, Y + 2.5, -k), 4.0, 10.28, 0, 5.55, g.dir(0, 1, 0), "azotea", (0.9, 0.86, 0.8))
+    for h in hs:
+        derrame(m, g, h, 0.15, "estuco", VERDE_AGUA)
+        blanca_v(m, g, h, -0.14)
+    Tejas(3.7, 10.28, 5.85, 0.9, 0.5)["f"](m, g, n)
+    caja(m, g, 3.0, 4.0, Y - 0.4, Y + 2.9, -0.9, 0.1, "concreto", (0.3, 0.29, 0.28), "uUYdD")  # chimenea de piedra negra
+    if not lejos():
+        al = np.random.default_rng(4)
+        for i in range(5):
+            for j in range(9):
+                u, y, t = 3.05 + 0.19 * i, Y - 0.3 + 0.35 * j, al.uniform(0.6, 1.2)
+                caja(m, g, u, u + 0.16, y, y + 0.3, 0.1, 0.1 + 0.05 * t, "concreto", [0.28 * t] * 3, "uUyYD")
+    # Costado alto del vecino: escalonado hacia el fondo.
+    for k0, k1, alto in ((0.0, 2.2, 0.55), (2.2, 9.0, 2.3)):
+        b = atras(k0)
+        caja(m, b, 0.0, 0.22, Y - 0.2, Y + alto, -(k1 - k0), 0, "estuco", VERDE_AGUA, "uUYdD")
+    tinaco(m, f, 8.4, -6.6, Y + 2.5)
+    Seto(1.0, 3.8, 3.5, 4.5, 0.4, 5)["f"](m, atras(1.6), n)
+    Seto(4.4, 9.8, 3.6, 4.1, 0.3, 9)["f"](m, atras(2.4), n)
+
 
 RECETAS = {
     # ---------------------------------------------- acera norte
@@ -34,6 +67,7 @@ RECETAS = {
     "RosaBelleza": casa("RosaBelleza", 7.4, (0.9, 0.66, 0.74), [Pu(1.0, 2.5, 2.5, aluminio), V(4.2, 7.2, 0.9, 2.2, marco=0, hoja=oscura, reja=True), R(4.1, 7.4, 2.35, 3.2, BLANCA, ("Aura Rosa", 0.62, 0.34, (0.6, 0.42, 0.15), MANO, 1.9), ("ESTUDIO DE BELLEZA", 0.2, 0.12, (0.6, 0.42, 0.15), FINA, 1.6), d=0.18), Pu(7.8, 8.6, 2.5, de_reja(BLANCA)), M(0, 9.6, 3.35, 3.8, 0.9, (0.9, 0.66, 0.74)), Barandal(0.05, 9.55, 3.85, 0.9, BLANCA), M(0.02, 9.58, 3.8, 7.3, 0.015, (0.12, 0.5, 0.48)), V(0.8, 1.7, 3.9, 6.0, marco=0, hoja=aluminio), V(2.8, 4.4, 4.5, 6.0, marco=0, hoja=blanca_v), V(5.8, 8.2, 4.5, 6.0, marco=0, hoja=blanca_v)], marco=0, medidores=((0.6, 1.6),)),
     # ---------------------------------------------- acera sur (u = 0 al oriente)
     "EstacionamientoMalla": casa("EstacionamientoMalla", 3.4, (0.72, 0.7, 0.67), [Pu(2.2, 7.2, 2.8, cancel), Malla_(7.6, 23.8, 0.1, 2.5, 3.2), Malla_(0.1, 1.9, 0.1, 2.5, 1.8), R(9.0, 14.0, 1.9, 2.6, (0.12, 0.35, 0.6), ("ESTACIONAMIENTO PÚBLICO", 0.5, 0.3, BLANCA, NEGRITA, 4.4), d=0.14), Lamina(15.0, 23.6, 3.0, 3.4, (0.4, 0.42, 0.44))], marco=0, reg="concreto", pretil=0.1, manchas=((10.2, 1.0, 0.6), (17.0, 1.6, 0.7), (21.0, 0.8, 0.6))),
+    "CasaTejaVerde": casa("CasaTejaVerde", 4.0, VERDE_AGUA, [Pu(7.9, 9.1, 2.45, de_tablas(PORTON), libre=True), Lamina(0.45, 7.85, -0.3, 2.95, PORTON), Lamina(9.15, 9.75, -0.3, 2.95, PORTON), Lamina(7.85, 9.15, 2.5, 2.95, PORTON), *[Fr(a, b, -0.3, 2.5, 0.09, [0.7 * k for k in PORTON]) for a, b in ((4.05, 4.15), (7.8, 7.9), (9.1, 9.2))], Fr(0.4, 9.8, 2.95, 3.05, 0.1, [0.7 * k for k in PORTON]), Tejas(0.1, 10.2, 3.05, 0.85, 0.75), X(altos_teja)], marco=0, pretil=0.3, sube=0.06, medidores=((9.98, 1.6),)),
     "EdificioGrisRejas": casa("EdificioGrisRejas", 11.6, GRIS_V, [Pu(0.8, 5.0, 3.0, cancel), Pu(6.6, 9.6, 3.0, cancel), R(2.4, 4.4, 2.0, 2.7, BLANCA, ("Daniela Luna", 0.6, 0.22, TINTA, MANO, 1.5), ("BEAUTY STUDIO", 0.22, 0.1, TINTA, FINA, 1.1), d=0.05), Pil(5.8, 0.9, None, 11.4, 0.18, (0.2, 0.24, 0.25)), *[corrida(a, b, y, y + 2.2) for y in (4.0, 7.6) for a, b in ((0.7, 5.1), (6.6, 10.3))], M(0, 11.0, 3.2, 3.5, 0.12, GRIS_V), M(0, 11.0, 6.7, 7.1, 0.35, (0.2, 0.24, 0.25)), M(0, 11.0, 10.4, 10.8, 0.35, (0.2, 0.24, 0.25))], marco=0),
     "BlancaRojaVolada": casa("BlancaRojaVolada", 7.2, BLANCA, [Pu(0.4, 7.4, 2.7, de_reja((0.3, 0.14, 0.08))), M(0, 8.0, 2.9, 3.3, 0.5, ROJA), M(0, 8.0, 3.4, 4.3, 0.5, BLANCA), corrida(3.6, 7.4, 4.4, 5.7), V(1.2, 2.2, 4.4, 5.7, marco=0, hoja=aluminio), M(0, 8.0, 6.2, 7.2, 0.6, ROJA)], marco=0),
     "NaranjaCubos": casa("NaranjaCubos", 9.8, NARANJA_V, [Pu(0.5, 1.5, 2.6, de_tableros(BLANCA, 0.5, 3), arco=0.2), V(2.2, 4.5, 0.9, 2.6, marco=0, hoja=blanca_v, reja=True), M(0.05, 2.1, 3.2, 8.4, 0.5, (0.85, 0.34, 0.2)), V(2.6, 3.9, 3.4, 5.8, marco=0, hoja=oscura), V(2.6, 3.9, 6.6, 8.8, marco=0, hoja=oscura), M(2.3, 4.9, 6.1, 6.4, 0.6, NARANJA_V), Barandal(2.3, 4.9, 6.4, 0.6, BLANCA), M(4.2, 4.95, 3.2, 5.9, 0.35, (0.85, 0.34, 0.2)), Seto(2.2, 4.7, -0.1, 0.7, 0.35, 7)], marco=0),

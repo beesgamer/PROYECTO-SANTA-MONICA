@@ -210,3 +210,8 @@ Reglas: sin luces, marcas ficticias y sin nombres ni teléfonos de personas.
 
 1. `tools/resolver_zfighting.gd`, 2. `tools/acabar_genericos.gd`, 3. `tools/fusionar_lejanas.gd`, 4. `python3 tools/sanear_zonas.py`.
 Los rótulos salen de `tools/rotulos_kit.py` y el desgaste de `muro_comun.gdshaderinc`; detalles en `CLAUDE.md`.
+
+## Mercado municipal (19/12/2026)
+
+- `MercadoArcada` rehecho según la foto del playtest: portal abierto de 12 arcos con columnas de cantera rosa, portada central con frontón, escudo y copas, muro interior encalado con guardapolvo azul y el rótulo «MERCADO MPAL. Gral. Gildardo Magaña» (nombre real del edificio). Receta `mercado()` en `tools/build_calle_boulevard.py`. Sigue fuera de `LimitesDelMapa`.
+- Inventado: el número de arcos por lado y lo que queda fuera del encuadre de la foto.

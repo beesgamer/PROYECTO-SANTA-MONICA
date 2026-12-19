@@ -1324,38 +1324,6 @@
 		"zona": "zone_02_cuestas"
 	},
 	{
-		"desde": 67.2,
-		"edificios": [
-			"RosaPalida",
-			"VerdeTejasAzules",
-			"CoralCantera",
-			"CocheraAbierta",
-			"AzulBarandal",
-			"OcrePorton",
-			"PasoPatio"
-		],
-		"hasta": 240.0,
-		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_riva_palacio_ote_0.res",
-		"nodo": "Lejanas_0",
-		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote",
-		"zona": "zone_02_cuestas"
-	},
-	{
-		"desde": 59.4,
-		"edificios": [
-			"VerdeCocheras",
-			"BlancaAzulVieja",
-			"GrisJardinera",
-			"NaranjaPorton",
-			"RosaBelleza"
-		],
-		"hasta": 240.0,
-		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_riva_palacio_ote_1.res",
-		"nodo": "Lejanas_1",
-		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote",
-		"zona": "zone_02_cuestas"
-	},
-	{
 		"desde": 68.6,
 		"edificios": [
 			"CasonaLabrada",
@@ -1423,6 +1391,38 @@
 		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_eje_cavadas_2.res",
 		"nodo": "Lejanas_2",
 		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_eje_cavadas",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 67.2,
+		"edificios": [
+			"RosaPalida",
+			"VerdeTejasAzules",
+			"CoralCantera",
+			"CocheraAbierta",
+			"AzulBarandal",
+			"OcrePorton",
+			"PasoPatio"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_riva_palacio_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 59.4,
+		"edificios": [
+			"VerdeCocheras",
+			"BlancaAzulVieja",
+			"GrisJardinera",
+			"NaranjaPorton",
+			"RosaBelleza"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_02_calle_riva_palacio_ote_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_02/ArtRoot/Calle_riva_palacio_ote",
 		"zona": "zone_02_cuestas"
 	},
 	{
@@ -1595,33 +1595,6 @@
 		"zona": "zone_02_cuestas"
 	},
 	{
-		"desde": 68.7,
-		"edificios": [
-			"EstacionamientoMalla",
-			"EdificioGrisRejas",
-			"BlancaRojaVolada"
-		],
-		"hasta": 240.0,
-		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_riva_palacio_ote_0.res",
-		"nodo": "Lejanas_0",
-		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote",
-		"zona": "zone_02_cuestas"
-	},
-	{
-		"desde": 55.8,
-		"edificios": [
-			"NaranjaCubos",
-			"BeigeCochera",
-			"EncaladaOndas",
-			"PasoLadrillo"
-		],
-		"hasta": 240.0,
-		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_riva_palacio_ote_1.res",
-		"nodo": "Lejanas_1",
-		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote",
-		"zona": "zone_02_cuestas"
-	},
-	{
 		"desde": 68.6,
 		"edificios": [
 			"ExpendioAzul",
@@ -1680,6 +1653,34 @@
 		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_melgar_escobedo_1.res",
 		"nodo": "Lejanas_1",
 		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_melgar_escobedo",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 68.7,
+		"edificios": [
+			"EstacionamientoMalla",
+			"CasaTejaVerde",
+			"EdificioGrisRejas",
+			"BlancaRojaVolada"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_riva_palacio_ote_0.res",
+		"nodo": "Lejanas_0",
+		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote",
+		"zona": "zone_02_cuestas"
+	},
+	{
+		"desde": 55.8,
+		"edificios": [
+			"NaranjaCubos",
+			"BeigeCochera",
+			"EncaladaOndas",
+			"PasoLadrillo"
+		],
+		"hasta": 240.0,
+		"malla": "res://world/santa_monica/meshes/lejanas/block_cuestas_04_calle_riva_palacio_ote_1.res",
+		"nodo": "Lejanas_1",
+		"padre": "Manzanas/Block_Cuestas_04/ArtRoot/Calle_riva_palacio_ote",
 		"zona": "zone_02_cuestas"
 	},
 	{
@@ -2525,7 +2526,7 @@
 		"zona": "zone_03_ribera_puente"
 	},
 	{
-		"desde": 66.6,
+		"desde": 66.1,
 		"edificios": [
 			"SuperMedida",
 			"LocalesMoradoAzul",
@@ -2557,13 +2558,15 @@
 		"zona": "zone_03_ribera_puente"
 	},
 	{
-		"desde": 59.9,
+		"desde": 67.2,
 		"edificios": [
 			"BarZarape",
 			"CallejonReja",
 			"CarnitasLonaAmarilla",
 			"NutricionAnimal",
-			"AgroToldoVerde"
+			"AgroToldoVerde",
+			"RusticosTerraza",
+			"MoradaPuertaBlanca"
 		],
 		"hasta": 240.0,
 		"malla": "res://world/santa_monica/meshes/lejanas/block_ribera_10_calle_boulevard_norte_5.res",

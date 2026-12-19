@@ -58,8 +58,7 @@ func _run() -> void:
 		DirAccess.remove_absolute(OUT + "meshes/" + old)
 	_build_materials()
 	_build_shop()
-	_build_safe_house()
-	_build_workshop()
+	# La casa segura y el taller van dentro de edificios de calle: tools/place_interiores.gd.
 	for zone: int in ZONE_FILES.size():
 		_build_zone(zone)
 	_build_level()
@@ -493,45 +492,6 @@ func _build_shop() -> void:
 	kit.set(&"item_label", "BOTIQUÍN")
 	kit.set(&"amount", 50)
 	_save_scene(interior, OUT + "interiors/tienda_abarrotes.tscn")
-
-
-func _build_safe_house() -> void:
-	var interior: Node3D = _interior("CasaSegura")
-	var mesh: CityMesh = CityMesh.new()
-	var props: CityMesh = CityMesh.new()
-	var body: StaticBody3D = _body(interior)
-	var size: Vector3 = _v(10.0, 3.2, 9.0)
-	_shell(interior, mesh, size, Vector2(1.6, 2.4), FLOOR, FACADES[4])
-	var facade: Rect2 = Rect2(-5.0, -4.5, 10.0, 9.0)
-	for ratio: float in [0.2, 0.8]:
-		_opening(mesh, facade, Vector2(0.0, -1.0), ratio, 1.3, 1.0, 2.3, GLASS)
-		_opening(mesh, facade, Vector2(0.0, -1.0), ratio, 1.1, 4.4, 5.9, GLASS)
-	_block_box(props, body, _v(2.6, 0.0, 1.6), _v(4.6, 0.55, 4.1), Vector3.ZERO, Color(0.35, 0.45, 0.6))
-	_block_box(props, body, _v(-4.6, 0.0, -0.6), _v(-3.7, 0.75, 2.2), Vector3.ZERO, Color(0.5, 0.3, 0.25))
-	_block_box(props, body, _v(-2.2, 0.0, 3.4), _v(1.4, 0.95, 4.1), Vector3.ZERO, WOOD)
-	_finish_interior(interior, mesh, props, "interior_casa", size, "Casa Segura", "CASA SEGURA", 80.0)
-	var save: Node3D = _instance(interior, "res://world/save_point.tscn", "PuntoDeGuardado")
-	save.position = _v(1.2, 0.02, 0.6)
-	_save_scene(interior, OUT + "interiors/casa_segura.tscn")
-
-
-func _build_workshop() -> void:
-	var interior: Node3D = _interior("TallerMecanico")
-	var mesh: CityMesh = CityMesh.new()
-	var props: CityMesh = CityMesh.new()
-	var body: StaticBody3D = _body(interior)
-	var size: Vector3 = _v(14.0, 5.0, 11.0)
-	_shell(interior, mesh, size, Vector2(5.0, 4.0), 0.0, FACADES[3])
-	_block_box(props, body, _v(-6.5, 0.0, 4.2), _v(-2.0, 0.95, 5.0), Vector3.ZERO, WOOD)
-	_block_box(props, body, _v(5.6, 0.0, 0.0), _v(6.6, 2.0, 4.6), Vector3.ZERO, Color(0.6, 0.2, 0.15))
-	for index: int in 3:
-		props.prism(_v(-5.9, index * 0.26, -3.6), 0.42, 0.42, 0.24, 10, Color(0.1, 0.1, 0.1))
-	_solid(body, _v(-6.3, 0.0, -4.0), _v(-5.5, 0.8, -3.2), Vector3.ZERO)
-	var zone: Node3D = _finish_interior(interior, mesh, props, "interior_taller", size, "Taller Mecánico", "TALLER", 150.0)
-	zone.set(&"include_vehicles", true)
-	var repair: Node3D = _instance(interior, "res://world/repair_point.tscn", "PuntoDeReparacion")
-	repair.position = _v(0.0, 0.02, 0.6)
-	_save_scene(interior, OUT + "interiors/taller_mecanico.tscn")
 
 
 func _scripted(parent: Node, node: Node, node_name: String, script_path: String) -> Node:

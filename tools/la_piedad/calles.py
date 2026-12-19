@@ -703,7 +703,7 @@ CALLES_FACHADAS["nicolas_bravo_ote"] = {
         ("PiedraPortonVerde", _rect(36.6, 47.4, 9)),
         ("GrisRejas", _rect(47.4, 57.0, 9))]),
 }
-# riva_palacio_ote: de Nicolás Bravo al Eje Cavadas (refs/calles/10_riva_palacio, a06 a a13). u 38-48.3 de la acera sur es CasaSegura.
+# riva_palacio_ote: de Nicolás Bravo al Eje Cavadas (refs/calles/10_riva_palacio, a06 a a13). Dentro de CasaTejaVerde va la CasaSegura del juego.
 CALLES_FACHADAS["riva_palacio_ote"] = {
     "Block_Cuestas_02/2": (RN2, [
         ("RosaPalida", _rect(8.0, 11.4, 8)),
@@ -719,7 +719,8 @@ CALLES_FACHADAS["riva_palacio_ote"] = {
         ("NaranjaPorton", _rect(70.4, 73.8, 9)),
         ("RosaBelleza", _rect(73.8, 83.4, 9))]),
     "Block_Cuestas_04/2": (RS2, [
-        ("EstacionamientoMalla", _rect(14.0, 38.05, 5))]),
+        ("EstacionamientoMalla", _rect(14.0, 38.05, 5)),
+        ("CasaTejaVerde", _rect(38.05, 48.35, 9))]),
     "Block_Cuestas_04/3": (RS2, [
         ("EdificioGrisRejas", _rect(48.35, 59.4, 9)),
         ("BlancaRojaVolada", _rect(59.4, 67.4, 9)),
@@ -1119,7 +1120,7 @@ CALLES_FACHADAS["boulevard_norte"] = {
         ("CortinasGrises", _cuna(17.0, BN[7].largo - 0.02, 8, 0, -0.09))]),
     "Block_Ribera_10/7": (BN[8], [
         ("RefaccionariaRoja", _cuna(0.02, 6.6, 8, -0.09, 0)),
-        ("LlanteraBlanca", _cuna(6.6, BN[8].largo - 0.02, 8, 0, -0.09))]),
+        ("LlanteraBlanca", _cuna(6.6, BN[8].largo - 0.02, 11, 0, -0.09))]),  # dentro va el TallerMecanico del juego
     "Block_Ribera_10/8": (BN[9], [
         ("NaranjaTablero", _cuna(0.02, 6.1, 8, -0.09, 0)),
         ("OficinasAgro", _rect(6.1, 10.3, 8)),
@@ -1134,7 +1135,9 @@ CALLES_FACHADAS["boulevard_norte"] = {
         ("CallejonReja", _rect(12.0, 15.6, 5)),
         ("CarnitasLonaAmarilla", _rect(15.6, 24.0, 9)),
         ("NutricionAnimal", _rect(24.0, 31.0, 9)),
-        ("AgroToldoVerde", _rect(31.0, 36.9, 8))]),
+        ("AgroToldoVerde", _rect(31.0, 36.9, 8)),
+        ("RusticosTerraza", _rect(36.9, 45.7, 9)),
+        ("MoradaPuertaBlanca", _rect(45.7, 51.6, 9))]),
     "Block_Ribera_10/11": (BN[11], [
         ("GrisPersianas", _rect(51.6, 56.7, 8)),
         ("CocinasClosets", _rect(56.7, 62.7, 8)),

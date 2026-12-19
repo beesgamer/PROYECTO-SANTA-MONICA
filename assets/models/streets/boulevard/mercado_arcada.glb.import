@@ -60,14 +60,6 @@ _subresources={
 "mesh_instance/visibility_range_begin": 45.0,
 "mesh_instance/visibility_range_end": 230.0
 },
-"PATH:Interior": {
-"mesh_instance/cast_shadow": 0,
-"mesh_instance/visibility_range_end": 45.0
-},
-"PATH:Puertas": {
-"mesh_instance/cast_shadow": 0,
-"mesh_instance/visibility_range_end": 45.0
-},
 "PATH:Silleria": {
 "mesh_instance/visibility_range_end": 45.0
 },

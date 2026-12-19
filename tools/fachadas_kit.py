@@ -88,21 +88,23 @@ class Edificio:
         self.huecos, self.rampas, self.tapones, self.hojas = {}, [], [], []
         self.planta_alta = None  # planta de la azotea y del segundo piso, si vuela sobre la de abajo
         self.solidos = []  # f(m): colisión añadida (patios, escalones)
+        self.sin_local = False  # sin cascarón interior (portales abiertos)
 
     def ras(self, lado, u):
         """Cota de la banqueta en el punto u de un lado."""
         a, b = self.suelo[lado], self.suelo[(lado + 1) % len(self.suelo)]
         return a + (b - a) * u / self.f[lado].largo
 
-    def puerta(self, u0, u1, alto, hoja, d=-0.22, lado=0):
-        """Hueco con su hoja. hoja(m, f, h, d) dibuja lo que lo cierra."""
+    def puerta(self, u0, u1, alto, hoja, d=-0.22, lado=0, libre=False):
+        """Hueco con su hoja. hoja(m, f, h, d) dibuja lo que lo cierra. libre: se entra; la hoja solo se ve de lejos."""
         h = (u0, u1, self.piso, self.piso + alto)
         f = self.f[lado]
         self.huecos.setdefault(lado, []).append(h)
         baja = min(self.ras(lado, u0), self.ras(lado, u1)) - 0.02
         self.rampas.append((f, u0, u1, 0.45 if self.piso - baja < 0.2 else 0.75 if self.piso - baja < 0.36 else 0.95, baja, self.piso, 0.0))
-        self.tapones.append((f, h, d))
-        self.hojas.append(lambda m: hoja(m, f, h, d))
+        if not libre:
+            self.tapones.append((f, h, d))
+        self.hojas.append(lambda m: hoja(m, f, h, d) if lejos() or not libre else None)
         return h
 
     def umbral(self, m, lado=0):
@@ -156,7 +158,7 @@ class Edificio:
         C.TERRENO = (C.terreno_de(self.planta, self.suelo), techo)
         C.exportar(self.calle.nombre, snake(self.nombre), [
             ("Fachada", hacer, True), ("Silleria", sillares, True, self.calle.mats[self.piedra]), ("Puertas", puertas, False),
-            ("Interior", lambda: C.local(self.planta, self.piso, self.alto, self.huecos, self.frentes), False),
+            ("Interior", lambda: None if self.sin_local else C.local(self.planta, self.piso, self.alto, self.huecos, self.frentes), False),
             ("Colision-colonly", solido, False),
             ("PuertasColision-colonly", lambda: C.tapon(self.tapones), False)], self.calle.mats["muros"])
         C.TERRENO = None

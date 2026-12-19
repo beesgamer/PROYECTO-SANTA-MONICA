@@ -62,3 +62,9 @@ Cada lote: `tools/build_calle_<nombre>.py` → `assets/models/streets/<nombre>/`
 
 1. `tools/resolver_zfighting.gd`, 2. `tools/acabar_genericos.gd`, 3. `tools/fusionar_lejanas.gd`, 4. `python3 tools/sanear_zonas.py`.
 Los rótulos salen de `tools/rotulos_kit.py` y el desgaste de `muro_comun.gdshaderinc`; detalles en `CLAUDE.md`.
+
+## Casa segura y taller en edificios reales (19/12/2026)
+
+- **Casa segura:** `CasaTejaVerde` (Riva Palacio, `refs/calles/10_riva_palacio/a11_der.jpg`), en el mismo sitio de antes. La puerta peatonal del portón es añadida, para poder entrar.
+- **Taller:** dentro de `LlanteraBlanca`, la llantera del boulevard; su local ahora tiene 11 m de fondo. En el hueco del taller anterior están `RusticosTerraza` y `MoradaPuertaBlanca` (`refs/calles/27_boulevard_2/a16_izq.jpg` y `a17_izq.jpg`).
+- **Comprobado:** entrar a pie y guardar, entrar conduciendo y reparar, recorridos de banqueta, rutas de coches (0 choques) y de peatones.

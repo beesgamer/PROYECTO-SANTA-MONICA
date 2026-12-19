@@ -1,106 +1,20 @@
 [gd_scene format=3]
 
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/interior_taller.res" id="1_10kfj"]
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/interior_taller_muebles.res" id="2_64i3m"]
-[ext_resource type="PackedScene" path="res://world/interior_zone.tscn" id="3_k1idd"]
-[ext_resource type="PackedScene" path="res://world/repair_point.tscn" id="4_yym3r"]
+[ext_resource type="PackedScene" path="res://assets/models/interiors/taller_mecanico.glb" id="1_e7m5k"]
+[ext_resource type="PackedScene" path="res://world/interior_zone.tscn" id="2_10kfj"]
+[ext_resource type="PackedScene" path="res://world/repair_point.tscn" id="3_64i3m"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_kj820"]
-size = Vector3(4.5, 5.3, 0.25)
+[node name="TallerMecanico" type="Node3D" unique_id=840228064]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_0ckg6"]
-size = Vector3(4.5, 5.3, 0.25)
+[node name="ArtRoot" type="Node3D" parent="." unique_id=506598855]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_sx8eq"]
-size = Vector3(5, 1, 0.25)
+[node name="Muebles" parent="ArtRoot" unique_id=1747428072 instance=ExtResource("1_e7m5k")]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_61lrg"]
-size = Vector3(14, 5.3, 0.25)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_3mw3s"]
-size = Vector3(0.25, 5.3, 10.5)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_a2o3b"]
-size = Vector3(0.25, 5.3, 10.5)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_5xok2"]
-size = Vector3(14, 0.19999981, 11)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_x30hh"]
-size = Vector3(4.5, 0.95, 0.8000002)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_e3ayd"]
-size = Vector3(1, 2, 4.6)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_n4lle"]
-size = Vector3(0.8000002, 0.8, 0.79999995)
-
-[node name="TallerMecanico" type="Node3D" unique_id=1199118941]
-
-[node name="ArtRoot" type="Node3D" parent="." unique_id=1656059644]
-
-[node name="Blockout" type="MeshInstance3D" parent="ArtRoot" unique_id=381578577]
-mesh = ExtResource("1_10kfj")
-
-[node name="Mobiliario" type="MeshInstance3D" parent="ArtRoot" unique_id=844640008]
-cast_shadow = 0
-visibility_range_end = 60.0
-mesh = ExtResource("2_64i3m")
-
-[node name="Letrero" type="Label3D" parent="ArtRoot" unique_id=973908850]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 4.55, -5.56)
-visibility_range_end = 70.0
-text = "TALLER"
-font_size = 96
-outline_size = 18
-
-[node name="Collision" type="StaticBody3D" parent="." unique_id=704872459]
-
-[node name="Shape01" type="CollisionShape3D" parent="Collision" unique_id=1809231966]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.75, 2.35, -5.375)
-shape = SubResource("BoxShape3D_kj820")
-
-[node name="Shape02" type="CollisionShape3D" parent="Collision" unique_id=560743482]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 2.35, -5.375)
-shape = SubResource("BoxShape3D_0ckg6")
-
-[node name="Shape03" type="CollisionShape3D" parent="Collision" unique_id=577527171]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.5, -5.375)
-shape = SubResource("BoxShape3D_sx8eq")
-
-[node name="Shape04" type="CollisionShape3D" parent="Collision" unique_id=1270405400]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.35, 5.375)
-shape = SubResource("BoxShape3D_61lrg")
-
-[node name="Shape05" type="CollisionShape3D" parent="Collision" unique_id=589023885]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.875, 2.35, 0)
-shape = SubResource("BoxShape3D_3mw3s")
-
-[node name="Shape06" type="CollisionShape3D" parent="Collision" unique_id=767314104]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.875, 2.35, 0)
-shape = SubResource("BoxShape3D_a2o3b")
-
-[node name="Shape07" type="CollisionShape3D" parent="Collision" unique_id=895243165]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.1, 0)
-shape = SubResource("BoxShape3D_5xok2")
-
-[node name="Shape08" type="CollisionShape3D" parent="Collision" unique_id=925499430]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.25, 0.475, 4.6)
-shape = SubResource("BoxShape3D_x30hh")
-
-[node name="Shape09" type="CollisionShape3D" parent="Collision" unique_id=1725055834]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1, 1, 2.3)
-shape = SubResource("BoxShape3D_e3ayd")
-
-[node name="Shape10" type="CollisionShape3D" parent="Collision" unique_id=686390068]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.9, 0.4, -3.6)
-shape = SubResource("BoxShape3D_n4lle")
-
-[node name="InteriorZone" parent="." unique_id=1864547353 instance=ExtResource("3_k1idd")]
+[node name="InteriorZone" parent="." unique_id=190801314 instance=ExtResource("2_10kfj")]
 interior_name = "Taller Mecánico"
-zone_size = Vector3(13.4, 5, 10.4)
+zone_size = Vector3(6.161, 3.9, 10.4)
 interior_view_distance = 150.0
 include_vehicles = true
 
-[node name="PuntoDeReparacion" parent="." unique_id=322875703 instance=ExtResource("4_yym3r")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0.6)
+[node name="PuntoDeReparacion" parent="." unique_id=1202374827 instance=ExtResource("3_64i3m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.02, 0.2)
