@@ -66,7 +66,7 @@ Meta: 60 FPS a 1080p. Medido a 2912×1489 en la M5, recorriendo el circuito de l
 ## 6. Qué falta, por impacto
 
 **Visual**
-1. Arbustos redondos de las jardineras de la plaza: siguen siendo bolas.
+1. (Hecho) Arbustos de los prados de la plaza. Los setos altos recortados siguen siendo sencillos.
 2. Vidrios: el cuarto no coincide con el giro del letrero (una farmacia puede enseñar ropa).
 3. Variedad de vehículos: ya hay sedán, compacto, taxi, camioneta y pickup. Cada uno tiene su manejo (peso, aceleración, frenos y volante). Faltan moto y camión.
 4. Animación: ya hay movimientos capturados y caída física. Falta captura propia de pistola, pies adaptados a las cuestas y animación de subir y bajar del coche.
@@ -146,7 +146,7 @@ Haz una copia de seguridad antes de empezar.
 
 1. (Hecho) Repositorio Git local. Falta una copia fuera de la computadora.
 2. Jugar una partida completa en AUTO y anotar fallos.
-3. Arbustos de la plaza y cuartos acordes con el letrero.
+3. (Hechos los arbustos) Cuartos acordes con el letrero.
 4. (Hecho) Audio básico: motor, pasos, disparos y ambiente. Sigue: música y voces.
 5. (Hecho) Manejo propio para cada vehículo (la pickup más pesada, el compacto más ágil).
 6. (Hecho, salvo las luces de calle) Noche: luna, estrellas, ventanas y faros.

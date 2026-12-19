@@ -2,12 +2,12 @@ extends SceneTree
 ## Aplica tools/follaje.gd a las mallas de árboles de la plaza (.res que usan los MultiMesh):
 ## las cercanas con racimos de hojas; las lejanas (_lejos) con menos racimos.
 ##   godot --headless --path . -s res://tools/mejorar_follaje.gd
-## Los árboles (laurel, arbol_a y arbol_b) ya no pasan por aquí: los hace tools/build_arboles.gd.
+## Los árboles (laurel, arbol_a y arbol_b) ya no pasan por aquí: los hace tools/build_arboles.gd; los arbustos (rosal), tools/build_arbustos.gd.
 ## Se puede repetir: parte siempre de la copia original guardada en meshes/originales/.
 
 const Follaje = preload("res://tools/follaje.gd")
 const MESHES: String = "res://world/santa_monica/meshes/"
-const TREES: Dictionary = {"plaza_rosal": 14.0, "plaza_palmera": 0.0, "plaza_jardinera": 10.0}
+const TREES: Dictionary = {"plaza_palmera": 0.0, "plaza_jardinera": 10.0}
 
 
 func _init() -> void:

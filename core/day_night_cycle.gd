@@ -47,6 +47,7 @@ const ANIMATED_MATERIALS: Array[ShaderMaterial] = [
 	preload("res://assets/materials/vegetation/copa_masa_calles.tres"),
 	preload("res://assets/materials/vegetation/copa_masa_plaza.tres"),
 	preload("res://assets/materials/vegetation/ramitas.tres"),
+	preload("res://assets/materials/vegetation/flor.tres"),
 	preload("res://assets/materials/vegetation/pasto.tres"),
 ]
 ## El tiempo vuelve a 0 cada hora, como TIME, para no perder precisión.
