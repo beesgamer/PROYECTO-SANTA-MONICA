@@ -65,6 +65,8 @@ const PEDESTRIAN_SENSOR_SIZE: Vector3 = Vector3(2.2, 1.4, 4.7)
 const PEDESTRIAN_SENSOR_HEIGHT: float = 0.85
 const DUST_PARTICLE_COUNT: int = 14
 ## Parte de la velocidad de impacto que el coche conserva al embestir tráfico.
+## Sacudida (m) por cada m/s al atropellar.
+const RUN_OVER_SHAKE_PER_MPS: float = 0.003
 const PUSH_KEEP_RATIO: float = 0.45
 const MAX_CONTACTS: int = 8
 ## Coches conducibles del nivel (PopulationManager devuelve a su sitio los destruidos).
@@ -633,7 +635,8 @@ func _on_door_zone_body_exited(body: Node3D) -> void:
 
 ## Contacto nuevo: decide si fue un choque por la velocidad contra la superficie.
 func _on_body_entered(body: Node) -> void:
-	if not _is_driven:
+	# Un cuerpo atropellado son 14 huesos físicos: cada uno contaba como un choque contra un muro.
+	if not _is_driven or body is PhysicalBone3D:
 		return
 	var other: Node3D = body as Node3D
 	if other == null:
@@ -702,6 +705,8 @@ func _on_pedestrian_sensor_body_entered(body: Node3D) -> void:
 	if speed < run_over_min_speed or not body.has_method(&"take_damage_from"):
 		return
 	body.call(&"take_damage_from", speed * run_over_damage_per_mps, global_position)
+	_health.apply_run_over(speed)
+	shake(minf(speed * RUN_OVER_SHAKE_PER_MPS, crash_shake_max * 0.4), crash_shake_duration * 0.6)
 
 
 func _on_player_entered_vehicle(vehicle: Node3D) -> void:

@@ -31,6 +31,8 @@ enum State { OK, CRITICAL, WRECKED }
 const GROUP: StringName = &"vehicles"
 const PLAYER_GROUP: StringName = &"player"
 const PARTICLE_COUNT: int = 12
+const RUN_OVER_DAMAGE_PER_MPS: float = 0.12
+const RUN_OVER_MIN_HEALTH: float = 20.0
 const BLINK_INTERVAL_START: float = 0.25
 const BLINK_INTERVAL_END: float = 0.07
 const BLAST_MAX_RESULTS: int = 64
@@ -115,6 +117,11 @@ func apply_bullet(amount: float, is_player_fault: bool) -> void:
 func apply_crash(impact_speed: float, is_player_fault: bool) -> void:
 	if impact_speed > crash_min_speed:
 		apply_damage(crash_base_damage + (impact_speed - crash_min_speed) * crash_damage_per_mps, is_player_fault)
+
+
+## Atropello: abolla un poco la chapa, mucho menos que un muro, y nunca llega a destruir el vehículo.
+func apply_run_over(speed: float) -> void:
+	apply_damage(minf(speed * RUN_OVER_DAMAGE_PER_MPS, health - RUN_OVER_MIN_HEALTH), false)
 
 
 func apply_damage(amount: float, is_player_fault: bool) -> void:
