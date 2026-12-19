@@ -8,7 +8,7 @@ FF, SR, SRC = "/opt/local/bin/ffmpeg", 44100, sys.argv[1]
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../assets/audio/"); os.makedirs(OUT, exist_ok=True)
 # salida: (fuente, inicio s, duración s o None, tipo, nivel dB RMS de bucles o pico de golpes, canales)
 PIEZAS = {
-    "motor_ralenti": ("motor_idle2", 1.0, 6.0, "bucle", -20, 1), "motor_marcha": ("motor_mini", 25.5, 5.5, "bucle", -20, 1), "motor_v8": ("motor_mustang", 6.0, 8.0, "bucle", -20, 1),
+    "motor_v8": ("motor_mustang", 6.0, 8.0, "bucle", -20, 1),
     "llantas": ("llanta1", 8.05, 1.25, "bucle", -20, 1), "sirena": ("sirena1", 2.0, 8.0, "bucle", -20, 1),
     "calle_dia": ("calle3", 76.0, 40.0, "bucle", -30, 2), "calle_viva": ("calle2", 6.0, 34.0, "bucle", -30, 2), "noche_grillos": ("noche1", 16.0, 50.0, "bucle", -36, 2),
     "fuente": ("fuente1", 0.6, 9.0, "bucle", -26, 1),
@@ -61,4 +61,5 @@ F = []
 for f in sorted(usadas):
     j = json.load(open(f"{SRC}/{f}.json")); assert "publicdomain/zero" in j["lic"], f
     F.append(j)
+F += [j for j in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sonidos_fuentes.json"))) if j["n"] in ("motor_ralenti", "motor_marcha", "motor_carga")]   # de preparar_motores.py
 json.dump(F, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sonidos_fuentes.json"), "w"), ensure_ascii=False, indent=1)

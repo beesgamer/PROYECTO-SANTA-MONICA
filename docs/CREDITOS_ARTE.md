@@ -22,7 +22,7 @@ Calles y edificios: OpenStreetMap y Overture Maps (ODbL), que sí hay que citar 
 
 ## Sonidos (Freesound, todos CC0)
 
-Recortados y nivelados con `tools/preparar_sonidos.py` a partir de las versiones de escucha en alta calidad. Página de cada uno: `freesound.org/s/<número>`.
+Recortados y nivelados con `tools/preparar_sonidos.py` (los motores, con `tools/preparar_motores.py`) a partir de las versiones de escucha en alta calidad. Página de cada uno: `freesound.org/s/<número>`.
 
 | Sonido | Autor | Número |
 |---|---|---|
@@ -44,8 +44,9 @@ Recortados y nivelados con `tools/preparar_sonidos.py` a partir de las versiones
 | gasp.wav | Reitanna | 242618 |
 | gasp HOH!.wav | Reitanna | 242606 |
 | AE0090 Volvo 740 GLE handbrake turn 01.flac | audible-edge | 76804 |
-| car_idle_loop.wav | AndrewAlexander | 369053 |
-| Car Engine Contact Recording-Mini Cooper S 2019_Gunning_it.wav | TheLittleCrow | 669622 |
+| car_engine_mini_cooper_1976.wav | Dokuta_Gerovv | 686742 |
+| G13-19-Car Steady 30 MPH.wav | craigsmith | 438001 |
+| Moteur coccinelle - old car motor driving | Chmuche | 832224 |
 | Ford Mustang Engine (1985).wav | lmbubec | 119449 |
 | Crickets At Night - Clean sound | Defelozedd94 | 522298 |
 | Footsteps on concrete | florianreichelt | 459964 |

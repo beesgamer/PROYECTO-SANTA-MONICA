@@ -235,9 +235,11 @@ Estilo sobrio y cinematográfico (GTA V / VI). **Prohibido:**
 
 ## Sonido
 
-- **`SoundDirector`** (`core/sound_director.gd`, lo crea `hud.gd`): único sitio con reproductores. Nadie lo llama: escucha EventBus y el grupo `VehicleHealth.GROUP`. Pools fijos (16 golpes sueltos, 5 motores de dos capas, 2 sirenas). Para un sonido nuevo: archivo en `assets/audio/`, nombre en `LOOPS` o `SINGLES` (se cargan al empezar; no usar `load()` en el juego) y conexión a una señal.
+- **`SoundDirector`** (`core/sound_director.gd`, lo crea `hud.gd`): único sitio con reproductores. Nadie lo llama: escucha EventBus y el grupo `VehicleHealth.GROUP`. Pools fijos (16 golpes sueltos, 5 motores de tres capas, 2 sirenas). Para un sonido nuevo: archivo en `assets/audio/`, nombre en `LOOPS` o `SINGLES` (se cargan al empezar; no usar `load()` en el juego) y conexión a una señal.
 - **Claxon:** `vehicle_honked(vehicle, position)`; la grabación y el tono salen del nombre del coche, así que cada uno pita siempre igual. No hay letrero.
-- Buses creados por código: `Ambiente`, `Motores`, `Efectos` → `Master` con limitador. Volumen en la pausa (`sound_volume_requested` / `sound_volume_changed`), guardado en `user://sonido.cfg`.
+- **Motores:** `tools/preparar_motores.py` endereza el tono de cada bucle a una frecuencia de encendido fija (`ENGINE_*_HZ`; si cambia el bucle, cambiar la constante). Las revoluciones son de coche de calle (960 a 2,800 rpm): subirlas hace que suene a coche de carreras.
+- **Espacio:** `_update_space()` mide con un rayo por paso lo encajonado del sitio y ajusta la reverberación de `Efectos` y `Motores`, el eco de `Disparos` y, en interiores, el filtro que apaga la calle. Ningún bucle entra ni sale de golpe: todos pasan por un fundido.
+- Buses creados por código: `Ambiente`, `Motores` (vehículos y sirenas), `Efectos`, `Disparos` (→ `Efectos`) → `Master` con limitador. Volumen en la pausa (`sound_volume_requested` / `sound_volume_changed`), guardado en `user://sonido.cfg`.
 - **Los sonidos no se sintetizan: se buscan grabados y con licencia CC0.** Se recortan con `tools/preparar_sonidos.py` y se anotan en `docs/CREDITOS_ARTE.md`.
 
 ## Revisión del PopulationManager
