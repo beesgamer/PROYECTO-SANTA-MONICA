@@ -171,6 +171,7 @@ func _ensure_graphics_settings() -> void:
 	graphics.name = "GraphicsSettings"
 	graphics.world_environment = world_environment
 	graphics.sun = sun
+	graphics.world = get_parent()
 	add_child(graphics)
 
 

@@ -80,8 +80,11 @@ const TRAFFIC_MODELS: Array[VehicleModel] = [
 	preload("res://assets/models/vehicles/suv.tres"),
 	preload("res://assets/models/vehicles/compacto.tres"),
 ]
-## Más allá de esta distancia (m) se considera que algo no se ve aunque esté en el frustum.
-const MAX_VISIBLE_DISTANCE: float = 90.0
+## Más allá de esta distancia (m) se considera que algo no se ve aunque esté en el frustum: la de
+## los coches (VehicleArt.BODY_DISTANCE). Con menos, se reciclaban a la vista al fondo de la calle.
+const MAX_VISIBLE_DISTANCE: float = 175.0
+## Un cuerpo a la vista y más cerca que esto (m) no desaparece nunca.
+const BODY_MIN_DISTANCE: float = 40.0
 const SPAWN_CLEARANCE: float = 1.5
 const TRAFFIC_SPAWN_ATTEMPTS: int = 12
 ## Al acercar un coche lejano, parte de traffic_recycle_distance en la que reaparece.
@@ -402,8 +405,9 @@ func _update_pedestrians(elapsed: float, focus: Vector3, count: int) -> void:
 		elif pedestrian.is_dead():
 			_pedestrian_timers[index] += elapsed
 			var waited: float = _pedestrian_timers[index]
-			# Fuera de cámara se recicla al cumplir el tiempo; a la vista, espera el doble.
-			if waited >= dead_recycle_time and (not _is_in_view(pedestrian.global_position) or waited >= dead_recycle_time * 2.0):
+			# Fuera de cámara se recicla al cumplir el tiempo; a la vista espera el doble y, además, a que esté lejos.
+			var is_far: bool = pedestrian.global_position.distance_to(focus) > BODY_MIN_DISTANCE
+			if waited >= dead_recycle_time and (not _is_in_view(pedestrian.global_position) or (is_far and waited >= dead_recycle_time * 2.0)):
 				_park_pedestrian(index)
 		elif (pedestrian.is_off_graph() or pedestrian.global_position.distance_to(focus) > despawn_distance) and not _is_in_view(pedestrian.global_position):
 			_park_pedestrian(index)

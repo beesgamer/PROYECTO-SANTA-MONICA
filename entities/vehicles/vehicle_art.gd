@@ -9,6 +9,8 @@ extends RefCounted
 ## Solo mueve nodos visuales: la colisión no se inclina y las ruedas no siguen la
 ## inclinación de la carrocería.
 
+const BODY_DISTANCE: float = 175.0
+const SMALL_PART_DISTANCE: float = 85.0
 const WHEEL_NAMES: Array[String] = ["WheelFL", "WheelFR", "WheelRL", "WheelRR"]
 ## Las mallas de carrocería se guardan con el origen a esta altura (m) del suelo.
 const MODEL_ORIGIN_HEIGHT: float = 0.55
@@ -59,6 +61,7 @@ func _init(vehicle: Node3D, art_root: Node3D, taillight_omni: VehicleTaillight, 
 	_taillights = ArtUtils.find_meshes(art_root, "Taillight*")
 	_headlights = ArtUtils.find_meshes(art_root, "Headlight*")
 	_all_meshes = ArtUtils.find_meshes(art_root, "*")
+	_set_ranges()
 	var to_vehicle: Transform3D = vehicle.global_transform.affine_inverse()
 	var to_art: Transform3D = art_root.global_transform.affine_inverse()
 	for wheel_name: String in WHEEL_NAMES:
@@ -98,8 +101,17 @@ func _apply_model(model: VehicleModel) -> void:
 		var node: MeshInstance3D = MeshInstance3D.new()
 		node.name = "Extra%d" % model.extras.find(extra)
 		node.mesh = extra
-		node.visibility_range_end = 90.0
 		body.add_child(node)
+
+
+## La carrocería, las llantas y las defensas acaban a la vez: antes el coche perdía las piezas una
+## a una y quedaba flotando. Solo los rines y otros detalles chicos se van antes.
+func _set_ranges() -> void:
+	for mesh: MeshInstance3D in _all_meshes:
+		if mesh.visibility_range_end > 0.0:
+			var is_small: bool = mesh.name.begins_with("Spoke") or mesh.name.begins_with("Rim")
+			mesh.visibility_range_end = SMALL_PART_DISTANCE if is_small else BODY_DISTANCE
+			DetailRanges.soften(mesh)
 
 
 func set_paint(color: Color) -> void:

@@ -14,7 +14,8 @@ extends Node3D
 ## HumanoidRagdoll es el cuerpo físico: start_ragdoll() al morir o ser atropellado; cuando se queda
 ## quieto la postura se congela (sin coste) y revive() o get_up() lo desmontan. Nada se crea ni se
 ## libera durante la partida.
-## A más de anim_distance de la cámara deja de animarse; desde half_rate_distance, a medio ritmo.
+## Desde half_rate_distance de la cámara se anima a medio ritmo y desde anim_distance, uno de cada
+## cuatro cuadros; más allá de visibility_end no se ve y no se anima.
 ##
 ## Mallas (las buscan otros scripts con ArtUtils.find_meshes):
 ##   BodyShirt   → playera o camisa: CivilianPedestrian le pone su color.
@@ -97,7 +98,7 @@ const LONG_SLEEVE_SHARE: float = 0.4
 @export var aim_provider: Node
 @export var anim_distance: float = 45.0
 @export var half_rate_distance: float = 24.0
-@export var visibility_end: float = 80.0
+@export var visibility_end: float = 125.0
 
 static var _part_material: ShaderMaterial = null
 
@@ -168,10 +169,11 @@ func _process(delta: float) -> void:
 	var camera: Camera3D = get_viewport().get_camera_3d()
 	if camera != null:
 		var away: float = camera.global_position.distance_squared_to(global_position)
-		if away > anim_distance * anim_distance:
+		if away > visibility_end * visibility_end:
 			_pending_delta = 0.0
 			return
-		if away > half_rate_distance * half_rate_distance and (Engine.get_process_frames() + get_instance_id() / 64) % 2 == 0:
+		var every: int = 4 if away > anim_distance * anim_distance else (2 if away > half_rate_distance * half_rate_distance else 1)
+		if (Engine.get_process_frames() + get_instance_id() / 64) % every != 0:
 			return
 	_animate(minf(_pending_delta, 0.1), camera)
 	_pending_delta = 0.0
@@ -473,9 +475,9 @@ func _build() -> void:
 	_drop("Playera" if is_long else "Camisa")
 	var pants: MeshInstance3D = _wear("Pantalon", "LegsPants", CLOTH, pants_color, Color(0.6, 0.42, 0.2))
 	pants.set_instance_shader_parameter(WEAVE, Weave.PLAIN if outfit == Outfit.POLICE else Weave.DENIM)
-	var shoes: MeshInstance3D = _wear("Zapatos", "ShoesMesh", CLOTH, shoes_color, shoes_color if outfit == Outfit.POLICE else Color(0.75, 0.74, 0.7), 45.0)
+	var shoes: MeshInstance3D = _wear("Zapatos", "ShoesMesh", CLOTH, shoes_color, shoes_color if outfit == Outfit.POLICE else Color(0.75, 0.74, 0.7))
 	shoes.set_instance_shader_parameter(WEAVE, Weave.SHOE)
-	_wear("Ojos", "EyesMesh", EYES, Color.WHITE, Color.WHITE, 14.0).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	_wear("Ojos", "EyesMesh", EYES, Color.WHITE, Color.WHITE, 24.0).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	var hair: MeshInstance3D = _wear("Pelo", "HairMesh", HAIR, hair_color, hair_color)
 	hair.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON if _is_female else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	if has_cap:
@@ -527,6 +529,7 @@ func _wear(piece: String, public_name: String, material: Material, color: Color,
 	mesh.name = public_name
 	mesh.material_override = material
 	mesh.visibility_range_end = range_end if range_end > 0.0 else visibility_end
+	DetailRanges.soften(mesh)
 	if material is ShaderMaterial:
 		mesh.set_instance_shader_parameter(COLOR, color)
 		if material != HAIR:
@@ -560,5 +563,6 @@ func _part(parent: Node3D, part_name: String, size: Vector3, at: Vector3, color:
 	part.mesh = box
 	part.position = at
 	part.visibility_range_end = range_end
+	DetailRanges.soften(part)
 	parent.add_child(part)
 	part.set_instance_shader_parameter(COLOR, color)

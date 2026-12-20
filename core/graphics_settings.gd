@@ -12,6 +12,8 @@ extends Node
 ## Las calidades fijas se definen en megapíxeles de render, no en un porcentaje: a 1080p ALTA va a
 ## resolución nativa y en una ventana Retina baja lo justo. AUTO recorre AUTO_STEPS según la GPU.
 ##
+## También decide a qué distancia se ve el detalle del mundo (DETAIL_SCALES, DetailRanges).
+##
 ## Elegir calidad: menú de pausa → GRÁFICOS (EventBus.graphics_quality_requested). Se guarda
 ## en user://graficos.cfg. Escala, FPS y GPU se ven en el DebugMonitor (F3).
 
@@ -21,6 +23,11 @@ const LABELS: PackedStringArray = ["AUTO", "ULTRA", "ALTA", "MEDIA", "BAJA"]
 const CONFIG_PATH: String = "user://graficos.cfg"
 ## Megapíxeles de render por calidad fija (AUTO ajusta la escala sola; 0 = nativa siempre).
 const RENDER_MEGAPIXELS: PackedFloat32Array = [0.0, 0.0, 2.7, 2.4, 1.5]
+## Cuánto se alejan, por calidad, los relevos de detalle (x) y el límite de lo lejano (y). Medido a
+## 1080p: 1.6 y 1.5 cuestan de 0.5 a 2 ms de GPU y nada apreciable de CPU.
+const DETAIL_SCALES: PackedVector2Array = [
+	Vector2(1.5, 1.5), Vector2(2.2, 1.8), Vector2(1.6, 1.5), Vector2(1.3, 1.3), Vector2(1.0, 1.0),
+]
 ## Peldaños de AUTO, de más caro a más barato: escala, calidad de sombra suave y SSR (1 = sí).
 const AUTO_STEPS: Array[Vector3] = [
 	Vector3(1.0, RenderingServer.SHADOW_QUALITY_SOFT_MEDIUM, 1.0),
@@ -41,10 +48,14 @@ const AUTO_START_STEP: int = 3
 ## Suelo de la escala de render: por debajo la imagen se ve borrosa (follaje sobre todo).
 @export_range(0.5, 1.0) var min_scale: float = 0.72
 
+## Nivel cuyos objetos ajusta DetailRanges (lo pone DayNightCycle).
+var world: Node
+
 var quality: Quality = Quality.AUTO
 var current_scale: float = 1.0
 var gpu_ms: float = 0.0
 
+var _detail: DetailRanges
 var _gpu_average: float = 0.0
 var _cooldown: float = 0.0
 var _auto_step: int = 0
@@ -65,6 +76,23 @@ func _ready() -> void:
 	if config.load(CONFIG_PATH) == OK:
 		quality = clampi(int(config.get_value("graficos", "calidad", Quality.AUTO)), 0, Quality.LOW) as Quality
 	apply(quality)
+	# Diferido: el nivel termina de montarse en este mismo cuadro.
+	_create_detail_ranges.call_deferred()
+
+
+func _create_detail_ranges() -> void:
+	if world == null:
+		return
+	_detail = DetailRanges.new()
+	_detail.name = "DetailRanges"
+	add_child(_detail)
+	_detail.collect(world)
+	_apply_detail()
+
+
+func _apply_detail() -> void:
+	if _detail != null:
+		_detail.apply(DETAIL_SCALES[quality].x, DETAIL_SCALES[quality].y)
 
 
 func _process(delta: float) -> void:
@@ -123,6 +151,7 @@ func apply(new_quality: Quality) -> void:
 			_set_render(_get_fixed_scale(), RenderingServer.SHADOW_QUALITY_SOFT_LOW)
 		Quality.LOW:
 			_set_render(_get_fixed_scale(), RenderingServer.SHADOW_QUALITY_SOFT_LOW)
+	_apply_detail()
 	var config: ConfigFile = ConfigFile.new()
 	config.set_value("graficos", "calidad", int(quality))
 	config.save(CONFIG_PATH)
