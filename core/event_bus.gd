@@ -120,6 +120,10 @@ signal traffic_driver_ejected(exit_position: Vector3, danger_position: Vector3)
 @warning_ignore("unused_signal")
 signal weapon_fired(shooter: Node3D, weapon_id: StringName, origin: Vector3, direction: Vector3)
 
+## Una bala (del jugador o de la policía) dio en `collider`. Solo para efectos visuales.
+@warning_ignore("unused_signal")
+signal bullet_hit(collider: Node3D, position: Vector3, normal: Vector3)
+
 ## El jugador equipó otra arma. weapon_slot es WeaponSystem.WeaponId (UNARMED =
 ## puño, con munición 0 / 0).
 @warning_ignore("unused_signal")

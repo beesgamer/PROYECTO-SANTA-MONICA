@@ -21,6 +21,10 @@ Calles y edificios: OpenStreetMap y Overture Maps (ODbL), que sí hay que citar 
 
 **Arte propio (sin terceros):** sedán, compacto, taxi, camioneta y pickup (`tools/build_sedan.py`, `tools/build_vehiculos.py`), sin marcas reales; detalles del asfalto (`tools/detalle_calles/atlas.py`) y bolardos.
 
+## Partículas (Unity Labs Paris, CC0)
+
+Secuencias simuladas en Houdini, publicadas con licencia CC0 en <https://unity.com/blog/engine-platform/free-vfx-image-sequences-flipbooks>: `Explosion02HD` (bola de fuego), `Explosion01-light-nofire` (bocanadas de humo y polvo), `WispySmoke01` (humo) y `Flame02` (llamas). El fogonazo, el agujero de bala y la quemadura son propios (`tools/generar_particulas.py`).
+
 ## Sonidos (Freesound, todos CC0)
 
 Recortados y nivelados con `tools/preparar_sonidos.py` (los motores, con `tools/preparar_motores.py`) a partir de las versiones de escucha en alta calidad. Página de cada uno: `freesound.org/s/<número>`.

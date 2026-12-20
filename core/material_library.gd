@@ -14,13 +14,9 @@ const PAINT: ShaderMaterial = preload("res://assets/materials/pintura_auto.tres"
 static var _paints: Dictionary[Array, ShaderMaterial] = {}
 static var _flashes: Dictionary[Color, StandardMaterial3D] = {}
 static var _brake_light: StandardMaterial3D
-static var _dust_mesh: QuadMesh
 static var _headlight_on: StandardMaterial3D
 static var _tail_light: StandardMaterial3D
-static var _spark_mesh: BoxMesh
 static var _charred: StandardMaterial3D
-static var _fade_ramp: Gradient
-static var _growth: Curve
 
 
 ## Pintura de carrocería (pintura_auto.gdshader: juntas, barniz y polvo) compartida por
@@ -60,46 +56,6 @@ static func get_flash(color: Color) -> StandardMaterial3D:
 	return _flashes[color]
 
 
-## Bocanada irregular: degradado radial roto con ruido (un círculo limpio se veía como una bola blanca).
-static func _make_puff_texture() -> ImageTexture:
-	const SIZE: int = 64
-	var noise: FastNoiseLite = FastNoiseLite.new()
-	noise.seed = 7
-	noise.frequency = 0.05
-	noise.fractal_octaves = 4
-	var image: Image = Image.create(SIZE, SIZE, true, Image.FORMAT_RGBA8)
-	for y: int in SIZE:
-		for x: int in SIZE:
-			var radius: float = Vector2(x + 0.5 - SIZE * 0.5, y + 0.5 - SIZE * 0.5).length() / (SIZE * 0.5)
-			var body: float = 1.0 - smoothstep(0.15, 0.95, radius)
-			var alpha: float = clampf(body * (0.75 + 1.3 * noise.get_noise_2d(x, y)), 0.0, 1.0) * (1.0 - smoothstep(0.8, 1.0, radius))
-			image.set_pixel(x, y, Color(1.0, 1.0, 1.0, alpha * 0.6))
-	image.generate_mipmaps()
-	return ImageTexture.create_from_image(image)
-
-
-## Malla de una nube de polvo o humo (quad con bocanada irregular) compartida por los coches.
-static func get_dust_mesh() -> QuadMesh:
-	if _dust_mesh == null:
-		var material: StandardMaterial3D = StandardMaterial3D.new()
-		material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-		material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-		material.billboard_mode = BaseMaterial3D.BILLBOARD_PARTICLES
-		material.billboard_keep_scale = true
-		material.vertex_color_use_as_albedo = true
-		material.albedo_texture = _make_puff_texture()
-		# Suave contra el suelo y la carrocería, y sin tapar la cámara cuando el coche avanza.
-		material.proximity_fade_enabled = true
-		material.proximity_fade_distance = 0.5
-		material.distance_fade_mode = BaseMaterial3D.DISTANCE_FADE_PIXEL_ALPHA
-		material.distance_fade_min_distance = 2.0
-		material.distance_fade_max_distance = 6.0
-		_dust_mesh = QuadMesh.new()
-		_dust_mesh.size = Vector2(0.8, 0.8)
-		_dust_mesh.material = material
-	return _dust_mesh
-
-
 ## Lente de faro encendida, compartida por todos los vehículos.
 static func get_headlight_on() -> StandardMaterial3D:
 	if _headlight_on == null:
@@ -129,30 +85,3 @@ static func get_charred() -> StandardMaterial3D:
 		_charred.albedo_color = Color(0.035, 0.033, 0.032)
 		_charred.roughness = 1.0
 	return _charred
-
-
-## Degradado de opaco a transparente para partículas (humo, fuego).
-static func get_fade_ramp() -> Gradient:
-	if _fade_ramp == null:
-		_fade_ramp = Gradient.new()
-		_fade_ramp.set_color(0, Color(1.0, 1.0, 1.0, 1.0))
-		_fade_ramp.set_color(1, Color(1.0, 1.0, 1.0, 0.0))
-	return _fade_ramp
-
-
-## Crecimiento de las bocanadas de humo y polvo: nacen pequeñas y se abren.
-static func get_growth_curve() -> Curve:
-	if _growth == null:
-		_growth = Curve.new()
-		_growth.add_point(Vector2(0.0, 0.35))
-		_growth.add_point(Vector2(1.0, 1.0))
-	return _growth
-
-
-## Chispa de choque (cubo diminuto sin sombreado) compartida por los coches.
-static func get_spark_mesh() -> BoxMesh:
-	if _spark_mesh == null:
-		_spark_mesh = BoxMesh.new()
-		_spark_mesh.size = Vector3(0.05, 0.05, 0.05)
-		_spark_mesh.material = get_flash(Color(1.0, 0.75, 0.3))
-	return _spark_mesh

@@ -20,7 +20,7 @@ extends Node
 ## ExplosionPool al recibir EventBus.vehicle_exploded.
 ##
 ## Nodo creado por código dentro del arte del vehículo (no crear a mano):
-##   DamageParticles (CPUParticles3D): humo o fuego según el estado.
+##   DamageSmoke y Flames (CPUParticles3D): humo y llamas según el estado.
 
 signal critical_reached(is_player_fault: bool)
 signal wrecked()
@@ -30,7 +30,12 @@ enum State { OK, CRITICAL, WRECKED }
 ## Grupo con todos los vehículos del nivel (lo usa el minimapa).
 const GROUP: StringName = &"vehicles"
 const PLAYER_GROUP: StringName = &"player"
-const PARTICLE_COUNT: int = 12
+const SMOKE_COUNT: int = 18
+const FLAME_COUNT: int = 9
+## Las llamas nacen a ras del cofre: la tarjeta mide de 1 a 2 m y se sube la mitad.
+const FLAME_LIFT: float = 0.45
+## Segundos que sigue ardiendo el chasis después de explotar; luego solo humea.
+const BURN_TIME: float = 40.0
 const RUN_OVER_DAMAGE_PER_MPS: float = 0.12
 const RUN_OVER_MIN_HEALTH: float = 20.0
 const BLINK_INTERVAL_START: float = 0.25
@@ -41,9 +46,10 @@ const BLAST_TARGET_HEIGHT: float = 0.8
 ## Velocidad (m/s) que da la explosión a un RigidBody3D pegado a ella.
 const BLAST_PUSH_SPEED: float = 7.0
 
-const LIGHT_SMOKE_COLOR: Color = Color(0.6, 0.6, 0.6, 0.35)
-const FIRE_COLOR: Color = Color(1.0, 0.5, 0.12, 0.9)
-const HEAVY_SMOKE_COLOR: Color = Color(0.06, 0.06, 0.06, 0.95)
+const STEAM_COLOR: Color = Color(0.85, 0.85, 0.87, 0.3)
+const OIL_SMOKE_COLOR: Color = Color(0.2, 0.195, 0.19, 0.65)
+const BURNING_SMOKE_COLOR: Color = Color(0.05, 0.048, 0.045, 0.9)
+const EMBER_SMOKE_COLOR: Color = Color(0.22, 0.215, 0.21, 0.4)
 
 @export var max_health: float = 100.0
 @export var smoke_threshold: float = 50.0
@@ -71,7 +77,9 @@ var health: float = 100.0
 var _state: State = State.OK
 var _vehicle: CollisionObject3D
 var _art: VehicleArt
-var _particles: CPUParticles3D
+var _smoke: CPUParticles3D
+var _flames: CPUParticles3D
+var _burn_timer: float = 0.0
 var _critical_timer: float = 0.0
 var _blink_timer: float = 0.0
 var _is_blink_on: bool = false
@@ -99,6 +107,13 @@ func setup(vehicle: CollisionObject3D, art: VehicleArt) -> void:
 
 
 func _physics_process(delta: float) -> void:
+	if _state == State.WRECKED:
+		_burn_timer -= delta
+		if _burn_timer <= 0.0:
+			set_physics_process(false)
+			_set_flames(0.0)
+			_set_smoke(EMBER_SMOKE_COLOR, 0.9, 1.3)
+		return
 	_critical_timer -= delta
 	if _critical_timer <= 0.0:
 		_explode()
@@ -170,17 +185,19 @@ func _enter_critical(is_player_fault: bool) -> void:
 	_critical_timer = critical_time
 	_blink_timer = 0.0
 	_is_blink_on = false
-	_set_particles(FIRE_COLOR, 2.2, 1.4)
+	_set_smoke(BURNING_SMOKE_COLOR, 1.8, 1.7)
+	_set_flames(1.5)
 	set_physics_process(true)
 	critical_reached.emit(is_player_fault)
 
 
 func _explode() -> void:
-	set_physics_process(false)
 	_state = State.WRECKED
+	_burn_timer = BURN_TIME  # _physics_process() apaga las llamas.
 	_art.set_alert(false)
 	_art.set_wrecked(true)
-	_set_particles(HEAVY_SMOKE_COLOR, 1.6, 2.0)
+	_set_smoke(BURNING_SMOKE_COLOR, 1.7, 2.6)
+	_set_flames(2.1)
 
 	var sedan: SedanBase = _vehicle as SedanBase
 	var had_player: bool = sedan != null and sedan.is_driven()
@@ -249,42 +266,61 @@ func _is_shielded(center: Vector3, body: CollisionObject3D) -> bool:
 # --- Humo y fuego ----------------------------------------------------------------
 
 func _update_smoke() -> void:
+	_set_flames(0.0)
+	_flames.visible = false
 	if health < smoke_threshold:
-		_set_particles(LIGHT_SMOKE_COLOR, 1.0, 1.0)
+		# Vapor claro al principio; más denso y oscuro según empeora.
+		var damage: float = 1.0 - health / smoke_threshold
+		_set_smoke(STEAM_COLOR.lerp(OIL_SMOKE_COLOR, damage), 1.0, lerpf(0.9, 1.5, damage))
 	else:
-		_particles.emitting = false
-		_particles.visible = false
+		_smoke.emitting = false
+		_smoke.visible = false
 
 
-func _set_particles(color: Color, speed: float, size: float) -> void:
-	_particles.scale_amount_min = 0.7 * size
-	_particles.scale_amount_max = 1.4 * size
-	_particles.color = color
-	_particles.initial_velocity_min = speed * 0.7
-	_particles.initial_velocity_max = speed * 1.3
-	_particles.visible = true
-	_particles.emitting = true
+func _set_smoke(color: Color, speed: float, size: float) -> void:
+	_smoke.scale_amount_min = 0.8 * size
+	_smoke.scale_amount_max = 1.5 * size
+	_smoke.color = color
+	_smoke.initial_velocity_min = speed * 0.7
+	_smoke.initial_velocity_max = speed * 1.3
+	_smoke.visible = true
+	_smoke.emitting = true
+
+
+## Llamas de `size` metros sobre el cofre (0 = apagadas).
+func _set_flames(size: float) -> void:
+	_flames.emitting = size > 0.0
+	if size > 0.0:
+		_flames.visible = true
+		_flames.scale_amount_min = size * 0.7
+		_flames.scale_amount_max = size * 1.2
 
 
 func _build_particles() -> void:
-	_particles = CPUParticles3D.new()
-	_particles.name = "DamageParticles"
-	_particles.emitting = false
-	_particles.visible = false
-	_particles.amount = PARTICLE_COUNT
-	_particles.lifetime = 1.1
-	_particles.local_coords = false
-	_particles.mesh = MaterialLibrary.get_dust_mesh()
-	# Cada bocanada con su giro y creciendo al subir.
-	_particles.angle_min = -180.0
-	_particles.angle_max = 180.0
-	_particles.scale_amount_curve = MaterialLibrary.get_growth_curve()
-	_particles.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-	_particles.visibility_range_end = 80.0
-	_particles.emission_shape = CPUParticles3D.EMISSION_SHAPE_BOX
-	_particles.emission_box_extents = Vector3(0.5, 0.05, 0.35)
-	_particles.direction = Vector3.UP
-	_particles.spread = 18.0
-	_particles.gravity = Vector3(0.0, 0.8, 0.0)
-	_particles.color_ramp = MaterialLibrary.get_fade_ramp()
-	_art.attach(_particles, _vehicle.global_transform * hood_offset)
+	var hood: Vector3 = _vehicle.global_transform * hood_offset
+	_smoke = ParticleLibrary.create_smoke("DamageSmoke", ParticleLibrary.SMOKE, SMOKE_COUNT, 2.6, false)
+	_smoke.visible = false
+	_smoke.visibility_range_end = 140.0
+	_smoke.emission_shape = CPUParticles3D.EMISSION_SHAPE_BOX
+	_smoke.emission_box_extents = Vector3(0.45, 0.05, 0.3)
+	_smoke.direction = Vector3.UP
+	_smoke.spread = 12.0
+	_smoke.gravity = Vector3(0.25, 0.55, 0.1)
+	_art.attach(_smoke, hood)
+
+	_flames = ParticleLibrary.create("Flames", ParticleLibrary.get_card(ParticleLibrary.FLAME), FLAME_COUNT, 0.9, false)
+	_flames.visible = false
+	_flames.visibility_range_end = 140.0
+	_flames.local_coords = true
+	_flames.anim_offset_max = 1.0
+	_flames.angle_min = -10.0
+	_flames.angle_max = 10.0
+	_flames.emission_shape = CPUParticles3D.EMISSION_SHAPE_BOX
+	_flames.emission_box_extents = Vector3(0.5, 0.05, 0.4)
+	_flames.direction = Vector3.UP
+	_flames.spread = 8.0
+	_flames.gravity = Vector3.ZERO
+	_flames.initial_velocity_min = 0.2
+	_flames.initial_velocity_max = 0.7
+	_flames.color_ramp = ParticleLibrary.get_fade()
+	_art.attach(_flames, hood + Vector3.UP * FLAME_LIFT)

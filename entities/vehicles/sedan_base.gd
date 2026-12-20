@@ -26,7 +26,7 @@ extends VehicleBody3D
 ##
 ## Choques: solo cuentan los contactos reales (body_entered) con una velocidad de
 ## impacto, medida contra la superficie golpeada, mayor que crash_min_impact_speed:
-## sacuden la cámara (shake()), sueltan chispas y emiten EventBus.vehicle_crashed.
+## sacuden la cámara (shake()), y emiten EventBus.vehicle_crashed (ImpactEffects pone las chispas).
 ## Frenar, rozar o rodar por el suelo no cuenta. Si el otro cuerpo tiene
 ## receive_impact() (tráfico), recibe parte de la velocidad.
 ##
@@ -51,7 +51,6 @@ extends VehicleBody3D
 ##   ├── DoorZone (Area3D) → CollisionShape3D (SphereShape3D)
 ##   ├── ExitPoint (Marker3D)
 ##   ├── PedestrianSensor (Area3D) → CollisionShape3D   ← creado en _ready(), no crear a mano
-##   ├── CrashSparks (CPUParticles3D)                    ← creado en _ready(), no crear a mano
 ##   └── DustParticles (CPUParticles3D)                 ← creado en _ready(), no crear a mano
 
 const PLAYER_GROUP: StringName = &"player"
@@ -63,7 +62,7 @@ const INPUT_EPSILON: float = 0.01
 ## Caja del sensor de atropellos: algo mayor que la carrocería.
 const PEDESTRIAN_SENSOR_SIZE: Vector3 = Vector3(2.2, 1.4, 4.7)
 const PEDESTRIAN_SENSOR_HEIGHT: float = 0.85
-const DUST_PARTICLE_COUNT: int = 14
+const DUST_PARTICLE_COUNT: int = 22
 ## Parte de la velocidad de impacto que el coche conserva al embestir tráfico.
 ## Sacudida (m) por cada m/s al atropellar.
 const RUN_OVER_SHAKE_PER_MPS: float = 0.003
@@ -81,8 +80,7 @@ const PARK_SLEEP_DELAY: float = 0.4
 ## Salto (m/s) y vuelco (rad/s) del chasis al explotar.
 const WRECK_JUMP_SPEED: float = 4.5
 const WRECK_ROLL_SPEED: float = 0.9
-const SPARK_COUNT: int = 12
-const DUST_COLOR: Color = Color(0.72, 0.66, 0.56, 0.4)
+const DUST_COLOR: Color = Color(0.82, 0.8, 0.77, 0.5)
 
 ## Aspecto y medidas; null = sedán. Se asigna antes de entrar al árbol. Trae su propio manejo.
 @export var model: VehicleModel
@@ -184,7 +182,6 @@ var _previous_velocity: Vector3 = Vector3.ZERO
 var _previous_forward_speed: float = 0.0
 var _art: VehicleArt
 var _wheels: Array[VehicleWheel3D] = []
-var _sparks: CPUParticles3D
 var _reverse_timer: float = 0.0
 var _parked_time: float = 0.0
 var _camera_shake: CameraShake
@@ -235,7 +232,6 @@ func _ready() -> void:
 	_camera_shake = CameraShake.new(_camera)
 	_build_pedestrian_sensor()
 	_build_dust()
-	_build_sparks()
 	_door_zone.body_entered.connect(_on_door_zone_body_entered)
 	_door_zone.body_exited.connect(_on_door_zone_body_exited)
 	EventBus.player_entered_vehicle.connect(_on_player_entered_vehicle)
@@ -524,55 +520,22 @@ func _build_pedestrian_sensor() -> void:
 
 
 func _build_dust() -> void:
-	_dust = CPUParticles3D.new()
-	_dust.name = "DustParticles"
-	_dust.emitting = false
-	_dust.amount = DUST_PARTICLE_COUNT
-	_dust.lifetime = 0.7
-	_dust.local_coords = false  # La nube se queda en la calle cuando el coche avanza.
-	_dust.mesh = MaterialLibrary.get_dust_mesh()
-	# Cada bocanada con su giro y creciendo al subir.
-	_dust.angle_min = -180.0
-	_dust.angle_max = 180.0
-	_dust.scale_amount_curve = MaterialLibrary.get_growth_curve()
-	_dust.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-	_dust.visibility_range_end = 60.0
+	_dust = ParticleLibrary.create_smoke("DustParticles", ParticleLibrary.DUST, DUST_PARTICLE_COUNT, 1.6, false)
+	_dust.visibility_range_end = 70.0
 	_dust.position = Vector3(0.0, 0.2, _wheel_rl.position.z)
 	_dust.emission_shape = CPUParticles3D.EMISSION_SHAPE_BOX
 	_dust.emission_box_extents = Vector3(absf(_wheel_rl.position.x), 0.05, 0.2)
 	_dust.direction = Vector3.UP
-	_dust.spread = 50.0
-	_dust.gravity = Vector3(0.0, 0.4, 0.0)
+	_dust.spread = 60.0
+	_dust.gravity = Vector3(0.15, 0.35, 0.1)
 	_dust.initial_velocity_min = 0.4
-	_dust.initial_velocity_max = 1.2
-	_dust.scale_amount_min = 0.7
-	_dust.scale_amount_max = 1.5
+	_dust.initial_velocity_max = 1.4
+	_dust.damping_min = 0.5
+	_dust.damping_max = 1.0
+	_dust.scale_amount_min = 1.4
+	_dust.scale_amount_max = 2.6
 	_dust.color = DUST_COLOR
-	var fade: Gradient = Gradient.new()
-	fade.set_color(0, Color(1.0, 1.0, 1.0, 1.0))
-	fade.set_color(1, Color(1.0, 1.0, 1.0, 0.0))
-	_dust.color_ramp = fade
 	add_child(_dust)
-
-
-func _build_sparks() -> void:
-	_sparks = CPUParticles3D.new()
-	_sparks.name = "CrashSparks"
-	_sparks.top_level = true
-	_sparks.emitting = false
-	_sparks.one_shot = true
-	_sparks.explosiveness = 1.0
-	_sparks.amount = SPARK_COUNT
-	_sparks.lifetime = 0.35
-	_sparks.local_coords = false
-	_sparks.mesh = MaterialLibrary.get_spark_mesh()
-	_sparks.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-	_sparks.direction = Vector3.UP
-	_sparks.spread = 80.0
-	_sparks.gravity = Vector3(0.0, -12.0, 0.0)
-	_sparks.initial_velocity_min = 2.0
-	_sparks.initial_velocity_max = 6.0
-	add_child(_sparks)
 
 
 func _set_driven(is_driven: bool) -> void:
@@ -662,8 +625,6 @@ func _on_body_entered(body: Node) -> void:
 	if other_health != null:
 		other_health.apply_crash(impact_speed, true)
 	shake(minf(impact_speed * crash_shake_per_mps, crash_shake_max), crash_shake_duration)
-	_sparks.global_position = point
-	_sparks.restart()
 	EventBus.vehicle_crashed.emit(self, point, impact_speed)
 
 

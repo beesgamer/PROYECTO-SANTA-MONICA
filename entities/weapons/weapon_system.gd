@@ -13,7 +13,7 @@ extends Node3D
 ## take_damage_from(daño, posición_del_tirador) o, si no lo tiene,
 ## take_damage(daño); los RigidBody3D reciben además un impulso.
 ##
-## Efectos: pool FIJO de POOL_SIZE trazadoras + impactos creados en _ready() y
+## Efectos: pool FIJO de POOL_SIZE trazadoras creadas en _ready() y
 ## reutilizados en ronda (cero instantiate()/queue_free() por bala). Solo procesa
 ## mientras haya efectos visibles.
 ##
@@ -32,16 +32,17 @@ extends Node3D
 ##   gun_mesh → MeshInstance3D del arma en la mano (se oculta desarmado)
 ##
 ## Nodos creados en tiempo de ejecución (no crear a mano): HitRay (RayCast3D),
-## MuzzleFlash y POOL_SIZE pares Tracer/Impact (MeshInstance3D, top_level).
+## y POOL_SIZE Tracer (MeshInstance3D, top_level). El fogonazo y los impactos los pone
+## ImpactEffects al oír weapon_fired y bullet_hit.
 
 signal recoil_kicked(pitch_radians: float, yaw_radians: float)
 
 enum WeaponId { UNARMED, PISTOL, SMG }
 
 const POOL_SIZE: int = 20
-const TRACER_LIFETIME: float = 0.05
-const IMPACT_LIFETIME: float = 0.3
-const MUZZLE_FLASH_LIFETIME: float = 0.04
+const TRACER_LIFETIME: float = 0.04
+const TRACER_WIDTH: float = 0.011
+const TRACER_COLOR: Color = Color(1.0, 0.85, 0.55, 0.38)
 ## Segundos que el jugador sigue en postura de apuntado tras el último disparo.
 const AIM_HOLD_TIME: float = 1.2
 ## Segundos que el jugador mira hacia la cámara tras lanzar un golpe.
@@ -53,7 +54,6 @@ const MELEE_MAX_TARGETS: int = 4
 ## Segundos mínimos entre dos crime_committed (evita inundar el bus con ráfagas).
 const CRIME_COOLDOWN: float = 1.0
 const CRIME_SEVERITY_GUNFIRE: int = 1
-const IMPACT_NORMAL_OFFSET: float = 0.02
 
 ## Munición inicial en reserva de cada arma de fuego.
 @export var pistol_starting_reserve: int = 60
@@ -81,12 +81,8 @@ var _melee_face_timer: float = 0.0
 var _crime_timer: float = 0.0
 
 var _ray: RayCast3D
-var _muzzle_flash: MeshInstance3D
-var _muzzle_flash_timer: float = 0.0
 var _tracers: Array[MeshInstance3D] = []
-var _impacts: Array[MeshInstance3D] = []
 var _tracer_timers: PackedFloat32Array = PackedFloat32Array()
-var _impact_timers: PackedFloat32Array = PackedFloat32Array()
 var _next_fx: int = 0
 var _active_fx: int = 0
 var _rng: RandomNumberGenerator = RandomNumberGenerator.new()
@@ -157,28 +153,13 @@ func _physics_process(delta: float) -> void:
 
 
 func _process(delta: float) -> void:
-	# Solo corre mientras hay efectos visibles (ver _show_tracer / _show_impact).
-	if _muzzle_flash_timer > 0.0:
-		_muzzle_flash_timer -= delta
-		if _muzzle_flash_timer <= 0.0:
-			_muzzle_flash.visible = false
-			_active_fx -= 1
-
+	# Solo corre mientras hay trazadoras visibles.
 	for index: int in POOL_SIZE:
 		if _tracer_timers[index] > 0.0:
 			_tracer_timers[index] -= delta
 			if _tracer_timers[index] <= 0.0:
 				_tracers[index].visible = false
 				_active_fx -= 1
-		if _impact_timers[index] > 0.0:
-			_impact_timers[index] -= delta
-			var impact: MeshInstance3D = _impacts[index]
-			if _impact_timers[index] <= 0.0:
-				impact.visible = false
-				_active_fx -= 1
-			else:
-				var life: float = _impact_timers[index] / IMPACT_LIFETIME
-				impact.scale = Vector3.ONE * lerpf(0.2, 1.0, life)
 
 	if _active_fx <= 0:
 		_active_fx = 0
@@ -287,17 +268,14 @@ func _fire(weapon: WeaponData) -> void:
 	_ray.target_position = aim_direction * weapon.max_range
 	_ray.force_raycast_update()
 
-	var fx_slot: int = _next_slot()  # Trazadora e impacto de este disparo comparten slot.
 	var end_point: Vector3 = ray_origin + aim_direction * weapon.max_range
 	if _ray.is_colliding():
 		end_point = _ray.get_collision_point()
-		var hit_normal: Vector3 = _ray.get_collision_normal()
-		_show_impact(fx_slot, end_point + hit_normal * IMPACT_NORMAL_OFFSET)
+		EventBus.bullet_hit.emit(_ray.get_collider() as Node3D, end_point, _ray.get_collision_normal())
 		_apply_hit(_ray.get_collider(), end_point, aim_direction, weapon)
 
 	var muzzle_position: Vector3 = muzzle.global_position
-	_show_tracer(fx_slot, muzzle_position, end_point)
-	_show_muzzle_flash(muzzle_position, aim_direction)
+	_show_tracer(_next_slot(), muzzle_position, end_point)
 
 	_spread_degrees = minf(_spread_degrees + weapon.spread_per_shot, weapon.max_spread_degrees)
 	recoil_kicked.emit(
@@ -369,7 +347,6 @@ func _punch(weapon: WeaponData) -> void:
 			# Entre el centro del golpe y el objetivo, a la altura del puño.
 			var target_point: Vector3 = Vector3(target.global_position.x, center.y, target.global_position.z)
 			hit_point = target_point.lerp(center, 0.5)
-		_show_impact(_next_slot(), hit_point)
 		_apply_hit(collider, hit_point, forward, weapon)
 
 
@@ -456,42 +433,14 @@ func _build_melee_query() -> void:
 
 
 func _build_effect_pool() -> void:
-	var tracer_material: StandardMaterial3D = _create_unshaded_material(Color(1.0, 0.85, 0.45, 0.85))
 	var tracer_mesh: BoxMesh = BoxMesh.new()
-	tracer_mesh.size = Vector3(0.025, 0.025, 1.0)
-	tracer_mesh.material = tracer_material
-
-	var impact_mesh: SphereMesh = SphereMesh.new()
-	impact_mesh.radius = 0.07
-	impact_mesh.height = 0.14
-	impact_mesh.radial_segments = 6
-	impact_mesh.rings = 3
-	impact_mesh.material = _create_unshaded_material(Color(1.0, 0.65, 0.25, 1.0))
-
-	var flash_mesh: SphereMesh = SphereMesh.new()
-	flash_mesh.radius = 0.09
-	flash_mesh.height = 0.18
-	flash_mesh.radial_segments = 6
-	flash_mesh.rings = 3
-	flash_mesh.material = _create_unshaded_material(Color(1.0, 0.9, 0.5, 0.9))
+	tracer_mesh.size = Vector3(TRACER_WIDTH, TRACER_WIDTH, 1.0)
+	tracer_mesh.material = MaterialLibrary.get_flash(TRACER_COLOR)
 
 	_tracer_timers.resize(POOL_SIZE)
-	_impact_timers.resize(POOL_SIZE)
 	for index: int in POOL_SIZE:
 		_tracers.append(_create_effect_mesh("Tracer%02d" % index, tracer_mesh))
-		_impacts.append(_create_effect_mesh("Impact%02d" % index, impact_mesh))
 		_tracer_timers[index] = 0.0
-		_impact_timers[index] = 0.0
-	_muzzle_flash = _create_effect_mesh("MuzzleFlash", flash_mesh)
-
-
-func _create_unshaded_material(color: Color) -> StandardMaterial3D:
-	var material: StandardMaterial3D = StandardMaterial3D.new()
-	material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	material.albedo_color = color
-	if color.a < 1.0:
-		material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	return material
 
 
 func _create_effect_mesh(node_name: String, mesh: Mesh) -> MeshInstance3D:
@@ -527,26 +476,6 @@ func _show_tracer(slot: int, from: Vector3, to: Vector3) -> void:
 		_active_fx += 1
 	_tracer_timers[slot] = TRACER_LIFETIME
 	tracer.visible = true
-	set_process(true)
-
-
-func _show_impact(slot: int, position_on_surface: Vector3) -> void:
-	var impact: MeshInstance3D = _impacts[slot]
-	impact.global_position = position_on_surface
-	impact.scale = Vector3.ONE
-	if _impact_timers[slot] <= 0.0:
-		_active_fx += 1
-	_impact_timers[slot] = IMPACT_LIFETIME
-	impact.visible = true
-	set_process(true)
-
-
-func _show_muzzle_flash(position_at_muzzle: Vector3, direction: Vector3) -> void:
-	_muzzle_flash.global_position = position_at_muzzle + direction * 0.05
-	if _muzzle_flash_timer <= 0.0:
-		_active_fx += 1
-	_muzzle_flash.visible = true
-	_muzzle_flash_timer = MUZZLE_FLASH_LIFETIME
 	set_process(true)
 
 

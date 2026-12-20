@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/materials/particles/volumen.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://assets/textures/particles/humo_8x8.png" id="2_tex"]
+
+[resource]
+resource_name = "humo"
+shader = ExtResource("1_shader")
+shader_parameter/secuencia = ExtResource("2_tex")
+shader_parameter/cuadros = Vector2(8, 8)
+shader_parameter/claridad = 3.0
+shader_parameter/vueltas = 0.6
+shader_parameter/en_bucle = true
+shader_parameter/contacto = 0.5
+shader_parameter/densidad = 1.9

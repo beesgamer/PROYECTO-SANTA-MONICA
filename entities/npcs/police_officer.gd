@@ -58,7 +58,9 @@ enum State { IN_VEHICLE, COMBAT_FOOT, DEAD, KNOCKED }
 const HOSTILE_GROUP: StringName = &"hostiles"
 const CHEST_HEIGHT: float = 1.3
 const TARGET_CHEST_HEIGHT: float = 1.0
-const TRACER_TIME: float = 0.06
+const TRACER_TIME: float = 0.04
+## La malla de la escena es ancha: se adelgaza para que no parezca un láser.
+const TRACER_THINNESS: float = 0.45
 const BURST_GAP: float = 0.12
 ## Altura (m) del golpe en el cuerpo físico: defensa de un coche o pecho.
 const BUMPER_HEIGHT: float = 0.5
@@ -546,6 +548,7 @@ func _fire_bullet(distance: float) -> void:
 	if not hit.is_empty():
 		end_point = hit["position"] as Vector3
 		var collider: Object = hit["collider"]
+		EventBus.bullet_hit.emit(collider as Node3D, end_point, hit["normal"] as Vector3)
 		if collider == _target or collider == _player:
 			_apply_hit(collider, end_point, direction)
 	_show_tracer(origin, end_point)
@@ -570,7 +573,7 @@ func _show_tracer(from: Vector3, to: Vector3) -> void:
 	if length < 0.05:
 		return
 	var basis: Basis = Basis.looking_at(to - from, Vector3.UP if absf((to - from).normalized().y) < 0.99 else Vector3.RIGHT)
-	_tracer.global_transform = Transform3D(basis * Basis.from_scale(Vector3(1.0, 1.0, length)), (from + to) * 0.5)
+	_tracer.global_transform = Transform3D(basis * Basis.from_scale(Vector3(TRACER_THINNESS, TRACER_THINNESS, length)), (from + to) * 0.5)
 	_tracer.visible = true
 	_tracer_timer = TRACER_TIME
 
