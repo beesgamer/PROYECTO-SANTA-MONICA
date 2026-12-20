@@ -47,6 +47,7 @@ const LAMP_BULB_ENERGY: float = 5.0
 const ANIMATED_MATERIALS: Array[ShaderMaterial] = [
 	preload("res://assets/materials/world/agua_lerma.tres"),
 	preload("res://assets/materials/world/agua_fuente.tres"),
+	preload("res://assets/materials/world/chorro_agua.tres"),
 	preload("res://assets/materials/vegetation/copa_hojas.tres"),
 	preload("res://assets/materials/vegetation/copa_masa_calles.tres"),
 	preload("res://assets/materials/vegetation/copa_masa_plaza.tres"),

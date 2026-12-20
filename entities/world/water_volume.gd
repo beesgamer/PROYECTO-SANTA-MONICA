@@ -4,11 +4,13 @@ extends Area3D
 ## La crea tools/post_import_follaje.gd en cada .glb con agua (a partir de la superficie de agua
 ## más baja), así que no se coloca a mano.
 ## - Avisa con EventBus.player_water_changed (el jugador frena) a cuerpos del grupo "player".
-## - Salpicaduras: un único GPUParticles3D propio (sin crear nodos después), que se dispara al
+## - Salpicaduras: gotas y rocío propios (sin crear nodos después), que se disparan al
 ##   entrar y, mientras el jugador se mueve dentro, cada cierto tiempo en sus pies.
 
 ## Grupo en el que SoundDirector busca las fuentes.
 const GROUP: StringName = &"water_volumes"
+
+static var _drop: SphereMesh
 
 @export var radius: float = 2.0
 @export var depth: float = 0.6
@@ -16,7 +18,8 @@ const GROUP: StringName = &"water_volumes"
 @export var surface_y: float = 0.5
 
 var _player: Node3D
-var _splash: GPUParticles3D
+var _splash: CPUParticles3D
+var _mist: CPUParticles3D
 var _last_position: Vector3
 var _splash_timer: float = 0.0
 
@@ -72,42 +75,51 @@ func _on_body_exited(body: Node3D) -> void:
 
 func _splash_at(where: Vector3, strength: float) -> void:
 	_splash.global_position = Vector3(where.x, global_position.y + surface_y, where.z)
-	_splash.amount_ratio = strength
+	_splash.initial_velocity_min = 1.0 * strength
+	_splash.initial_velocity_max = 3.4 * strength
+	_mist.initial_velocity_min = 0.3 * strength
+	_mist.initial_velocity_max = 1.3 * strength
+	_mist.scale_amount_min = 0.4 * strength
+	_mist.scale_amount_max = 0.9 * strength
 	_splash.restart()
+	_mist.restart()
 
 
-func _make_splash() -> GPUParticles3D:
-	var particles: GPUParticles3D = GPUParticles3D.new()
-	particles.name = "Splash"
-	particles.top_level = true
-	particles.emitting = false
-	particles.one_shot = true
-	particles.explosiveness = 0.9
-	particles.amount = 24
-	particles.lifetime = 0.7
-	particles.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-	var process: ParticleProcessMaterial = ParticleProcessMaterial.new()
-	process.emission_shape = ParticleProcessMaterial.EMISSION_SHAPE_RING
-	process.emission_ring_axis = Vector3.UP
-	process.emission_ring_radius = 0.25
-	process.emission_ring_inner_radius = 0.1
-	process.emission_ring_height = 0.02
-	process.direction = Vector3.UP
-	process.spread = 35.0
-	process.initial_velocity_min = 1.2
-	process.initial_velocity_max = 2.6
-	process.gravity = Vector3(0.0, -9.8, 0.0)
-	process.scale_min = 0.5
-	process.scale_max = 1.0
-	particles.process_material = process
-	var drop: QuadMesh = QuadMesh.new()
-	drop.size = Vector2(0.05, 0.05)
-	var material: StandardMaterial3D = StandardMaterial3D.new()
-	material.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
-	material.billboard_mode = BaseMaterial3D.BILLBOARD_PARTICLES
-	material.albedo_color = Color(0.85, 0.93, 1.0, 0.55)
-	drop.material = material
-	particles.draw_pass_1 = drop
-	particles.visibility_aabb = AABB(Vector3(-1.5, -0.5, -1.5), Vector3(3.0, 2.0, 3.0))
-	return particles
+## Corona de gotas alargadas más una nube fina de rocío.
+func _make_splash() -> CPUParticles3D:
+	var drops: CPUParticles3D = ParticleLibrary.create("Splash", _get_drop(), 60, 0.75, true)
+	drops.top_level = true
+	drops.explosiveness = 0.9
+	drops.particle_flag_align_y = true
+	drops.emission_shape = CPUParticles3D.EMISSION_SHAPE_RING
+	drops.emission_ring_axis = Vector3.UP
+	drops.emission_ring_radius = 0.25
+	drops.emission_ring_inner_radius = 0.1
+	drops.emission_ring_height = 0.02
+	drops.direction = Vector3.UP
+	drops.spread = 38.0
+	drops.gravity = Vector3(0.0, -9.8, 0.0)
+	drops.scale_amount_min = 0.4
+	drops.scale_amount_max = 1.2
+
+	_mist = ParticleLibrary.create_smoke("Mist", ParticleLibrary.DUST, 4, 0.7, true)
+	_mist.spread = 40.0
+	_mist.gravity = Vector3(0.0, -1.5, 0.0)
+	_mist.color = Color(0.9, 0.96, 1.0, 0.1)
+	drops.add_child(_mist)
+	return drops
+
+
+static func _get_drop() -> SphereMesh:
+	if _drop == null:
+		var material: StandardMaterial3D = StandardMaterial3D.new()
+		material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		material.albedo_color = Color(0.82, 0.9, 0.95, 0.55)
+		material.roughness = 0.1
+		_drop = SphereMesh.new()
+		_drop.radius = 0.006
+		_drop.height = 0.05
+		_drop.radial_segments = 6
+		_drop.rings = 3
+		_drop.material = material
+	return _drop

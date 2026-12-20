@@ -660,11 +660,7 @@ def fuente():
         P.torno(m, [(r * 0.87, 0.34), (0, 0.34)], 16, "agua", (1.1, 1.2, 1.3), c=(0, y, 0), min_n=8)
         P.torno(m, [(0.22, 0.3), (0.16, 0.46), (0.2, 0.56), (0.14, 0.72)], 8, "cantera", c, c=(0, y, 0))
     P.torno(m, [(0.1, 0), (0.24, 0.1), (0.27, 0.26), (0.2, 0.4), (0.1, 0.46), (0.12, 0.52), (0.0, 0.6)], 10, "cantera", c, c=(0, 2.7, 0))
-    if not lejos():
-        for k in range(10):  # hilos de agua del plato alto y del bajo
-            a = 2 * math.pi * k / 10
-            for y, r, y2 in ((2.36, 0.62, 1.65), (1.64, 1.15, 0.52)):
-                P.tubo(m, [(r * 0.98 * math.cos(a), y, r * 0.98 * math.sin(a)), (r * 1.1 * math.cos(a), y - 0.12, r * 1.1 * math.sin(a)), (r * 1.14 * math.cos(a), y2, r * 1.14 * math.sin(a))], [0.005, 0.007, 0.011], 3, "liso", (0.78, 0.88, 0.95))
+    # El agua que cae de los platos es FountainJets (entities/world/fountain_jets.gd), no malla.
     return m
 
 

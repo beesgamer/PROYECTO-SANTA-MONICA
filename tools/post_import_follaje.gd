@@ -6,6 +6,11 @@ extends EditorScenePostImport
 
 const Follaje = preload("res://tools/follaje.gd")
 const WATER_VOLUME: Script = preload("res://entities/world/water_volume.gd")
+const FOUNTAIN_JETS: Script = preload("res://entities/world/fountain_jets.gd")
+## Diseño de los chorros (FountainJets.Design) de cada fuente, por el nombre de su malla principal.
+const JET_DESIGNS: Dictionary[String, int] = {
+	"KioscoFuente": 0, "FuenteGarza": 1, "FuenteBicentenario": 2, "Fuente": 3,
+}
 
 
 func _post_import(scene: Node) -> Object:
@@ -67,4 +72,12 @@ func _add_water_volume(scene: Node, mesh_instance: MeshInstance3D, mesh: ArrayMe
 		volume.transform = mesh_instance.transform * Transform3D(Basis.IDENTITY, center)
 		mesh_instance.get_parent().add_child(volume)
 		volume.owner = scene
+		if JET_DESIGNS.has(String(mesh_instance.name)):
+			var jets: MultiMeshInstance3D = MultiMeshInstance3D.new()
+			jets.name = "Chorros"
+			jets.set_script(FOUNTAIN_JETS)
+			jets.set("design", JET_DESIGNS[String(mesh_instance.name)])
+			jets.transform = mesh_instance.transform
+			mesh_instance.get_parent().add_child(jets)
+			jets.owner = scene
 		return
