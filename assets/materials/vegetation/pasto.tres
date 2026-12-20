@@ -1,20 +1,9 @@
 [gd_resource type="ShaderMaterial" format=3]
 
-[ext_resource type="Shader" path="res://assets/materials/vegetation/follaje.gdshader" id="1_s"]
-[ext_resource type="Texture2D" path="res://assets/textures/vegetation/pasto_albedo.png" id="2_a"]
-[ext_resource type="Texture2D" path="res://assets/textures/vegetation/pasto_normal.png" id="3_n"]
+[ext_resource type="Shader" path="res://assets/materials/vegetation/pasto.gdshader" id="1_s"]
+[ext_resource type="Texture2D" path="res://assets/textures/architecture/ruido_muros.png" id="2_r"]
 
 [resource]
+resource_name = "Pasto"
 shader = ExtResource("1_s")
-shader_parameter/albedo_tex = ExtResource("2_a")
-shader_parameter/normal_tex = ExtResource("3_n")
-shader_parameter/alpha_cut = 0.5
-shader_parameter/sway_heights = Vector2(0.0, 0.45)
-shader_parameter/sway_amount = 0.05
-shader_parameter/flutter_amount = 0.02
-shader_parameter/wind_speed = 1.6
-shader_parameter/transmission = Color(0.3, 0.38, 0.1, 1)
-shader_parameter/roughness = 0.85
-shader_parameter/base_darkening = 1.0
-shader_parameter/hue_variation = 0.2
-shader_parameter/albedo_size = Vector2(512, 512)
+shader_parameter/ruido = ExtResource("2_r")

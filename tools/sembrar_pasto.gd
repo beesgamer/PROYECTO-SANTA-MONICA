@@ -2,6 +2,7 @@ extends SceneTree
 ## Siembra matas de pasto (MultiMesh) sobre las mallas Tierra_* de cada zona, en trozos de
 ## CHUNK metros con distancia de visión corta. Repetible: sustituye lo que sembró antes.
 ##    godot --headless --path . -s res://tools/sembrar_pasto.gd
+##    ... -s res://tools/sembrar_pasto.gd -- --mata     (solo rehace la malla de la mata)
 ## Después: python3 tools/sanear_zonas.py (no hace falta si solo se siembra: ya guarda aparte).
 
 const ZONES: PackedStringArray = ["zone_01_centro", "zone_02_cuestas", "zone_03_ribera_puente"]
@@ -10,7 +11,13 @@ const PER_M2: float = 15.0
 ## Las riberas son enormes y se ven de lejos: menos matas, más grandes.
 const BANK_AREA: float = 1200.0
 const BANK_PER_M2: float = 3.0
-const RANGE: float = 42.0
+## El shader lo hunde en el suelo entre 34 y 50 m; la distancia se mide al centro del trozo.
+const RANGE: float = 64.0
+const BLADES: int = 56
+const FAR_BLADES: int = 18
+const TUFT_RADIUS: float = 0.23
+## "Error" (m) del detalle lejano: Godot lo usa a partir de unos 20 m a 720p, y más lejos con más resolución.
+const FAR_ERROR: float = 0.028
 ## Distancia mínima al borde de la tierra.
 const EDGE: float = 0.17
 const OUT: String = "res://world/santa_monica/multimesh/"
@@ -28,9 +35,12 @@ func _init() -> void:
 
 
 func _run() -> void:
-	_read_lots()
 	var tuft: ArrayMesh = _tuft()
 	ResourceSaver.save(tuft, OUT + "mata_pasto.res", ResourceSaver.FLAG_COMPRESS)
+	if "--mata" in OS.get_cmdline_user_args():
+		quit()
+		return
+	_read_lots()
 	tuft = load(OUT + "mata_pasto.res") as ArrayMesh
 	for zone_name: String in ZONES:
 		var path: String = "res://world/santa_monica/%s.tscn" % zone_name
@@ -125,7 +135,6 @@ func _seed(source: MeshInstance3D, holder: Node3D, zone: Node, tuft: ArrayMesh, 
 		node.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		node.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
 		node.visibility_range_end = RANGE
-		node.visibility_range_end_margin = 4.0
 		holder.add_child(node, true)
 		node.owner = zone
 	return total
@@ -161,22 +170,54 @@ func _is_built(at: Vector2) -> bool:
 	return false
 
 
-## Tres planos cruzados de 0.42 × 0.17 m: pasto podado de camellón.
+## Mata de BLADES briznas de geometría (3 triángulos cada una) repartidas en un disco. La malla
+## trae solo la línea central y el shader (pasto.gdshader) les da anchura. El nivel de detalle
+## lejano deja FAR_BLADES: para entonces el shader ya encogió las demás y el cambio no se nota.
 func _tuft() -> ArrayMesh:
-	var st: SurfaceTool = SurfaceTool.new()
-	st.begin(Mesh.PRIMITIVE_TRIANGLES)
-	for k: int in 3:
-		var side: Vector3 = Vector3.RIGHT.rotated(Vector3.UP, PI * k / 3.0) * 0.21
-		var lean: Vector3 = Vector3.FORWARD.rotated(Vector3.UP, PI * k / 3.0) * 0.04
-		var corners: Array[Vector3] = [-side, side, side + lean + Vector3.UP * 0.17, -side + lean + Vector3.UP * 0.17]
-		var uvs: Array[Vector2] = [Vector2(0, 1), Vector2(1, 1), Vector2(1, 0), Vector2(0, 0)]
-		for index: int in [0, 1, 2, 0, 2, 3]:
-			st.set_uv(uvs[index])
-			st.set_normal(Vector3.UP)  # se ilumina como el suelo, sin caras negras
-			st.set_color(Color.WHITE)
-			st.add_vertex(corners[index])
-	st.generate_tangents()
-	var mesh: ArrayMesh = st.commit()
+	var rng: RandomNumberGenerator = RandomNumberGenerator.new()
+	rng.seed = 5
+	var vertices: PackedVector3Array = PackedVector3Array()
+	var normals: PackedVector3Array = PackedVector3Array()
+	var tangents: PackedFloat32Array = PackedFloat32Array()
+	var colors: PackedColorArray = PackedColorArray()
+	var uvs: PackedVector2Array = PackedVector2Array()
+	var roots: PackedVector2Array = PackedVector2Array()
+	var indices: PackedInt32Array = PackedInt32Array()
+	var far_indices: PackedInt32Array = PackedInt32Array()
+	for blade: int in BLADES:
+		# Espiral de Fermat mezclada: reparte sin amontonar, y los primeros turnos cubren toda la mata.
+		var spot: int = (blade * 13) % BLADES
+		var root: Vector2 = Vector2.from_angle(spot * 2.39996 + rng.randf() * 0.6) * TUFT_RADIUS * sqrt((spot + 0.5) / BLADES)
+		var facing: float = rng.randf() * TAU
+		var side: Vector3 = Vector3(cos(facing), 0.0, sin(facing))
+		var lean: Vector3 = Vector3(-side.z, 0.0, side.x)
+		var tall: float = rng.randf_range(0.065, 0.15)
+		var bend: float = tall * rng.randf_range(0.15, 0.75)
+		var look: Color = Color((blade + 0.5) / BLADES, rng.randf(), pow(rng.randf(), 3.0))
+		var first: int = vertices.size()
+		for corner: Vector2 in [Vector2(-1.0, 0.0), Vector2(1.0, 0.0), Vector2(-1.0, 0.55), Vector2(1.0, 0.55), Vector2(0.0, 1.0)]:
+			var up: float = corner.y
+			vertices.append(Vector3(root.x, 0.0, root.y) + Vector3.UP * tall * up * (1.0 - 0.18 * up) + lean * bend * up * up)
+			normals.append(lean)
+			tangents.append_array(PackedFloat32Array([side.x, side.y, side.z, 1.0]))
+			colors.append(look)
+			uvs.append(corner)
+			roots.append(root)
+		for index: int in [0, 1, 2, 2, 1, 3, 2, 3, 4]:
+			indices.append(first + index)
+			if blade < FAR_BLADES:
+				far_indices.append(first + index)
+	var arrays: Array = []
+	arrays.resize(Mesh.ARRAY_MAX)
+	arrays[Mesh.ARRAY_VERTEX] = vertices
+	arrays[Mesh.ARRAY_NORMAL] = normals
+	arrays[Mesh.ARRAY_TANGENT] = tangents
+	arrays[Mesh.ARRAY_COLOR] = colors
+	arrays[Mesh.ARRAY_TEX_UV] = uvs
+	arrays[Mesh.ARRAY_TEX_UV2] = roots
+	arrays[Mesh.ARRAY_INDEX] = indices
+	var mesh: ArrayMesh = ArrayMesh.new()
+	mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arrays, [], {FAR_ERROR: far_indices})
 	mesh.surface_set_material(0, load("res://assets/materials/vegetation/pasto.tres") as Material)
 	return mesh
 

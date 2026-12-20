@@ -1575,3280 +1575,2870 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 61.817, 8.563, -92.811)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 6.6056585, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("77_1jb08")
 
 [node name="Tierra_15_-15_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1202319392]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -261, 6.53439, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("78_6jx0h")
 
 [node name="Tierra_15_-14_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1195559531]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 6.249368, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("79_n2jfx")
 
 [node name="Tierra_15_-15_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1198099296]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -261, 6.2633414, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("80_2t8ab")
 
 [node name="Tierra_15_-14_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1587166864]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 6.1183014, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("81_to2n1")
 
 [node name="Tierra_16_-17_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=380355338]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -297, 6.611659, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("82_cuqr7")
 
 [node name="Tierra_16_-18_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2103000982]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -315, 6.6123238, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("83_skm7k")
 
 [node name="Tierra_16_-17_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1831506166]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -297, 6.602837, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("84_tqwup")
 
 [node name="Tierra_16_-18_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=219796443]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -315, 6.319654, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("85_pt7j3")
 
 [node name="Tierra_16_-17_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=922839088]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -297, 6.3728137, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("86_vbke2")
 
 [node name="Tierra_16_-16_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=368133139]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -279, 6.5613213, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("87_dviog")
 
 [node name="Tierra_16_-16_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1374173328]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -279, 6.30478, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("88_gwxb5")
 
 [node name="Tierra_16_-16_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=22086159]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -279, 6.1255746, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("89_442vo")
 
 [node name="Tierra_16_-17_-17" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=283133876]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -297, 3.8471353, -297)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("90_5erl3")
 
 [node name="Tierra_16_-16_-17" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1249564177]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -279, 1.0679804, -297)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("91_a1ts4")
 
 [node name="Tierra_16_-16_-18" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2046739002]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -279, 0.29986238, -315)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("92_j4wac")
 
 [node name="Tierra_16_-15_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=89191331]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -261, 6.2588015, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("93_j8xo6")
 
 [node name="Tierra_16_-14_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=517393841]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 6.023592, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("94_1j54l")
 
 [node name="Tierra_16_-15_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=64233621]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -261, 5.998078, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("95_xao2m")
 
 [node name="Tierra_16_-14_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1712317979]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 5.6913605, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("96_nhc20")
 
 [node name="Tierra_16_-15_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=479016560]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -261, 5.159703, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("97_nhtt7")
 
 [node name="Tierra_16_-14_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=453514705]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 3.2147198, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("98_e6h8d")
 
 [node name="Tierra_16_-14_-17" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=643876876]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 0.34019732, -297)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("99_ea2t7")
 
 [node name="Tierra_16_-15_-18" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=970303652]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -261, 0.5942086, -315)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("100_yy1c0")
 
 [node name="Tierra_16_-14_-18" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1794952108]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 0.26915544, -315)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("101_aby28")
 
 [node name="Tierra_16_-15_-19" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=783178396]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -261, 3.076451, -333)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("102_nb1di")
 
 [node name="Tierra_25_-14_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1864267853]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 6.6421113, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("103_skoc0")
 
 [node name="Tierra_25_-13_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=723077967]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -225, 6.1986947, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("107_38og1")
 
 [node name="Tierra_25_-12_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1032720770]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -207, 6.223515, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("108_1ioxa")
 
 [node name="Tierra_25_-14_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=854172340]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 5.97047, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("109_32dii")
 
 [node name="Tierra_25_-13_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=788744]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -225, 5.8742104, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("110_tpnc2")
 
 [node name="Tierra_25_-12_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1396063318]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -207, 5.709584, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("111_hhogu")
 
 [node name="Tierra_25_-12_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=92954777]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -207, 7.5010843, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("112_24kp3")
 
 [node name="Tierra_25_-11_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=356022065]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -189, 7.502728, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("113_d3yec")
 
 [node name="Tierra_25_-11_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1406809514]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -189, 6.7583213, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("114_3bssm")
 
 [node name="Tierra_25_-12_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1412061322]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -207, 6.5308614, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("105_251qb")
 
 [node name="Tierra_25_-11_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=304802512]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -189, 6.0705934, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("115_pi8x0")
 
 [node name="Tierra_25_-11_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=458489706]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -189, 5.5114136, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("116_kgpuw")
 
 [node name="Tierra_25_-9_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=941842141]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -153, 8.642246, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("117_mc8lb")
 
 [node name="Tierra_25_-10_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1148546724]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -171, 8.366116, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("118_vree7")
 
 [node name="Tierra_25_-9_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1698702230]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -153, 8.534984, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("119_pjjjf")
 
 [node name="Tierra_25_-9_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1767484740]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -153, 7.466051, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("121_s1683")
 
 [node name="Tierra_25_-10_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1900379158]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -171, 7.218165, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("120_gw4hs")
 
 [node name="Tierra_25_-10_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=656977737]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -171, 6.785643, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("122_4iitk")
 
 [node name="Tierra_25_-9_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1871188085]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -153, 6.7388, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("123_ecrsh")
 
 [node name="Tierra_25_-10_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1249826896]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -171, 5.9694242, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("124_q2kgf")
 
 [node name="Tierra_25_-9_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=732375667]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -153, 6.062157, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("125_yrgrw")
 
 [node name="Tierra_25_-10_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=694164033]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -171, 2.7430587, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("126_75adk")
 
 [node name="Tierra_25_-9_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1041506290]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -153, 0.24785028, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("127_asmyy")
 
 [node name="Tierra_25_-8_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1254934632]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -135, 8.803305, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("128_28ee8")
 
 [node name="Tierra_25_-8_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=814420629]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -135, 7.7751436, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("130_7d8f5")
 
 [node name="Tierra_25_-7_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=237164103]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 7.7057743, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("131_a1py6")
 
 [node name="Tierra_25_-8_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=396048380]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -135, 7.350234, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("132_umkgk")
 
 [node name="Tierra_25_-7_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1795037316]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 7.2878675, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("133_7vg4y")
 
 [node name="Tierra_25_-8_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=21143244]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -135, 6.7134366, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("134_avaeu")
 
 [node name="Tierra_25_-7_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1895157704]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 6.4301367, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("135_e1okh")
 
 [node name="Tierra_25_-8_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1142321186]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -135, 3.4162219, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("136_n8u47")
 
 [node name="Tierra_25_-7_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1627632377]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 1.9690573, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("137_ujc3v")
 
 [node name="Tierra_26_-14_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=732157624]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 5.8388157, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("138_xbxul")
 
 [node name="Tierra_26_-13_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1036665090]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -225, 5.609199, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("139_rkd5v")
 
 [node name="Tierra_26_-12_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1484438621]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -207, 5.5426607, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("140_p4cmf")
 
 [node name="Tierra_26_-14_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=645136364]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 5.567591, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("141_nkvbt")
 
 [node name="Tierra_26_-13_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2069267155]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -225, 5.448605, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("142_qjcvd")
 
 [node name="Tierra_26_-12_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1033796704]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -207, 4.96109, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("143_jpgya")
 
 [node name="Tierra_26_-14_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2083766782]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 2.1247048, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("144_q7oiv")
 
 [node name="Tierra_26_-13_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2033144168]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -225, 1.6454805, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("145_aevlv")
 
 [node name="Tierra_26_-13_-17" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2103708443]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -225, 0.26729345, -297)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("146_kcjhh")
 
 [node name="Tierra_26_-12_-17" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=736881346]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -207, 0.38717586, -297)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("147_gnn7g")
 
 [node name="Tierra_26_-14_-17" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1364804455]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 1.3149621, -297)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("148_qwwxr")
 
 [node name="Tierra_26_-14_-18" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2094973037]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -243, 2.6520283, -315)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("149_v7dqj")
 
 [node name="Tierra_26_-13_-18" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1113975615]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -225, 2.9960234, -315)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("150_x7227")
 
 [node name="Tierra_26_-12_-18" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=511687163]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -207, 3.7087653, -315)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("151_tnjqs")
 
 [node name="Tierra_26_-11_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1342010140]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -189, 4.648661, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("152_oumwx")
 
 [node name="Tierra_26_-11_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1665600714]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -189, 1.6664451, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("153_3vawr")
 
 [node name="Tierra_26_-11_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2106821395]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -189, 0.15236071, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("154_rniic")
 
 [node name="Tierra_26_-12_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=195517722]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -207, 0.31416646, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("155_kcnfc")
 
 [node name="Tierra_26_-11_-17" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=363094231]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -189, 2.4680352, -297)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("156_6jld5")
 
 [node name="Tierra_26_-10_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1282843104]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -171, 0.899748, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("157_bgpfk")
 
 [node name="Tierra_26_-9_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=355777282]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -153, 0.19720171, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("158_oeju3")
 
 [node name="Tierra_26_-9_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=290318683]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -153, 0.28273997, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("159_dqplq")
 
 [node name="Tierra_26_-10_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=176683773]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -171, 0.2886939, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("160_8gtxa")
 
 [node name="Tierra_26_-9_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=304678112]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -153, 1.172182, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("161_fyxua")
 
 [node name="Tierra_26_-10_-17" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2008658744]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -171, 3.0405612, -297)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("162_1wv48")
 
 [node name="Tierra_26_-8_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1955829087]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -135, 0.2330017, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("163_cip8l")
 
 [node name="Tierra_26_-7_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=396019805]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 0.43225, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("164_f2hx5")
 
 [node name="Tierra_26_-8_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1799751252]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -135, 2.066486, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("165_nsxba")
 
 [node name="Tierra_26_-7_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1112385438]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 2.9952178, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("166_uayxk")
 
 [node name="Tierra_34_-2_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1173812872]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, 8.848277, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("167_klmbs")
 
 [node name="Tierra_34_-3_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1806678190]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 8.866842, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("168_w86xr")
 
 [node name="Tierra_34_-4_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1524214684]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63, 8.923901, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("169_sy3fd")
 
 [node name="Tierra_34_-3_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=576498343]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 8.911747, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("170_2yu61")
 
 [node name="Tierra_34_-1_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=635341895]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 8.907253, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("172_nwgq3")
 
 [node name="Tierra_34_-1_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=46458094]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 8.713675, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("173_7jlps")
 
 [node name="Tierra_35_-6_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=59435308]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -99, 9.168755, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("174_cb7si")
 
 [node name="Tierra_35_-7_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2139740669]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 9.154122, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("175_gpwb0")
 
 [node name="Tierra_35_-7_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1877235981]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 9.047236, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("176_uq132")
 
 [node name="Tierra_35_-6_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=25236931]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -99, 8.005652, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("177_a6t1l")
 
 [node name="Tierra_35_-7_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=212184226]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 7.9019055, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("178_5ifm2")
 
 [node name="Tierra_35_-6_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=123861598]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -99, 7.710391, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("179_3tvv7")
 
 [node name="Tierra_35_-7_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1181153614]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 7.0485773, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("180_joqbw")
 
 [node name="Tierra_35_-6_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1709708668]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -99, 6.8456793, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("181_cvh7y")
 
 [node name="Tierra_35_-7_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1438916536]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 6.106797, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("182_xwtjr")
 
 [node name="Tierra_35_-6_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=78562274]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -99, 5.289065, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("183_rof7x")
 
 [node name="Tierra_35_-7_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=959297799]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 0.98599786, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("184_sfjsd")
 
 [node name="Tierra_35_-6_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=847245245]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -99, 0.20944656, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("185_fblhf")
 
 [node name="Tierra_35_-5_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1987035527]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -81, 9.097353, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("186_wya80")
 
 [node name="Tierra_35_-5_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1697443322]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -81, 7.6711593, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("188_s2avf")
 
 [node name="Tierra_35_-5_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=427515630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -81, 7.470055, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("190_y3ly7")
 
 [node name="Tierra_35_-4_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1454782994]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63, 7.2350817, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("191_iyygx")
 
 [node name="Tierra_35_-5_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1716675586]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -81, 6.638988, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("192_m3q1i")
 
 [node name="Tierra_35_-4_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1157910805]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63, 6.162863, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("193_1g1as")
 
 [node name="Tierra_35_-5_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1294867100]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -81, 3.7355046, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("194_t64o5")
 
 [node name="Tierra_35_-4_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=850126867]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63, 2.255159, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("195_4xoqq")
 
 [node name="Tierra_35_-2_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=923633114]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, 8.489898, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("198_i6af0")
 
 [node name="Tierra_35_-3_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1401332068]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 8.394073, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("199_8bhek")
 
 [node name="Tierra_35_-2_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1415965038]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, 8.397675, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("200_0igs2")
 
 [node name="Tierra_35_-3_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2058487310]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 8.047526, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("201_job31")
 
 [node name="Tierra_35_-2_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=110851621]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, 7.9999514, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("202_mnxtb")
 
 [node name="Tierra_35_-3_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1456610745]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 6.0823703, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("205_aq07g")
 
 [node name="Tierra_35_-2_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=469192917]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, 5.881463, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("206_1cgxo")
 
 [node name="Tierra_35_-3_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=726758005]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 2.7188292, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("207_f6pgy")
 
 [node name="Tierra_35_-2_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=811355855]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, 4.0083585, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("208_yyx6g")
 
 [node name="Tierra_35_-3_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1273665709]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 0.25077873, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("209_gqqr5")
 
 [node name="Tierra_35_-2_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=35262510]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, 0.4706655, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("210_dpd4t")
 
 [node name="Tierra_35_-1_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=450680379]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 8.545741, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("211_vtqws")
 
 [node name="Tierra_35_-1_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2082467218]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 8.423378, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("212_ugie2")
 
 [node name="Tierra_35_-1_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=312412556]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 8.000373, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("213_yaqe2")
 
 [node name="Tierra_35_-2_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=864014110]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, 7.318186, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("204_4o44n")
 
 [node name="Tierra_35_-1_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=301477821]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 7.2509456, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("214_wktpd")
 
 [node name="Tierra_35_-1_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1149482319]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 6.247279, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("215_2rewu")
 
 [node name="Tierra_35_-1_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=99144501]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 1.3316108, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("216_j6chn")
 
 [node name="Tierra_35_-1_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=90369714]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0.16246296, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("217_2ukin")
 
 [node name="Tierra_35_-1_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1910208564]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0.50502473, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("218_k48vd")
 
 [node name="Tierra_36_-6_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1265586198]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -99, 0.14217599, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("219_io00o")
 
 [node name="Tierra_36_-7_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1049128584]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 0.4370361, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("220_55lbp")
 
 [node name="Tierra_36_-6_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1916941740]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -99, 0.606346, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("221_im3a4")
 
 [node name="Tierra_36_-7_-16" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1670177854]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 3.0401094, -279)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("222_iwfg7")
 
 [node name="Tierra_36_-5_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1523478263]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -81, 0.16556166, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("223_27sw1")
 
 [node name="Tierra_36_-4_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=246282730]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63, 0.18681799, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("224_75nbn")
 
 [node name="Tierra_36_-5_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=771865018]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -81, 1.3281695, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("225_6ln8a")
 
 [node name="Tierra_36_-4_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1065802030]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63, 2.3505118, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("226_oqygm")
 
 [node name="Tierra_36_-3_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1763472308]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 1.0890031, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("227_cg8ja")
 
 [node name="Tierra_36_-2_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1142636680]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27, 1.195706, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("228_deu3s")
 
 [node name="Tierra_36_-3_-15" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=691180264]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 3.3787196, -261)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("229_fthma")
 
 [node name="Tierra_36_-1_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=798355604]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 2.9953153, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("230_er31d")
 
 [node name="Tierra_44_0_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=361048880]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 8.804291, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("231_e1su6")
 
 [node name="Tierra_44_0_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1339652724]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 8.7361965, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("233_mleyr")
 
 [node name="Tierra_44_1_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=21689469]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 8.777237, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("234_w2yrw")
 
 [node name="Tierra_44_1_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1286700015]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 9.110618, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("235_tbj4l")
 
 [node name="Tierra_44_2_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2079685596]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 9.045985, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("236_qckhu")
 
 [node name="Tierra_44_3_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=506572258]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 8.827486, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("237_uueh1")
 
 [node name="Tierra_44_2_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1994724228]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 8.653681, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("238_lbnpo")
 
 [node name="Tierra_44_3_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=523216784]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 8.48512, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("239_srvdo")
 
 [node name="Tierra_44_2_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1819511727]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 8.565904, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("240_5msh8")
 
 [node name="Tierra_44_3_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1058552696]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 8.422711, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("241_j4x18")
 
 [node name="Tierra_44_4_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1726184048]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 8.066157, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("242_psf3t")
 
 [node name="Tierra_44_4_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=809412961]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 8.055065, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("243_w66n0")
 
 [node name="Tierra_44_5_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1267273837]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99, 7.8816123, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("244_w65bo")
 
 [node name="Tierra_44_6_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1136687674]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 7.240578, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("245_aa5le")
 
 [node name="Tierra_44_5_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1309558353]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99, 7.252822, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("246_fl6mv")
 
 [node name="Tierra_44_6_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=692972966]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 7.2294116, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("247_077wf")
 
 [node name="Tierra_45_0_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1828765149]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 8.63032, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("248_fcpft")
 
 [node name="Tierra_45_1_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=530163231]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 8.584914, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("249_vt3xa")
 
 [node name="Tierra_45_0_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=65721476]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 8.4554, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("250_u0ikh")
 
 [node name="Tierra_45_1_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=774130120]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 8.499629, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("251_3quke")
 
 [node name="Tierra_45_0_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1721568716]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 7.9943953, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("252_ml00n")
 
 [node name="Tierra_45_1_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=261337008]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 8.126254, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("253_d8g7t")
 
 [node name="Tierra_45_0_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=467847242]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 7.2274213, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("254_3ajdl")
 
 [node name="Tierra_45_1_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=341443630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 7.326731, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("255_fylv6")
 
 [node name="Tierra_45_0_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=547614474]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 6.467757, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("256_5npxd")
 
 [node name="Tierra_45_1_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=627478657]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 6.460955, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("257_dfvrl")
 
 [node name="Tierra_45_0_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1902744342]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1.8513589, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("258_y7if8")
 
 [node name="Tierra_45_1_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=931992327]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 1.5424396, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("259_bjbkv")
 
 [node name="Tierra_45_0_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=756412809]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.24599265, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("260_qiqlf")
 
 [node name="Tierra_45_1_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=833052190]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 0.25604594, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("261_f57rx")
 
 [node name="Tierra_45_0_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=839219507]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 2.0308273, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("262_7dw06")
 
 [node name="Tierra_45_1_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=739557430]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 1.3719106, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("263_k7042")
 
 [node name="Tierra_45_2_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=310280906]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 8.360927, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("264_wrcdk")
 
 [node name="Tierra_45_3_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1591523049]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 8.262282, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("265_ddi6f")
 
 [node name="Tierra_45_2_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1137219792]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 8.305712, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("266_i4jyg")
 
 [node name="Tierra_45_3_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=195751259]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 8.105869, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("267_66pdu")
 
 [node name="Tierra_45_2_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1637916316]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 7.7053227, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("268_hcpe0")
 
 [node name="Tierra_45_3_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=487536970]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 7.6754694, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("269_86s2p")
 
 [node name="Tierra_45_2_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1254595363]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 7.3545585, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("270_u2emq")
 
 [node name="Tierra_45_3_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1146341696]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 7.0244575, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("271_kac2g")
 
 [node name="Tierra_45_2_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1747635927]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 6.470651, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("272_ltujw")
 
 [node name="Tierra_45_3_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=562289774]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 6.224372, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("273_hrr3g")
 
 [node name="Tierra_45_2_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1382148398]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 3.096975, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("274_bw8gi")
 
 [node name="Tierra_45_3_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1440894032]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 2.8504794, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("275_7nrqe")
 
 [node name="Tierra_45_2_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=95595000]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 0.64001215, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("276_slgkw")
 
 [node name="Tierra_45_3_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1304585022]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 1.086582, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("277_kh3ju")
 
 [node name="Tierra_45_2_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=82944768]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 1.9068341, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("278_vfbap")
 
 [node name="Tierra_45_3_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1933590585]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 3.054352, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("279_k6fc8")
 
 [node name="Tierra_45_4_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=227659939]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 7.868558, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("280_1rb83")
 
 [node name="Tierra_45_4_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2064870006]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 7.623837, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("281_m0j3v")
 
 [node name="Tierra_45_4_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1033492179]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 7.2404337, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("282_a5num")
 
 [node name="Tierra_45_4_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=510189404]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 6.6244206, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("283_8ix1l")
 
 [node name="Tierra_45_4_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1499971978]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 6.062356, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("284_hl7h3")
 
 [node name="Tierra_45_4_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=983319628]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 1.3955922, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("285_6r4mj")
 
 [node name="Tierra_45_4_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=357174245]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 1.1623318, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("286_v2m18")
 
 [node name="Tierra_45_4_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2045401429]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 2.2930994, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("287_no1qc")
 
 [node name="Tierra_45_5_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1972550103]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99, 7.333777, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("288_8fpsm")
 
 [node name="Tierra_45_5_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1057609136]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99, 7.2303367, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("290_68ufu")
 
 [node name="Tierra_45_6_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=321484730]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 6.5402875, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("291_jw5ob")
 
 [node name="Tierra_45_5_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1543582360]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99, 6.6404696, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("292_h70ed")
 
 [node name="Tierra_45_6_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1039664490]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 6.419987, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("293_colvt")
 
 [node name="Tierra_45_5_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=114116549]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99, 6.260789, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("294_qomt7")
 
 [node name="Tierra_45_6_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=927966765]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 5.725132, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("295_61p08")
 
 [node name="Tierra_45_5_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1587668474]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99, 5.751405, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("296_w0hpt")
 
 [node name="Tierra_45_6_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=897288629]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 5.030769, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("297_mtovs")
 
 [node name="Tierra_45_5_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1078520886]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99, 0.9961256, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("298_mdjtc")
 
 [node name="Tierra_45_6_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=562713297]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 0.248208, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("299_j8qqy")
 
 [node name="Tierra_45_6_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1300968243]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 0.14540748, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("300_s05ua")
 
 [node name="Tierra_45_5_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1805381420]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99, 0.25047147, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("301_xhg64")
 
 [node name="Tierra_45_5_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1364527546]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 99, 4.041172, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("302_lnjlb")
 
 [node name="Tierra_45_6_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1660094667]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 2.7742739, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("303_rqig3")
 
 [node name="Tierra_46_0_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1811403190]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 2.9780884, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("304_b62yd")
 
 [node name="Tierra_46_1_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1550580761]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 3.2105634, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("305_qw8ae")
 
 [node name="Tierra_46_2_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=763494287]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 3.9327204, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("306_fqcq2")
 
 [node name="Tierra_46_3_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=473935677]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 3.940653, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("307_l7rd1")
 
 [node name="Tierra_46_4_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1138204110]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 4.615592, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("308_ya5ie")
 
 [node name="Tierra_54_11_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=364953583]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207, 5.090865, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("309_lr4kj")
 
 [node name="Tierra_54_10_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1895578598]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 189, 5.3042016, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("310_gy800")
 
 [node name="Tierra_54_10_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=808648728]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 189, 5.4622774, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("311_mkxfn")
 
 [node name="Tierra_54_11_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1283434967]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207, 4.948215, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("312_1d1b4")
 
 [node name="Tierra_54_12_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1398814588]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 4.909969, -63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("313_gxckk")
 
 [node name="Tierra_54_13_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1300558301]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 4.8357058, -63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("314_6aape")
 
 [node name="Tierra_54_12_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=921886881]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 4.7770658, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("315_bcde2")
 
 [node name="Tierra_54_12_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=248682012]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 4.894404, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("317_6pj71")
 
 [node name="Tierra_54_13_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1880775056]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 3.6599903, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("318_wqoch")
 
 [node name="Tierra_54_12_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1937004061]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 3.7854366, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("319_j1gla")
 
 [node name="Tierra_54_13_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=334900780]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 3.658992, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("320_pujes")
 
 [node name="Tierra_55_7_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1424333008]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135, 6.399923, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("321_74l0k")
 
 [node name="Tierra_55_8_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1583705422]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153, 6.0554023, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("322_1t5yg")
 
 [node name="Tierra_55_6_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1554752054]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 6.1423435, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("323_7yio0")
 
 [node name="Tierra_55_7_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=761324820]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135, 5.939513, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("324_iicio")
 
 [node name="Tierra_55_6_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1297575317]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 5.985424, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("326_ocak7")
 
 [node name="Tierra_55_7_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1050665010]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135, 5.8298945, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("327_063qq")
 
 [node name="Tierra_55_8_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1964917087]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153, 5.29645, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("328_7c3b0")
 
 [node name="Tierra_55_6_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1751317062]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 5.4681945, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("329_wobbi")
 
 [node name="Tierra_55_7_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=161400936]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135, 5.5011077, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("330_lbu4p")
 
 [node name="Tierra_55_8_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=302247132]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153, 4.9641366, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("331_2qics")
 
 [node name="Tierra_55_6_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1306243120]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 4.3171678, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("332_a8pog")
 
 [node name="Tierra_55_7_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1136454456]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135, 4.8610525, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("333_n502e")
 
 [node name="Tierra_55_8_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=553089152]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153, 3.5369842, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("334_sncqt")
 
 [node name="Tierra_55_6_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=635791941]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 0.37476456, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("335_60w5t")
 
 [node name="Tierra_55_7_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1509192702]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135, 0.21047513, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("336_27e8r")
 
 [node name="Tierra_55_8_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1978064775]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153, 0.34001696, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("337_1m8yk")
 
 [node name="Tierra_55_6_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1894501596]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117, 3.2375429, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("338_nl7dw")
 
 [node name="Tierra_55_7_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1640119740]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135, 3.5413907, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("339_mxowd")
 
 [node name="Tierra_55_8_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=46661564]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153, 3.579319, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("340_b7ls3")
 
 [node name="Tierra_55_9_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1151686817]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171, 5.564271, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("341_wecgm")
 
 [node name="Tierra_55_9_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1302971447]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171, 4.8176513, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("342_hjbak")
 
 [node name="Tierra_55_9_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2082779219]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171, 4.881156, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("343_eg10g")
 
 [node name="Tierra_55_9_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1963990711]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171, 4.293726, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("344_i46qn")
 
 [node name="Tierra_55_9_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=682943739]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171, 2.3355699, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("345_ut58v")
 
 [node name="Tierra_55_9_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1142436565]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171, 0.18503414, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("346_qekht")
 
 [node name="Tierra_55_9_-14" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1848138556]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171, 3.8967264, -243)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("347_s3gil")
 
 [node name="Tierra_55_11_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1243277970]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207, 4.31487, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("351_368si")
 
 [node name="Tierra_55_10_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=76121755]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 189, 4.4396653, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("350_na3wx")
 
 [node name="Tierra_55_10_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1843412089]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 189, 4.5412955, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("352_enkwk")
 
 [node name="Tierra_55_11_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1169542165]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207, 3.9403713, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("353_5s48a")
 
 [node name="Tierra_55_10_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=40329225]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 189, 3.99133, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("354_6k22l")
 
 [node name="Tierra_55_11_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1152432467]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207, 3.411016, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("355_176ij")
 
 [node name="Tierra_55_10_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1033087033]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 189, 0.8348907, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("356_fq0xh")
 
 [node name="Tierra_55_11_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1335815229]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207, 0.20683782, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("357_dbiqp")
 
 [node name="Tierra_55_11_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=806934914]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207, 0.54454076, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("358_dvhwl")
 
 [node name="Tierra_55_10_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=831351328]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 189, 0.5923303, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("359_0qp88")
 
 [node name="Tierra_55_11_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=790674945]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 207, 0.44199848, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("360_lqush")
 
 [node name="Tierra_55_12_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=61894397]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 4.047105, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("361_tv5mj")
 
 [node name="Tierra_55_13_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1683289396]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 3.350031, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("362_7f8am")
 
 [node name="Tierra_55_12_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=329134702]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 3.987643, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("363_646bp")
 
 [node name="Tierra_55_13_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1592816298]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 3.372781, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("364_k0jig")
 
 [node name="Tierra_55_12_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1666752653]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 3.4537947, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("365_xgp84")
 
 [node name="Tierra_55_13_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=365431356]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 2.980951, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("366_lgyy4")
 
 [node name="Tierra_55_12_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=721314703]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 2.9531498, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("367_qvhco")
 
 [node name="Tierra_55_13_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1548333846]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 1.825576, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("368_ccd7a")
 
 [node name="Tierra_55_12_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=809552783]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 0.1408553, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("369_kyt5s")
 
 [node name="Tierra_55_13_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=199005651]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 0.19592004, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("370_c6pny")
 
 [node name="Tierra_55_12_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1270781749]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 225, 1.6550286, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("371_1nih0")
 
 [node name="Tierra_55_13_-13" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1857364037]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 2.727377, -225)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("372_xkqb3")
 
 [node name="Tierra_62_17_7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1344879290]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 5.745764, 135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("373_k2mk2")
 
 [node name="Tierra_62_18_7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1566074489]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 5.018905, 135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("374_phfcr")
 
 [node name="Tierra_62_17_6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=16546795]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 5.828986, 117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("375_d2q5u")
 
 [node name="Tierra_62_18_6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=353579014]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 4.903918, 117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("376_bqtvt")
 
 [node name="Tierra_62_19_6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=97648915]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 4.291325, 117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("377_gxe3x")
 
 [node name="Tierra_63_16_4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=766991590]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 5.9022145, 81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("378_gn51t")
 
 [node name="Tierra_63_15_3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1850979892]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 5.955692, 63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("379_oy4wp")
 
 [node name="Tierra_63_16_3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1280327761]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 5.733235, 63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("380_uyj0k")
 
 [node name="Tierra_63_15_2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2050445928]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 5.9763393, 45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("381_baapw")
 
 [node name="Tierra_63_16_2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=43458312]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 5.774238, 45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("382_qj41i")
 
 [node name="Tierra_63_15_1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=563077772]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 5.960095, 27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("383_s6rwq")
 
 [node name="Tierra_63_16_1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=462836386]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 4.971892, 27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("384_g6bei")
 
 [node name="Tierra_63_15_0" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1279981765]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 5.7178464, 9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("385_4o386")
 
 [node name="Tierra_63_16_0" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=231301422]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 4.8377585, 9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("386_osb05")
 
 [node name="Tierra_63_16_6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1461016155]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 5.842347, 117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("387_fr4bv")
 
 [node name="Tierra_63_17_6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=558313809]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 5.5667906, 117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("388_1wlf5")
 
 [node name="Tierra_63_18_6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1143972720]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 4.9293747, 117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("389_4eeqr")
 
 [node name="Tierra_63_16_5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1734402737]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 5.7363505, 99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("390_i2gyk")
 
 [node name="Tierra_63_17_5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1523832178]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 5.652235, 99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("391_mhtbe")
 
 [node name="Tierra_63_18_5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1040508885]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 4.875721, 99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("392_sysa5")
 
 [node name="Tierra_63_17_4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1888849118]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 5.072852, 81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("393_r6xg3")
 
 [node name="Tierra_63_18_4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=998078930]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 4.713387, 81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("394_ravmt")
 
 [node name="Tierra_63_17_3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=31764584]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 5.155588, 63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("395_gqoau")
 
 [node name="Tierra_63_18_3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=611005764]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 4.544863, 63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("396_gv3nn")
 
 [node name="Tierra_63_17_2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1110398021]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 4.993159, 45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("397_hqkkv")
 
 [node name="Tierra_63_18_2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1775904531]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 4.4082255, 45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("398_o2rh1")
 
 [node name="Tierra_63_17_1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1359015916]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 4.599813, 27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("399_mn6ut")
 
 [node name="Tierra_63_18_1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=118279379]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 4.0551867, 27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("400_d484g")
 
 [node name="Tierra_63_17_0" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=782032373]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 4.360796, 9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("401_16w5f")
 
 [node name="Tierra_63_18_0" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=978066631]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 2.9708016, 9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("402_i2rck")
 
 [node name="Tierra_63_19_6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1604472680]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 4.2458525, 117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("403_um1x1")
 
 [node name="Tierra_63_19_5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1399475297]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 4.192785, 99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("404_0xkay")
 
 [node name="Tierra_63_19_4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1533487426]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 4.083331, 81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("405_x5xp5")
 
 [node name="Tierra_63_19_3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2013908370]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 3.3726785, 63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("406_2h2ig")
 
 [node name="Tierra_63_19_2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=917667843]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 2.890136, 45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("407_4oh28")
 
 [node name="Tierra_63_19_1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1957628848]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 0.63855314, 27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("408_q4w6t")
 
 [node name="Tierra_63_19_0" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=196063181]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 0.18818672, 9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("409_e1fch")
 
 [node name="Tierra_64_14_-1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=971999971]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 5.68479, -9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("410_1v1d6")
 
 [node name="Tierra_64_13_-1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1656097139]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 5.5369143, -9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("411_yb4cy")
 
 [node name="Tierra_64_13_-2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=683187335]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 5.479607, -27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("412_2wpuc")
 
 [node name="Tierra_64_14_-2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=328592421]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 5.297513, -27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("413_ko1cm")
 
 [node name="Tierra_64_13_-3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=795143982]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 5.1326118, -45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("414_7ppkq")
 
 [node name="Tierra_64_14_-3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=4019256]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 4.2956643, -45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("415_vvhoh")
 
 [node name="Tierra_64_13_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=227831949]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 4.8252654, -63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("416_os2ud")
 
 [node name="Tierra_64_14_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1521968779]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 3.630339, -63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("417_yl4c4")
 
 [node name="Tierra_64_14_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2100611029]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 3.5093935, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("419_lvmv2")
 
 [node name="Tierra_64_13_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=518309248]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 3.5586236, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("418_5dvbp")
 
 [node name="Tierra_64_13_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1970401156]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 3.5901682, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("420_cc2cd")
 
 [node name="Tierra_64_14_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=619284811]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 3.23965, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("421_fd7jn")
 
 [node name="Tierra_64_13_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2119835077]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 3.3142526, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("422_7vm5b")
 
 [node name="Tierra_64_14_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1690952909]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 3.0401552, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("423_u3sb7")
 
 [node name="Tierra_64_15_-1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=827106959]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 4.497484, -9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("424_uyt4v")
 
 [node name="Tierra_64_16_-1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1759543564]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 4.3746166, -9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("425_gc40h")
 
 [node name="Tierra_64_15_-2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=232849505]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 4.148751, -27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("426_mfeen")
 
 [node name="Tierra_64_16_-2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2124880802]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 3.560691, -27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("427_ftjmw")
 
 [node name="Tierra_64_15_-3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1405610950]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 3.702371, -45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("428_kfutn")
 
 [node name="Tierra_64_16_-3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1643968613]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 3.1156688, -45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("429_mhq4d")
 
 [node name="Tierra_64_15_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1279056165]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 3.0907257, -63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("430_xab2n")
 
 [node name="Tierra_64_16_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=98945459]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 2.4546862, -63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("431_41jv4")
 
 [node name="Tierra_64_15_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1430003793]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 2.642293, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("432_pj3fr")
 
 [node name="Tierra_64_16_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2003798091]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 2.09132, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("433_10dhu")
 
 [node name="Tierra_64_15_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=37180622]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 2.526644, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("434_4an52")
 
 [node name="Tierra_64_16_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1935702517]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 1.4334401, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("435_th0km")
 
 [node name="Tierra_64_15_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1136774437]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 2.3881261, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("436_w3ohm")
 
 [node name="Tierra_64_16_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1092740886]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 0.3545624, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("437_118k7")
 
 [node name="Tierra_64_17_-1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=459085139]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 3.4287853, -9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("438_byjsh")
 
 [node name="Tierra_64_18_-1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1455876969]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 1.997679, -9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("439_ikxft")
 
 [node name="Tierra_64_17_-2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=90462082]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 3.0562587, -27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("440_ws0yh")
 
 [node name="Tierra_64_18_-2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=697859749]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 0.68433255, -27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("441_ismip")
 
 [node name="Tierra_64_17_-3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1142392754]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 1.5229023, -45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("442_mi32o")
 
 [node name="Tierra_64_17_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1154685508]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 0.8170778, -63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("443_0naub")
 
 [node name="Tierra_64_17_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=813132207]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 0.31625935, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("444_cd5jb")
 
 [node name="Tierra_64_18_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1246907163]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 0.1860294, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("445_ndt1i")
 
 [node name="Tierra_64_17_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=287914497]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 0.15186392, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("446_16wel")
 
 [node name="Tierra_64_18_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=217492546]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 0.36380717, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("447_qp2kj")
 
 [node name="Tierra_64_19_-1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1896178563]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 0.16204742, -9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("448_061nm")
 
 [node name="Tierra_64_19_-2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1152867496]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 0.1402183, -27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("449_tl78i")
 
 [node name="Tierra_64_19_-3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1009535199]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 0.19184403, -45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("450_d8rbb")
 
 [node name="Tierra_64_19_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1533160644]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 0.19762543, -63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("451_mihyc")
 
 [node name="Tierra_64_18_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=887272951]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 0.16286348, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("452_wnphn")
 
 [node name="Tierra_64_19_-5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1701655398]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 0.47568184, -81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("453_20x3c")
 
 [node name="Tierra_64_19_-6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=596464353]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351, 1.7182559, -99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("454_j81v4")
 
 [node name="Tierra_65_13_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1955115088]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 3.1259713, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("455_b3gxb")
 
 [node name="Tierra_65_14_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1457692346]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 2.9320555, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("456_dk8cw")
 
 [node name="Tierra_65_13_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=554070932]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 3.090505, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("457_uafx1")
 
 [node name="Tierra_65_14_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=974906150]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 2.879258, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("458_q5egp")
 
 [node name="Tierra_65_13_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1458343236]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 2.8796134, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("459_oo2ar")
 
 [node name="Tierra_65_14_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2036199498]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 2.6500435, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("460_2ifg4")
 
 [node name="Tierra_65_13_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1003888353]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 0.6989598, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("461_wkd1h")
 
 [node name="Tierra_65_14_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=762882607]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 0.23571157, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("462_x373a")
 
 [node name="Tierra_65_14_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=699826862]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 0.20105448, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("463_dtvrf")
 
 [node name="Tierra_65_13_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1967796635]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 0.4032027, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("464_5x872")
 
 [node name="Tierra_65_13_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1894961924]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243, 0.9714062, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("465_7tosm")
 
 [node name="Tierra_65_14_-12" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2079772475]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 261, 1.6810586, -207)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("466_mbnws")
 
 [node name="Tierra_65_15_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1167481204]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 1.8325303, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("467_gvmou")
 
 [node name="Tierra_65_15_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=785256692]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 1.9441978, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("468_ckt5e")
 
 [node name="Tierra_65_15_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2038416093]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 0.52961135, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("469_dwter")
 
 [node name="Tierra_65_16_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=535831497]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 0.1834452, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("470_cnruq")
 
 [node name="Tierra_65_16_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=284046600]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 0.9772971, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("471_kp3ce")
 
 [node name="Tierra_65_15_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1807910401]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 0.2365403, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("472_y1ua8")
 
 [node name="Tierra_65_15_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=2001931633]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279, 0.389753, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("473_u273f")
 
 [node name="Tierra_65_16_-11" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=265128685]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 2.9946637, -189)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("474_0kc4j")
 
 [node name="Tierra_65_17_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1398137615]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 0.27830005, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("475_me60o")
 
 [node name="Tierra_65_18_-7" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1211125379]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 1.5722054, -117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("476_y2ao6")
 
 [node name="Tierra_65_17_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=290091477]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 0.1562093, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("477_asu8h")
 
 [node name="Tierra_65_18_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1901967495]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333, 1.8454988, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("478_fcbbl")
 
 [node name="Tierra_65_16_-8" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1842089424]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 297, 0.15970106, -135)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("479_brt83")
 
 [node name="Tierra_65_17_-9" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1409810063]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 0.6420988, -153)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("480_mrh1a")
 
 [node name="Tierra_65_17_-10" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=41912276]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 315, 3.0256093, -171)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("481_pp2vy")
 
 [node name="Tierra_73_20_6" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1061355258]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 1.392435, 117)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("482_abdr2")
 
 [node name="Tierra_73_20_5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1238973830]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 1.3498509, 99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("483_5w38u")
 
 [node name="Tierra_73_21_5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=841897517]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 387, 0.17088552, 99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("484_31bwx")
 
 [node name="Tierra_73_20_4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=945027720]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 0.6210207, 81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("485_8h5j4")
 
 [node name="Tierra_73_21_4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1682279871]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 387, 0.1416112, 81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("486_d5kay")
 
 [node name="Tierra_73_21_3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1003697576]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 387, 0.601252, 63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("487_4emrb")
 
 [node name="Tierra_73_20_3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1197909226]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 0.18258913, 63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("488_xuet6")
 
 [node name="Tierra_73_20_2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1150008288]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 0.58781713, 45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("489_l6o41")
 
 [node name="Tierra_73_21_2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=650519768]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 387, 0.94762266, 45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("490_kehnh")
 
 [node name="Tierra_73_20_1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=906390754]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 0.4204564, 27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("491_8rjv4")
 
 [node name="Tierra_73_21_1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=633107278]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 387, 2.78192, 27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("492_w774v")
 
 [node name="Tierra_73_20_0" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=835250037]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 0.15127127, 9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("493_o8m2m")
 
 [node name="Tierra_73_21_0" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=197076017]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 387, 2.7486994, 9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("494_bnr3f")
 
 [node name="Tierra_73_22_5" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=713155438]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 405, 2.3592343, 99)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("495_mh05y")
 
 [node name="Tierra_73_22_4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=230999661]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 405, 2.6455054, 81)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("496_7lchn")
 
 [node name="Tierra_74_20_-1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=739110465]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 0.35981753, -9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("497_wi5wb")
 
 [node name="Tierra_74_21_-1" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1842407573]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 387, 2.5731478, -9)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("498_8tabq")
 
 [node name="Tierra_74_20_-2" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=478307714]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 1.1508243, -27)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("499_4vi0v")
 
 [node name="Tierra_74_20_-3" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=179213758]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 1.4695597, -45)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("500_paryh")
 
 [node name="Tierra_74_20_-4" type="MultiMeshInstance3D" parent="Suelo/ArtRoot/PastoSembrado" unique_id=1675321816]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369, 1.4401532, -63)
 cast_shadow = 0
 gi_mode = 0
-visibility_range_end = 42.0
-visibility_range_end_margin = 4.0
+visibility_range_end = 64.0
 multimesh = ExtResource("501_2ay0m")
 
 [node name="ColisionCalles" type="StaticBody3D" parent="Suelo" unique_id=1871896242]
