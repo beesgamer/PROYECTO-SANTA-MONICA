@@ -26,6 +26,7 @@
 [ext_resource type="PackedScene" path="res://world/santa_monica/detalle_calles.tscn" id="detalle_calles"]
 [ext_resource type="PackedScene" path="res://world/santa_monica/zone_04_poniente.tscn" id="zone_04_poniente"]
 [ext_resource type="PackedScene" path="res://world/santa_monica/zone_05_santa_ana.tscn" id="zone_05_santa_ana"]
+[ext_resource type="PackedScene" uid="uid://dvycemegye4ar" path="res://world/santa_monica/oclusores.tscn" id="oclusores"]
 
 [sub_resource type="Gradient" id="Gradient_grade"]
 offsets = PackedFloat32Array(0, 0.25, 0.5, 0.75, 1)
@@ -148,6 +149,8 @@ exposure_max_night = 393.46
 [node name="Zone04Poniente" parent="." unique_id=284068744 instance=ExtResource("zone_04_poniente")]
 
 [node name="Zone05SantaAna" parent="." unique_id=310510983 instance=ExtResource("zone_05_santa_ana")]
+
+[node name="Oclusores" parent="." unique_id=1285884624 instance=ExtResource("oclusores")]
 
 [node name="DetalleCalles" parent="." unique_id=941618063 instance=ExtResource("detalle_calles")]
 

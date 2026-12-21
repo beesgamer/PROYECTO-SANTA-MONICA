@@ -140,7 +140,7 @@ Adoquín hexagonal, losetas de colores y adocreto en la plaza y las banquetas nu
 ## 9. Rendimiento para sostener la densidad
 
 GTA VI va a 30 FPS en consola; para 60 con todo lo anterior hace falta:
-1. **Oclusión** (`OccluderInstance3D`): hoy **no hay ninguna**. Hornear oclusores por manzana (cajas de los volúmenes genéricos: baratas y conservadoras) y activar `rendering/occlusion_culling/use_occlusion_culling`. En calles encajonadas debería quitar entre la mitad y dos tercios de las llamadas de dibujo.
+1. **Oclusión** (`OccluderInstance3D`): **hecho el 21/12/2026** en las zonas 1–5 (`tools/build_oclusores.gd`; resultados en `docs/REPORTE_PROYECTO.md` §5). Los draw calls de cámara bajaron a la mitad, pero las sombras, que la oclusión no toca, son ahora la mayor parte. Plan original: Hornear oclusores por manzana (cajas de los volúmenes genéricos: baratas y conservadoras) y activar `rendering/occlusion_culling/use_occlusion_culling`. En calles encajonadas debería quitar entre la mitad y dos tercios de las llamadas de dibujo.
 2. Simulación por niveles para tráfico y peatones (§3.1): nodos solo cerca.
 3. Impostores para coches y gente de lejos (`*_lejos`, como los árboles).
 4. Medir en Windows con **Direct3D 12**: es el controlador de Windows del proyecto (`driver.windows="d3d12"`) y nunca se ha probado.

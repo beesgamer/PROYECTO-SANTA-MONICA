@@ -126,6 +126,19 @@ Meta: 60 FPS a 1080p. Medido a 2912×1489 en la M5, recorriendo el circuito de l
 - Hubo picos aislados de 76–134 ms en cuadros sueltos, al arrancar y al entrar a zonas nuevas, probablemente compilación de sombreadores.
 - La VRAM y la RAM no cambian entre zonas porque todo está cargado desde el principio.
 - No se ha medido en PC con Windows ni en consola.
+
+**Oclusión de cámara (21 de diciembre).** `Oclusores` en el nivel: 19,470 cajas de `tools/build_oclusores.gd` dentro de los volúmenes macizos de las zonas 1–5 (portales, pasajes, locales abiertos, plaza, Teatro e interiores quedan fuera). Se activa en `GraphicsSettings` (`use_occlusion_culling`), sin tocar `project.godot`. Medido en el mismo recorrido de 2.4 km a 12 m/s y 1920×1080 en AUTO, **alternando sin y con oclusión cada segundo en la misma pasada** (dos pasadas seguidas daban hasta 1 ms de diferencia por la temperatura de la máquina, más que el efecto medido):
+
+| Zona | Oclusión | FPS | GPU media / p95 | Draw calls total media / p95 / máx | de cámara media / máx | de sombras media | Primitivas total / de cámara |
+|---|---|---|---|---|---|---|---|
+| Centro | No | 81.5 | 12.16 / 14.20 ms | 1,230 / 1,769 / 1,979 | 508 / 947 | 681 | 1.38 M / 0.43 M |
+| Centro | **Sí** | **84.8** | **11.73 / 13.35 ms** | **999 / 1,634 / 1,976** | **270 / 541** | 688 | **1.25 M / 0.27 M** |
+| 05_04 | No | 88.2 | 11.16 / 12.74 ms | 431 / 991 / 1,263 | 241 / 743 | 149 | 0.45 M / 0.25 M |
+| 05_04 | **Sí** | **90.1** | **10.83 / 12.20 ms** | **297 / 673 / 1,041** | **106 / 357** | 150 | **0.36 M / 0.16 M** |
+
+- Draw calls de cámara: −47 % en el Centro y −56 % en 05_04. El total baja menos (−19 % y −31 %) y el máximo del Centro no cambia, porque lo ponen las sombras, que la oclusión no toca.
+- CPU de render: +0.1 ms (el trazado de rayos del búfer de oclusión). VRAM y RAM: sin cambio.
+- **Comprobado que no desaparece nada:** 104 vistas fijas alrededor de la plaza y los portales y 6 giros de esquina, renderizados sin y con oclusión con la escena congelada y comparados píxel a píxel. 80 vistas salen idénticas; en el resto quedan como mucho 136 píxeles sueltos de ruido temporal en bordes. Los giros dan 0 píxeles distintos salvo cuando la cámara de prueba atraviesa un muro, cosa que en juego impide el brazo de cámara. Capturas: `docs/comparativas/2026-12-21_oclusion_esquinas.jpg`.
 - El límite es la GPU: conviene pedir siempre que se mida antes y después, con la cámara en movimiento.
 
 ## 6. Qué falta, por secciones
@@ -177,7 +190,7 @@ Actualizado el 21/12/2026 con el análisis del gameplay de GTA VI. Las solucione
 3. Minimapa que se aleja con la velocidad y nombre de la calle al entrar en ella (§8).
 
 **7. Rendimiento y plataformas**
-1. Oclusión de cámara: el nivel no tiene ningún `OccluderInstance3D` (§9). Es lo primero, porque sostiene toda la densidad nueva.
+1. (Hecho 21/12) Oclusión de cámara en las zonas 1–5. **Siguiente:** recortar las llamadas de sombra (~680 por cuadro en el Centro, más de la mitad del total), que la oclusión no reduce: sin sombra en detalles pequeños y cascadas lejanas más baratas.
 2. Simulación por niveles e impostores para coches y gente lejanos (§9).
 3. Pruebas en un PC con Windows (Direct3D 12) y en consola: todavía no se ha hecho ninguna.
 4. Conducir de verdad por las tres zonas: ningún lote de calles se ha probado con un vehículo en marcha. Además, 16 posiciones de la red chocan contra `Block_Centro_PlazaPrincipal`.
@@ -219,6 +232,7 @@ Actualizado el 21/12/2026 con el análisis del gameplay de GTA VI. Las solucione
   - No guardar `santa_monica_alpha.tscn` con `PackedScene.pack()` desde un script: se edita como texto.
   - Al pedir otro sector vestido, crear su propio `datos/sector_XX_YY` y añadirlo a `ZONAS_NUEVAS` en `preparar_ciudad.py`; no regenerar `mapa.json`, que reordena las manzanas de las zonas 1–3.
   - Recorrer `WaypointGraph` con `get_links_near()`, nunca la lista `links` entera.
+  - Después de cambiar edificios o colisiones de cualquier zona (lotes de calle, `place_calle.gd`, `build_sector.gd`), volver a ejecutar `tools/build_oclusores.gd`: los oclusores se sacan de la colisión real.
 
 ## 8. Cómo escribir un buen prompt para este proyecto
 
@@ -265,7 +279,7 @@ Haz una copia de seguridad antes de empezar.
 
 1. (Hecho) Repositorio Git local. Falta una copia fuera de la computadora.
 2. Jugar una partida completa en AUTO, conduciendo por las tres zonas, y anotar fallos.
-3. Oclusión de cámara, para tener margen de GPU antes de añadir densidad.
+3. (Hecho) Oclusión de cámara. Sigue: recortar los draw calls de sombras.
 4. Tráfico en toda la red y coches estacionados.
 5. Rebote de luz falso y oclusión horneada en las fachadas.
 6. Puntos de escena y grupos de gente.

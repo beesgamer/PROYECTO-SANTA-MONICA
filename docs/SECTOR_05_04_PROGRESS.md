@@ -32,6 +32,8 @@ herramientas de calle a las zonas 4 y 5 (ver «Herramientas pendientes»).
 4. `preparar_ciudad.py` y `build_ciudad.gd`: la ciudad lee `ZONAS_NUEVAS` (preparar_ciudad.py) para recortarse y unir
    `RoadGraph` (red de `mapa.json` + sector + ciudad).
 
+5. `build_oclusores.gd` (oclusores de cámara de las zonas 1–5, desde la colisión real): repetir tras cada lote.
+
 Respaldo del nivel anterior: `tools/la_piedad/respaldo_antes_sector_05_04/`.
 
 ## Comprobado

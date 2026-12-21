@@ -57,6 +57,10 @@ var gpu_ms: float = 0.0
 
 var _detail: DetailRanges
 var _gpu_average: float = 0.0
+## Oclusión de cámara: los `OccluderInstance3D` de `Oclusores` (tools/build_oclusores.gd) ocultan lo que queda
+## detrás de las manzanas. Se activa aquí, en el viewport, sin tocar project.godot.
+@export var use_occlusion_culling: bool = true
+
 var _cooldown: float = 0.0
 var _auto_step: int = 0
 var _shadow_quality: RenderingServer.ShadowQuality = RenderingServer.SHADOW_QUALITY_SOFT_LOW
@@ -70,6 +74,7 @@ func _ready() -> void:
 	add_to_group(&"graphics_settings")
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	RenderingServer.viewport_set_measure_render_time(get_viewport().get_viewport_rid(), true)
+	get_viewport().use_occlusion_culling = use_occlusion_culling
 	EventBus.graphics_quality_requested.connect(_on_quality_requested)
 	get_viewport().size_changed.connect(_on_viewport_resized)
 	var config: ConfigFile = ConfigFile.new()
