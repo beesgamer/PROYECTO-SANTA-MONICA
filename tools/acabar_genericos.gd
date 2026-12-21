@@ -9,7 +9,10 @@ extends SceneTree
 ## mallas ya acabadas (metadato "acabado"). --forzar rehace solo los muros: en Detalles duplicaría los marcos.
 
 const MESHES: String = "res://world/santa_monica/meshes/"
-const ZONES: Dictionary[String, String] = {"centro": "zone_01_centro", "cuestas": "zone_02_cuestas", "ribera": "zone_03_ribera_puente"}
+const ZONES: Dictionary[String, String] = {"centro": "zone_01_centro", "cuestas": "zone_02_cuestas", "ribera": "zone_03_ribera_puente",
+	"poniente": "zone_04_poniente", "santaana": "zone_05_santa_ana"}
+## Carpetas de mallas: las de las zonas 1 a 3 y las del sector 05_04 (tools/build_sector.gd).
+const MESH_FOLDERS: PackedStringArray = ["res://world/santa_monica/meshes/", "res://world/santa_monica/meshes/sector_05_04/"]
 const GENERIC: String = "res://assets/materials/world/fachada_generica.tres"
 const GLASS: Vector3 = Vector3(0.17, 0.2, 0.24)
 const DOOR: Vector3 = Vector3(0.33, 0.22, 0.15)
@@ -48,33 +51,45 @@ func _run() -> void:
 	await physics_frame
 	await physics_frame
 	_space = root.world_3d.direct_space_state
-	var regex: RegEx = RegEx.create_from_string("^block_(centro|cuestas|ribera)_\\d+(_detalles)?$")
+	var regex: RegEx = RegEx.create_from_string("^block_(centro|cuestas|ribera|poniente|santaana)_\\d+(_detalles)?$")
 	var done: int = 0
 	var frames: int = 0
-	for file: String in DirAccess.get_files_at(MESHES):
-		var found: RegExMatch = regex.search(file.get_basename())
-		if found == null:
-			continue
-		var mesh: ArrayMesh = load(MESHES + file) as ArrayMesh
-		if mesh == null or mesh.get_surface_count() == 0 or (mesh.has_meta(&"acabado") and not force):
-			continue
-		var places: Dictionary[String, Vector3] = zones[found.get_string(1)].get_meta(&"places")
-		var origin: Vector3 = places[file.get_basename().trim_suffix("_detalles")]
-		var is_details: bool = not found.get_string(2).is_empty()
-		if is_details and mesh.has_meta(&"acabado"):
-			continue
-		var finished: ArrayMesh = ArrayMesh.new()
-		for surface: int in mesh.get_surface_count():
-			if is_details:
-				frames += _add_details(mesh, surface, origin, finished)
-			else:
-				_add_walls(mesh, surface, origin, finished)
-		finished.set_meta(&"acabado", true)
-		finished.resource_name = mesh.resource_name
-		ResourceSaver.save(finished, MESHES + file, ResourceSaver.FLAG_COMPRESS)
-		done += 1
+	for folder: String in MESH_FOLDERS:
+		for file: String in DirAccess.get_files_at(folder):
+			var found: RegExMatch = regex.search(file.get_basename())
+			if found == null or not zones.has(found.get_string(1)):
+				continue
+			var result: Array[int] = _finish(folder + file, found, zones, force)
+			done += result[0]
+			frames += result[1]
 	print("acabados %d volúmenes, %d vanos con marco" % [done, frames])
 	quit()
+
+
+## Acaba una malla: [1 si se guardó, vanos con marco].
+func _finish(path: String, found: RegExMatch, zones: Dictionary[String, Node3D], force: bool) -> Array[int]:
+	var mesh: ArrayMesh = load(path) as ArrayMesh
+	if mesh == null or mesh.get_surface_count() == 0 or (mesh.has_meta(&"acabado") and not force):
+		return [0, 0]
+	var places: Dictionary[String, Vector3] = zones[found.get_string(1)].get_meta(&"places")
+	var block_name: String = path.get_file().get_basename().trim_suffix("_detalles")
+	if not places.has(block_name):
+		return [0, 0]
+	var origin: Vector3 = places[block_name]
+	var is_details: bool = not found.get_string(2).is_empty()
+	if is_details and mesh.has_meta(&"acabado"):
+		return [0, 0]
+	var frames: int = 0
+	var finished: ArrayMesh = ArrayMesh.new()
+	for surface: int in mesh.get_surface_count():
+		if is_details:
+			frames += _add_details(mesh, surface, origin, finished)
+		else:
+			_add_walls(mesh, surface, origin, finished)
+	finished.set_meta(&"acabado", true)
+	finished.resource_name = mesh.resource_name
+	ResourceSaver.save(finished, path, ResourceSaver.FLAG_COMPRESS)
+	return [1, frames]
 
 
 func _ground_at(point: Vector3) -> float:

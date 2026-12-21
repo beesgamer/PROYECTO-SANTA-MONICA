@@ -10,9 +10,10 @@ extends Node3D
 
 const ROAD_GROUP: StringName = &"road_graph"
 
-## Lo más lejos (m) que puede empezar una conexión que corte un tramo, y desnivel entre dos calles distintas.
-const LINK_REACH: float = 40.0
+## Desnivel (m) a partir del cual dos calles que se cruzan en planta son distintas (puente y calle de abajo).
 const LEVEL_GAP: float = 4.0
+## Lado (m) de las celdas del índice de conexiones: la red de toda la ciudad tiene decenas de miles.
+const CELL_SIZE: float = 64.0
 
 @export var points: PackedVector3Array = PackedVector3Array()
 @export var links: PackedInt32Array = PackedInt32Array()
@@ -20,6 +21,9 @@ const LEVEL_GAP: float = 4.0
 @export var footpaths: PackedVector3Array = PackedVector3Array()
 
 var _astar: AStar3D
+## Celda → índices de las conexiones (parejas de `links`) que la tocan.
+var _cells: Dictionary[Vector2i, PackedInt32Array] = {}
+var _cells_ready: bool = false
 
 
 func get_neighbors(index: int) -> PackedInt64Array:
@@ -35,14 +39,55 @@ func find_closest(location: Vector3) -> int:
 func is_crossed_by(from: Vector3, to: Vector3) -> bool:
 	var a: Vector2 = Vector2(from.x, from.z)
 	var b: Vector2 = Vector2(to.x, to.z)
-	for pair: int in floori(links.size() / 2.0):
+	for pair: int in _pairs_in(Rect2(a, Vector2.ZERO).expand(b)):
 		var c: Vector3 = points[links[pair * 2]]
-		if absf(c.x - from.x) > LINK_REACH or absf(c.z - from.z) > LINK_REACH or absf(c.y - from.y) > LEVEL_GAP:
+		if absf(c.y - from.y) > LEVEL_GAP:
 			continue
 		var d: Vector3 = points[links[pair * 2 + 1]]
 		if Geometry2D.segment_intersects_segment(a, b, Vector2(c.x, c.z), Vector2(d.x, d.z)) != null:
 			return true
 	return false
+
+
+## Conexiones (índices de pareja: puntos `links[i * 2]` y `links[i * 2 + 1]`) a menos de `radius` de `center`, en planta.
+## Puede incluir alguna un poco más lejana: sirve para descartar rápido, no para medir.
+func get_links_near(center: Vector3, radius: float) -> PackedInt32Array:
+	return _pairs_in(Rect2(center.x - radius, center.z - radius, radius * 2.0, radius * 2.0))
+
+
+func _pairs_in(area: Rect2) -> PackedInt32Array:
+	_build_cells()
+	var found: PackedInt32Array = PackedInt32Array()
+	var low: Vector2i = Vector2i((area.position / CELL_SIZE).floor())
+	var high: Vector2i = Vector2i((area.end / CELL_SIZE).floor())
+	var single: bool = low == high
+	for cell_x: int in range(low.x, high.x + 1):
+		for cell_y: int in range(low.y, high.y + 1):
+			var cell: PackedInt32Array = _cells.get(Vector2i(cell_x, cell_y), PackedInt32Array())
+			if single:
+				return cell
+			for pair: int in cell:
+				if not found.has(pair):
+					found.append(pair)
+	return found
+
+
+## Una conexión entra en todas las celdas que toca su rectángulo.
+func _build_cells() -> void:
+	if _cells_ready:
+		return
+	_cells_ready = true
+	for pair: int in floori(links.size() / 2.0):
+		var c: Vector3 = points[links[pair * 2]]
+		var d: Vector3 = points[links[pair * 2 + 1]]
+		var low: Vector2i = Vector2i((Vector2(minf(c.x, d.x), minf(c.z, d.z)) / CELL_SIZE).floor())
+		var high: Vector2i = Vector2i((Vector2(maxf(c.x, d.x), maxf(c.z, d.z)) / CELL_SIZE).floor())
+		for cell_x: int in range(low.x, high.x + 1):
+			for cell_y: int in range(low.y, high.y + 1):
+				var key: Vector2i = Vector2i(cell_x, cell_y)
+				if not _cells.has(key):
+					_cells[key] = PackedInt32Array()
+				_cells[key].append(pair)
 
 
 ## Punto al que conducir desde `from` para llegar a `to` siguiendo la red: el que queda

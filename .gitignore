@@ -10,3 +10,7 @@ override.cfg
 # Fotos de referencia (750 MB) y respaldos internos de los generadores: solo en el disco
 /refs/
 /tools/la_piedad/respaldo_*/
+
+# Intermedios del blocking de la ciudad (se regeneran con preparar_ciudad.py)
+/tools/la_piedad/datos_ciudad/ciudad.bin
+/tools/la_piedad/datos_ciudad/ciudad.json

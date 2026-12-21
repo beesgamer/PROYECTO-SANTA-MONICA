@@ -125,7 +125,8 @@ func _draw() -> void:
 
 ## Calles cercanas, recortadas al círculo del radar.
 func _add_roads(batch: ShapeBatch, middle: Vector2) -> void:
-	for pair: int in floori(_road_graph.links.size() / 2.0):
+	# Solo las del índice cercano: la red de toda la ciudad tiene decenas de miles de tramos.
+	for pair: int in _road_graph.get_links_near(_center, range_meters * 1.5):
 		_add_road(batch, middle, _road_graph.points[_road_graph.links[pair * 2]], _road_graph.points[_road_graph.links[pair * 2 + 1]], ROAD_WIDTH)
 	for pair: int in floori(_road_graph.footpaths.size() / 2.0):
 		_add_road(batch, middle, _road_graph.footpaths[pair * 2], _road_graph.footpaths[pair * 2 + 1], ROAD_WIDTH * FOOTPATH_SCALE)

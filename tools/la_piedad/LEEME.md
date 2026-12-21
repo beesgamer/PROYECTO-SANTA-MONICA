@@ -18,6 +18,19 @@
 
 Origen (0, 0, 0): 20.3410° N, 102.0204° O, a 1668.5 m. X = este, Z = sur, 1 unidad = 1 m.
 
+## Blocking de toda la ciudad
+
+Alrededor de las tres zonas vestidas, sin tocarlas: La Piedad, la periferia y Santa Ana Pacueco (10.2 × 8.8 km).
+
+1. `uv run --python 3.12 --with "shapely>=2.1" --with numpy --with scipy --with pillow python tools/la_piedad/preparar_ciudad.py` (~80 s) crea `datos_ciudad/ciudad.json` y `ciudad.bin` (240 MB, ignorados en Git).
+2. `godot --headless --path . -s res://tools/build_ciudad.gd` (~2 s) escribe `world/santa_monica/ciudad/` y actualiza el nivel (nodo `Ciudad`, muros del borde y `RoadGraph`). Siempre después de `build_puentes.gd`.
+
+Fuentes en `datos_ciudad/` (recuadro 20.300–20.380 N, 102.075–101.975 O): `osm.json` (Overpass), `edificios.json` (Overture, tema *buildings*) y `relieve/` (Terrain Tiles z15). Para actualizarlas, volver a descargar ese recuadro con el mismo formato. Copia del nivel anterior: `respaldo_antes_ciudad/`.
+
+## Resto del sector 05_04 (zonas 4 y 5)
+
+`preparar_sector.py` (mismo entorno que el blocking) crea `datos/sector_05_04.json/.bin` con el formato de `mapa.json`; `godot --headless --path . -s res://tools/build_sector.gd -- --force` monta `zone_04_poniente` y `zone_05_santa_ana`. Después, `preparar_ciudad.py` y `build_ciudad.gd`. Orden completo y estado: `docs/SECTOR_05_04_PROGRESS.md`.
+
 ## Fuentes y créditos obligatorios
 
 - Calles, plaza y Santuario: © colaboradores de OpenStreetMap (ODbL).

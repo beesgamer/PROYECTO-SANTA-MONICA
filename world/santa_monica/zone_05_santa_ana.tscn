@@ -1,0 +1,1476 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/materials/streets/asfalto_escaneado.tres" id="1_1gll1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0611.res" id="1_22nq0"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0612.res" id="2_ldodk"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0613.res" id="3_v13pm"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0712.res" id="4_1gll1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0713.res" id="5_2o7x5"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0812.res" id="6_w0kmk"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0813.res" id="7_socrt"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0912.res" id="8_bqhnd"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0913.res" id="9_tnicm"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1011.res" id="10_s0o04"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1012.res" id="11_bptn7"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1013.res" id="12_dseq4"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1105.res" id="13_pg0ev"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1110.res" id="14_3cir8"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1111.res" id="15_iap0y"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1112.res" id="16_f2cj5"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1113.res" id="17_o78ln"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1205.res" id="18_43qkb"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1206.res" id="19_effyb"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1210.res" id="20_isiwk"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1211.res" id="21_581j3"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1212.res" id="22_qrs88"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1213.res" id="23_38yso"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0611.res" id="24_7lnau"]
+[ext_resource type="Material" path="res://assets/materials/streets/calles_suelo_banqueta.tres" id="25_2o7x5"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0612.res" id="25_s2sx3"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0613.res" id="26_k30p7"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0711.res" id="27_noleg"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0712.res" id="28_0v1mq"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0713.res" id="29_6ul2q"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0812.res" id="30_fgjnf"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0813.res" id="31_5xcht"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0912.res" id="32_fdjgj"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0913.res" id="33_xarjk"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1011.res" id="34_y24ru"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1012.res" id="35_p4ak1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1013.res" id="36_oqf8p"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1105.res" id="37_vpyu6"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1110.res" id="38_6j75i"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1111.res" id="39_decv5"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1112.res" id="40_axavf"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1113.res" id="41_s26qt"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1205.res" id="42_ocuie"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1206.res" id="43_c7smx"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1210.res" id="44_fjvle"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1211.res" id="45_eqfi4"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1212.res" id="46_qj0sg"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1213.res" id="47_s6yvk"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0512.res" id="48_nl306"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0513.res" id="49_ajtkk"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0611.res" id="50_6am5v"]
+[ext_resource type="Material" path="res://assets/materials/world/pasto_suelo.tres" id="50_w0kmk"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0612.res" id="51_cbn1f"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0613.res" id="52_ctgn3"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0712.res" id="53_pkl08"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0713.res" id="54_ke52s"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1104.res" id="55_6du3e"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1105.res" id="56_yr4h1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1106.res" id="57_3u41d"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1204.res" id="58_4cwwq"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1205.res" id="59_rgyqb"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1206.res" id="60_batwa"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1208.res" id="61_yufy1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/santaana_pintura.res" id="62_u43hn"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0611_col.res" id="63_qm04n"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0612_col.res" id="64_a0few"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0613_col.res" id="65_g0dp8"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0712_col.res" id="66_r3fln"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0713_col.res" id="67_fhfpk"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0812_col.res" id="68_tgegu"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0813_col.res" id="69_j2ak6"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0912_col.res" id="70_dnpe0"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_0913_col.res" id="71_3ljdw"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1011_col.res" id="72_2ghvu"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1012_col.res" id="73_fm7t3"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1013_col.res" id="74_yk1mr"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1105_col.res" id="75_bmxcf"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1110_col.res" id="76_xdi4p"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1111_col.res" id="77_20ni3"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1112_col.res" id="78_qb2vo"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1113_col.res" id="79_yauqf"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1205_col.res" id="80_3erx0"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1206_col.res" id="81_cib2t"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1210_col.res" id="82_uehk6"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1211_col.res" id="83_mtlpl"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1212_col.res" id="84_gcrgu"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_asfalto_1213_col.res" id="85_l3a01"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0611_col.res" id="86_ixei0"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0612_col.res" id="87_hf6yv"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0613_col.res" id="88_f1gn8"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0711_col.res" id="89_1clwc"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0712_col.res" id="90_r7kgo"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0713_col.res" id="91_vhe8u"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0812_col.res" id="92_nnir8"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0813_col.res" id="93_2uuhp"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0912_col.res" id="94_qulab"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_0913_col.res" id="95_7b6ao"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1011_col.res" id="96_4veac"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1012_col.res" id="97_cwaoq"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1013_col.res" id="98_uyps7"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1105_col.res" id="99_og7hs"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1110_col.res" id="100_dfg4n"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1111_col.res" id="101_1w5hv"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1112_col.res" id="102_qn2wg"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1113_col.res" id="103_4kitk"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1205_col.res" id="104_u2w0v"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1206_col.res" id="105_5fr23"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1210_col.res" id="106_1r5rw"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1211_col.res" id="107_ive8m"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1212_col.res" id="108_tytjk"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_banquetas_1213_col.res" id="109_yvlev"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0512_col.res" id="110_erhxi"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0513_col.res" id="111_sffww"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0611_col.res" id="112_jhs74"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0612_col.res" id="113_60q8k"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0613_col.res" id="114_hxcoo"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0712_col.res" id="115_owgev"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_0713_col.res" id="116_lw61v"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1104_col.res" id="117_lmp3w"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1105_col.res" id="118_4ev2m"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1106_col.res" id="119_m6kr0"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1204_col.res" id="120_15elc"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1205_col.res" id="121_eyynq"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1206_col.res" id="122_okpnd"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_tierra_1208_col.res" id="123_vpj35"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_01.res" id="124_ke6dy"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_01_detalles.res" id="125_r4d3q"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_01_col.res" id="126_l0smu"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_02.res" id="127_1c2ao"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_02_detalles.res" id="128_d76pv"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_02_col.res" id="129_thpgh"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_03.res" id="130_oo0h1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_03_detalles.res" id="131_cor7t"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_03_col.res" id="132_mccwn"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_04.res" id="133_g65ec"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_04_detalles.res" id="134_rpeie"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_04_col.res" id="135_g513c"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_05.res" id="136_suo23"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_05_detalles.res" id="137_vdjcy"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_05_col.res" id="138_jwi6k"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_06.res" id="139_bjq3j"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_06_detalles.res" id="140_m6nqy"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_06_col.res" id="141_oesw7"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_07.res" id="142_ty2nr"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_07_detalles.res" id="143_k1e4o"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_07_col.res" id="144_8pwda"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_08.res" id="145_r7aep"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_08_detalles.res" id="146_1pd5i"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_08_col.res" id="147_kspt3"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_09.res" id="148_atqwg"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_09_detalles.res" id="149_a0c0s"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_09_col.res" id="150_rlyka"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_10.res" id="151_rdyip"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_10_detalles.res" id="152_w6yba"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_10_col.res" id="153_k3i1g"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_11.res" id="154_q0gbn"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_11_detalles.res" id="155_8n2aj"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_11_col.res" id="156_yk1of"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_12.res" id="157_0ukt2"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_12_detalles.res" id="158_xu0y3"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_12_col.res" id="159_eimts"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_13.res" id="160_8xnvo"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_13_detalles.res" id="161_84xrf"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_13_col.res" id="162_dneya"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_14.res" id="163_3726r"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_14_detalles.res" id="164_wu7g5"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_14_col.res" id="165_0vmd8"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_15.res" id="166_s565n"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_15_detalles.res" id="167_h60qm"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_15_col.res" id="168_vj1qf"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_16.res" id="169_wde81"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_16_detalles.res" id="170_rg18c"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_16_col.res" id="171_ceyc8"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_17.res" id="172_yjlsp"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_17_detalles.res" id="173_qwfwf"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_17_col.res" id="174_4rhxw"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_18.res" id="175_5ke04"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_18_detalles.res" id="176_ddw5d"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_18_col.res" id="177_0pv6j"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_19.res" id="178_xbuxo"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_19_detalles.res" id="179_au2st"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_19_col.res" id="180_hccds"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_20.res" id="181_oy0xu"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_20_detalles.res" id="182_ojk28"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_20_col.res" id="183_2a7fp"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_arbol_a.res" id="187_v13pm"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_arbol_a_lejos.res" id="188_1gll1"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_arbol_b.res" id="189_2o7x5"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_troncos_0513_col.res" id="189_r1kmm"]
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_arbol_b_lejos.res" id="190_w0kmk"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_troncos_0611_col.res" id="190_xt5rt"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_troncos_0612_col.res" id="191_ku6h5"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_troncos_1104_col.res" id="192_va7qb"]
+[ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_troncos_1105_col.res" id="193_hmics"]
+
+[sub_resource type="MultiMesh" id="MultiMesh_socrt"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("187_v13pm")
+buffer = PackedFloat32Array(-0.33323088, 0, -1.2052828, 0, 0, 1.2504997, 0, 0, 1.2052828, 0, -0.33323088, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_bqhnd"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("188_1gll1")
+buffer = PackedFloat32Array(-0.33323088, 0, -1.2052828, 0, 0, 1.2504997, 0, 0, 1.2052828, 0, -0.33323088, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_tnicm"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("187_v13pm")
+buffer = PackedFloat32Array(-0.78587234, 0, -1.4417961, 0, 0, 1.6420631, 0, 0, 1.4417961, 0, -0.78587234, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_s0o04"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("188_1gll1")
+buffer = PackedFloat32Array(-0.78587234, 0, -1.4417961, 0, 0, 1.6420631, 0, 0, 1.4417961, 0, -0.78587234, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_bptn7"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("187_v13pm")
+buffer = PackedFloat32Array(0.0606096, 0, -1.6965572, 0, 0, 1.6976395, 0, 0, 1.6965572, 0, 0.0606096, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_dseq4"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("188_1gll1")
+buffer = PackedFloat32Array(0.0606096, 0, -1.6965572, 0, 0, 1.6976395, 0, 0, 1.6965572, 0, 0.0606096, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_pg0ev"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("187_v13pm")
+buffer = PackedFloat32Array(0.63956195, 0, 1.8292614, 0, 0, 1.9378433, 0, 0, -1.8292614, 0, 0.63956195, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_3cir8"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("188_1gll1")
+buffer = PackedFloat32Array(0.63956195, 0, 1.8292614, 0, 0, 1.9378433, 0, 0, -1.8292614, 0, 0.63956195, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_iap0y"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("187_v13pm")
+buffer = PackedFloat32Array(-1.4105768, 0, 1.291176, 0, 0, 1.9122925, 0, 0, -1.291176, 0, -1.4105768, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_f2cj5"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("188_1gll1")
+buffer = PackedFloat32Array(-1.4105768, 0, 1.291176, 0, 0, 1.9122925, 0, 0, -1.291176, 0, -1.4105768, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_o78ln"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("187_v13pm")
+buffer = PackedFloat32Array(-0.7739858, 0, 0.8417437, 0, 0, 1.1434975, 0, 0, -0.8417437, 0, -0.7739858, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_43qkb"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("188_1gll1")
+buffer = PackedFloat32Array(-0.7739858, 0, 0.8417437, 0, 0, 1.1434975, 0, 0, -0.8417437, 0, -0.7739858, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_effyb"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("187_v13pm")
+buffer = PackedFloat32Array(-1.531861, 0, -0.8322867, 0, 0, 1.7433586, 0, 0, 0.8322867, 0, -1.531861, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_isiwk"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("188_1gll1")
+buffer = PackedFloat32Array(-1.531861, 0, -0.8322867, 0, 0, 1.7433586, 0, 0, 0.8322867, 0, -1.531861, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_581j3"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("187_v13pm")
+buffer = PackedFloat32Array(0.95658654, 0, -1.701148, 0, 0, 1.9516563, 0, 0, 1.701148, 0, 0.95658654, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_qrs88"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("188_1gll1")
+buffer = PackedFloat32Array(0.95658654, 0, -1.701148, 0, 0, 1.9516563, 0, 0, 1.701148, 0, 0.95658654, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_38yso"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("187_v13pm")
+buffer = PackedFloat32Array(1.691378, 0, -0.45831296, 0, 0, 1.7523727, 0, 0, 0.45831296, 0, 1.691378, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_7lnau"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("188_1gll1")
+buffer = PackedFloat32Array(1.691378, 0, -0.45831296, 0, 0, 1.7523727, 0, 0, 0.45831296, 0, 1.691378, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_s2sx3"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("189_2o7x5")
+buffer = PackedFloat32Array(-1.4059943, 0, 0.6454215, 0, 0, 1.5470581, 0, 0, -0.6454215, 0, -1.4059943, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_k30p7"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("190_w0kmk")
+buffer = PackedFloat32Array(-1.4059943, 0, 0.6454215, 0, 0, 1.5470581, 0, 0, -0.6454215, 0, -1.4059943, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_noleg"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("189_2o7x5")
+buffer = PackedFloat32Array(1.348504, 0, -0.9745394, 0, 0, 1.6637878, 0, 0, 0.9745394, 0, 1.348504, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_0v1mq"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("190_w0kmk")
+buffer = PackedFloat32Array(1.348504, 0, -0.9745394, 0, 0, 1.6637878, 0, 0, 0.9745394, 0, 1.348504, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_6ul2q"]
+transform_format = 1
+instance_count = 2
+mesh = ExtResource("189_2o7x5")
+buffer = PackedFloat32Array(0.56278396, 0, -1.7203088, -5.5646057, 0, 1.8100243, 0, -0.07701254, 1.7203088, 0, 0.56278396, -6.0982666, 0.8129501, 0, -0.94694483, 5.5646057, 0, 1.2480354, 0, 0.07701242, 0.94694483, 0, 0.8129501, 6.0982666)
+
+[sub_resource type="MultiMesh" id="MultiMesh_fgjnf"]
+transform_format = 1
+instance_count = 2
+mesh = ExtResource("190_w0kmk")
+buffer = PackedFloat32Array(0.56278396, 0, -1.7203088, -5.5646057, 0, 1.8100243, 0, -0.07701254, 1.7203088, 0, 0.56278396, -6.0982666, 0.8129501, 0, -0.94694483, 5.5646057, 0, 1.2480354, 0, 0.07701242, 0.94694483, 0, 0.8129501, 6.0982666)
+
+[sub_resource type="MultiMesh" id="MultiMesh_5xcht"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("189_2o7x5")
+buffer = PackedFloat32Array(1.1079736, 0, 0.34493002, 0, 0, 1.1604233, 0, 0, -0.34493002, 0, 1.1079736, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_fdjgj"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("190_w0kmk")
+buffer = PackedFloat32Array(1.1079736, 0, 0.34493002, 0, 0, 1.1604233, 0, 0, -0.34493002, 0, 1.1079736, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_xarjk"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("189_2o7x5")
+buffer = PackedFloat32Array(1.8514774, 0, 0.48486835, 0, 0, 1.9139137, 0, 0, -0.48486835, 0, 1.8514774, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_y24ru"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("190_w0kmk")
+buffer = PackedFloat32Array(1.8514774, 0, 0.48486835, 0, 0, 1.9139137, 0, 0, -0.48486835, 0, 1.8514774, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_p4ak1"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("189_2o7x5")
+buffer = PackedFloat32Array(-1.3529652, 0, 0.55633795, 0, 0, 1.462883, 0, 0, -0.55633795, 0, -1.3529652, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_oqf8p"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("190_w0kmk")
+buffer = PackedFloat32Array(-1.3529652, 0, 0.55633795, 0, 0, 1.462883, 0, 0, -0.55633795, 0, -1.3529652, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_vpyu6"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("189_2o7x5")
+buffer = PackedFloat32Array(-1.9587953, 0, -0.3355241, 0, 0, 1.9873238, 0, 0, 0.3355241, 0, -1.9587953, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_6j75i"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("190_w0kmk")
+buffer = PackedFloat32Array(-1.9587953, 0, -0.3355241, 0, 0, 1.9873238, 0, 0, 0.3355241, 0, -1.9587953, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_decv5"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("189_2o7x5")
+buffer = PackedFloat32Array(-1.3091263, 0, -0.034390543, 0, 0, 1.309578, 0, 0, 0.034390543, 0, -1.3091263, 0)
+
+[sub_resource type="MultiMesh" id="MultiMesh_axavf"]
+transform_format = 1
+instance_count = 1
+mesh = ExtResource("190_w0kmk")
+buffer = PackedFloat32Array(-1.3091263, 0, -0.034390543, 0, 0, 1.309578, 0, 0, 0.034390543, 0, -1.3091263, 0)
+
+[node name="Zone05SantaAna" type="Node3D" unique_id=1962873419]
+
+[node name="Suelo" type="Node3D" parent="." unique_id=1880601272]
+
+[node name="ArtRoot" type="Node3D" parent="Suelo" unique_id=1441652977]
+
+[node name="Asfalto_0611" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1198966399]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("1_22nq0")
+
+[node name="Asfalto_0612" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=353902686]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("2_ldodk")
+
+[node name="Asfalto_0613" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=2054243520]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("3_v13pm")
+
+[node name="Asfalto_0712" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1789662967]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("4_1gll1")
+
+[node name="Asfalto_0713" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1360949135]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("5_2o7x5")
+
+[node name="Asfalto_0812" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=344643041]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("6_w0kmk")
+
+[node name="Asfalto_0813" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=787937752]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("7_socrt")
+
+[node name="Asfalto_0912" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=314881302]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("8_bqhnd")
+
+[node name="Asfalto_0913" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=301967835]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("9_tnicm")
+
+[node name="Asfalto_1011" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=210075000]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("10_s0o04")
+
+[node name="Asfalto_1012" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1839217450]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("11_bptn7")
+
+[node name="Asfalto_1013" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=2000724128]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("12_dseq4")
+
+[node name="Asfalto_1105" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=833999898]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("13_pg0ev")
+
+[node name="Asfalto_1110" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1129327782]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("14_3cir8")
+
+[node name="Asfalto_1111" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1488010043]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("15_iap0y")
+
+[node name="Asfalto_1112" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=2013889976]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("16_f2cj5")
+
+[node name="Asfalto_1113" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1340311655]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("17_o78ln")
+
+[node name="Asfalto_1205" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1348340573]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("18_43qkb")
+
+[node name="Asfalto_1206" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=983686575]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("19_effyb")
+
+[node name="Asfalto_1210" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=612727816]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("20_isiwk")
+
+[node name="Asfalto_1211" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=696387169]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("21_581j3")
+
+[node name="Asfalto_1212" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=709045630]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("22_qrs88")
+
+[node name="Asfalto_1213" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1721051922]
+material_override = ExtResource("1_1gll1")
+cast_shadow = 0
+mesh = ExtResource("23_38yso")
+
+[node name="Banquetas_0611" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=514557526]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("24_7lnau")
+
+[node name="Banquetas_0612" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1072956826]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("25_s2sx3")
+
+[node name="Banquetas_0613" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=87604849]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("26_k30p7")
+
+[node name="Banquetas_0711" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1442886601]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("27_noleg")
+
+[node name="Banquetas_0712" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1179047817]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("28_0v1mq")
+
+[node name="Banquetas_0713" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1326042852]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("29_6ul2q")
+
+[node name="Banquetas_0812" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1456020183]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("30_fgjnf")
+
+[node name="Banquetas_0813" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=493674807]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("31_5xcht")
+
+[node name="Banquetas_0912" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=415008544]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("32_fdjgj")
+
+[node name="Banquetas_0913" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=2043816390]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("33_xarjk")
+
+[node name="Banquetas_1011" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=107061510]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("34_y24ru")
+
+[node name="Banquetas_1012" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=2109052023]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("35_p4ak1")
+
+[node name="Banquetas_1013" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1778067694]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("36_oqf8p")
+
+[node name="Banquetas_1105" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=276483373]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("37_vpyu6")
+
+[node name="Banquetas_1110" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1977999882]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("38_6j75i")
+
+[node name="Banquetas_1111" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1227137683]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("39_decv5")
+
+[node name="Banquetas_1112" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1065918662]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("40_axavf")
+
+[node name="Banquetas_1113" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=118450353]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("41_s26qt")
+
+[node name="Banquetas_1205" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1171068963]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("42_ocuie")
+
+[node name="Banquetas_1206" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1141988924]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("43_c7smx")
+
+[node name="Banquetas_1210" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1610544788]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("44_fjvle")
+
+[node name="Banquetas_1211" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1014575325]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("45_eqfi4")
+
+[node name="Banquetas_1212" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=412609640]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("46_qj0sg")
+
+[node name="Banquetas_1213" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1154778783]
+material_override = ExtResource("25_2o7x5")
+cast_shadow = 0
+mesh = ExtResource("47_s6yvk")
+
+[node name="Tierra_0512" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1730319666]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("48_nl306")
+
+[node name="Tierra_0513" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=951833467]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("49_ajtkk")
+
+[node name="Tierra_0611" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=666686646]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("50_6am5v")
+
+[node name="Tierra_0612" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1187940464]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("51_cbn1f")
+
+[node name="Tierra_0613" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1533301844]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("52_ctgn3")
+
+[node name="Tierra_0712" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=95613011]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("53_pkl08")
+
+[node name="Tierra_0713" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=41514085]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("54_ke52s")
+
+[node name="Tierra_1104" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1642675901]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("55_6du3e")
+
+[node name="Tierra_1105" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=352788761]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("56_yr4h1")
+
+[node name="Tierra_1106" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=22718479]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("57_3u41d")
+
+[node name="Tierra_1204" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=857483508]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("58_4cwwq")
+
+[node name="Tierra_1205" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1519878561]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("59_rgyqb")
+
+[node name="Tierra_1206" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=1103657808]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("60_batwa")
+
+[node name="Tierra_1208" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=554338005]
+material_override = ExtResource("50_w0kmk")
+cast_shadow = 0
+mesh = ExtResource("61_yufy1")
+
+[node name="PinturaVial" type="MeshInstance3D" parent="Suelo/ArtRoot" unique_id=883230886]
+cast_shadow = 0
+visibility_range_end = 120.0
+mesh = ExtResource("62_u43hn")
+
+[node name="ColisionCalles" type="StaticBody3D" parent="Suelo" unique_id=649954967]
+
+[node name="Asfalto_0611" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1481963723]
+shape = ExtResource("63_qm04n")
+
+[node name="Asfalto_0612" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=181799590]
+shape = ExtResource("64_a0few")
+
+[node name="Asfalto_0613" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1133738377]
+shape = ExtResource("65_g0dp8")
+
+[node name="Asfalto_0712" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1860757659]
+shape = ExtResource("66_r3fln")
+
+[node name="Asfalto_0713" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1290629764]
+shape = ExtResource("67_fhfpk")
+
+[node name="Asfalto_0812" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1930124460]
+shape = ExtResource("68_tgegu")
+
+[node name="Asfalto_0813" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=133152283]
+shape = ExtResource("69_j2ak6")
+
+[node name="Asfalto_0912" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=723555753]
+shape = ExtResource("70_dnpe0")
+
+[node name="Asfalto_0913" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1217181400]
+shape = ExtResource("71_3ljdw")
+
+[node name="Asfalto_1011" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=2016635392]
+shape = ExtResource("72_2ghvu")
+
+[node name="Asfalto_1012" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=349349144]
+shape = ExtResource("73_fm7t3")
+
+[node name="Asfalto_1013" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=958507306]
+shape = ExtResource("74_yk1mr")
+
+[node name="Asfalto_1105" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1597622916]
+shape = ExtResource("75_bmxcf")
+
+[node name="Asfalto_1110" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1696459261]
+shape = ExtResource("76_xdi4p")
+
+[node name="Asfalto_1111" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=487753142]
+shape = ExtResource("77_20ni3")
+
+[node name="Asfalto_1112" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=220707513]
+shape = ExtResource("78_qb2vo")
+
+[node name="Asfalto_1113" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1670691328]
+shape = ExtResource("79_yauqf")
+
+[node name="Asfalto_1205" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=670884496]
+shape = ExtResource("80_3erx0")
+
+[node name="Asfalto_1206" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=951957919]
+shape = ExtResource("81_cib2t")
+
+[node name="Asfalto_1210" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=68612182]
+shape = ExtResource("82_uehk6")
+
+[node name="Asfalto_1211" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1673106548]
+shape = ExtResource("83_mtlpl")
+
+[node name="Asfalto_1212" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=1349143732]
+shape = ExtResource("84_gcrgu")
+
+[node name="Asfalto_1213" type="CollisionShape3D" parent="Suelo/ColisionCalles" unique_id=636348024]
+shape = ExtResource("85_l3a01")
+
+[node name="ColisionBanquetas" type="StaticBody3D" parent="Suelo" unique_id=74935114]
+
+[node name="Banquetas_0611" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=592993058]
+shape = ExtResource("86_ixei0")
+
+[node name="Banquetas_0612" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1837886604]
+shape = ExtResource("87_hf6yv")
+
+[node name="Banquetas_0613" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=134619144]
+shape = ExtResource("88_f1gn8")
+
+[node name="Banquetas_0711" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1762859594]
+shape = ExtResource("89_1clwc")
+
+[node name="Banquetas_0712" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=103665529]
+shape = ExtResource("90_r7kgo")
+
+[node name="Banquetas_0713" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1392213352]
+shape = ExtResource("91_vhe8u")
+
+[node name="Banquetas_0812" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=923146178]
+shape = ExtResource("92_nnir8")
+
+[node name="Banquetas_0813" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=276392074]
+shape = ExtResource("93_2uuhp")
+
+[node name="Banquetas_0912" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1558112503]
+shape = ExtResource("94_qulab")
+
+[node name="Banquetas_0913" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1082430095]
+shape = ExtResource("95_7b6ao")
+
+[node name="Banquetas_1011" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=286821055]
+shape = ExtResource("96_4veac")
+
+[node name="Banquetas_1012" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=119735237]
+shape = ExtResource("97_cwaoq")
+
+[node name="Banquetas_1013" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=2058785157]
+shape = ExtResource("98_uyps7")
+
+[node name="Banquetas_1105" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1892730663]
+shape = ExtResource("99_og7hs")
+
+[node name="Banquetas_1110" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1761394731]
+shape = ExtResource("100_dfg4n")
+
+[node name="Banquetas_1111" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=910922940]
+shape = ExtResource("101_1w5hv")
+
+[node name="Banquetas_1112" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1066718976]
+shape = ExtResource("102_qn2wg")
+
+[node name="Banquetas_1113" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=636784876]
+shape = ExtResource("103_4kitk")
+
+[node name="Banquetas_1205" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=173112590]
+shape = ExtResource("104_u2w0v")
+
+[node name="Banquetas_1206" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=216288743]
+shape = ExtResource("105_5fr23")
+
+[node name="Banquetas_1210" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=1846970612]
+shape = ExtResource("106_1r5rw")
+
+[node name="Banquetas_1211" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=522670871]
+shape = ExtResource("107_ive8m")
+
+[node name="Banquetas_1212" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=459079225]
+shape = ExtResource("108_tytjk")
+
+[node name="Banquetas_1213" type="CollisionShape3D" parent="Suelo/ColisionBanquetas" unique_id=188250538]
+shape = ExtResource("109_yvlev")
+
+[node name="ColisionTierra" type="StaticBody3D" parent="Suelo" unique_id=1155049336]
+
+[node name="Tierra_0512" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=1042927919]
+shape = ExtResource("110_erhxi")
+
+[node name="Tierra_0513" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=1806966685]
+shape = ExtResource("111_sffww")
+
+[node name="Tierra_0611" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=88912743]
+shape = ExtResource("112_jhs74")
+
+[node name="Tierra_0612" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=725811364]
+shape = ExtResource("113_60q8k")
+
+[node name="Tierra_0613" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=1622663627]
+shape = ExtResource("114_hxcoo")
+
+[node name="Tierra_0712" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=1842162509]
+shape = ExtResource("115_owgev")
+
+[node name="Tierra_0713" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=554414340]
+shape = ExtResource("116_lw61v")
+
+[node name="Tierra_1104" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=813858133]
+shape = ExtResource("117_lmp3w")
+
+[node name="Tierra_1105" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=205670962]
+shape = ExtResource("118_4ev2m")
+
+[node name="Tierra_1106" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=1094426331]
+shape = ExtResource("119_m6kr0")
+
+[node name="Tierra_1204" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=1194958501]
+shape = ExtResource("120_15elc")
+
+[node name="Tierra_1205" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=1777086120]
+shape = ExtResource("121_eyynq")
+
+[node name="Tierra_1206" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=1367776980]
+shape = ExtResource("122_okpnd")
+
+[node name="Tierra_1208" type="CollisionShape3D" parent="Suelo/ColisionTierra" unique_id=1852587722]
+shape = ExtResource("123_vpj35")
+
+[node name="Manzanas" type="Node3D" parent="." unique_id=158649434]
+
+[node name="Block_SantaAna_01" type="Node3D" parent="Manzanas" unique_id=1553635009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -145.974, 5.496, -493.896)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_01" unique_id=1848963174]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_01/ArtRoot" unique_id=204056313]
+mesh = ExtResource("124_ke6dy")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_01/ArtRoot" unique_id=1652126457]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("125_r4d3q")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_01" unique_id=434615966]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_01/Collision" unique_id=479386540]
+shape = ExtResource("126_l0smu")
+
+[node name="Block_SantaAna_02" type="Node3D" parent="Manzanas" unique_id=1509746689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -61.836, 6.027, -474.597)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_02" unique_id=525078208]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_02/ArtRoot" unique_id=391211492]
+mesh = ExtResource("127_1c2ao")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_02/ArtRoot" unique_id=446615613]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("128_d76pv")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_02" unique_id=488276594]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_02/Collision" unique_id=38052262]
+shape = ExtResource("129_thpgh")
+
+[node name="Block_SantaAna_03" type="Node3D" parent="Manzanas" unique_id=652545513]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.178, 8.002, -485.301)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_03" unique_id=1929400218]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_03/ArtRoot" unique_id=1477274849]
+mesh = ExtResource("130_oo0h1")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_03/ArtRoot" unique_id=250336959]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("131_cor7t")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_03" unique_id=1497201493]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_03/Collision" unique_id=332958291]
+shape = ExtResource("132_mccwn")
+
+[node name="Block_SantaAna_04" type="Node3D" parent="Manzanas" unique_id=1396552847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 197.488, 9.913, -473.807)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_04" unique_id=768030942]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_04/ArtRoot" unique_id=999172831]
+mesh = ExtResource("133_g65ec")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_04/ArtRoot" unique_id=663333098]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("134_rpeie")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_04" unique_id=39420658]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_04/Collision" unique_id=1294144360]
+shape = ExtResource("135_g513c")
+
+[node name="Block_SantaAna_05" type="Node3D" parent="Manzanas" unique_id=1318519327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 360.675, 10.506, -495.678)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_05" unique_id=1886006449]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_05/ArtRoot" unique_id=956102]
+mesh = ExtResource("136_suo23")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_05/ArtRoot" unique_id=535986028]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("137_vdjcy")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_05" unique_id=2058005926]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_05/Collision" unique_id=521386379]
+shape = ExtResource("138_jwi6k")
+
+[node name="Block_SantaAna_06" type="Node3D" parent="Manzanas" unique_id=783482039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 391.095, 10.539, -487.532)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_06" unique_id=801512474]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_06/ArtRoot" unique_id=1857468121]
+mesh = ExtResource("139_bjq3j")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_06/ArtRoot" unique_id=1480672639]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("140_m6nqy")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_06" unique_id=1955704449]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_06/Collision" unique_id=1521971262]
+shape = ExtResource("141_oesw7")
+
+[node name="Block_SantaAna_07" type="Node3D" parent="Manzanas" unique_id=638135583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -273.745, 4.13, -419.82)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_07" unique_id=1809373483]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_07/ArtRoot" unique_id=323091135]
+mesh = ExtResource("142_ty2nr")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_07/ArtRoot" unique_id=1769355849]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("143_k1e4o")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_07" unique_id=2022718029]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_07/Collision" unique_id=447698964]
+shape = ExtResource("144_8pwda")
+
+[node name="Block_SantaAna_08" type="Node3D" parent="Manzanas" unique_id=324093626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -172.064, 4.107, -431.682)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_08" unique_id=341857343]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_08/ArtRoot" unique_id=1768702751]
+mesh = ExtResource("145_r7aep")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_08/ArtRoot" unique_id=966048118]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("146_1pd5i")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_08" unique_id=246935571]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_08/Collision" unique_id=1354560263]
+shape = ExtResource("147_kspt3")
+
+[node name="Block_SantaAna_09" type="Node3D" parent="Manzanas" unique_id=1333839449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.037, 6.85, -441.844)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_09" unique_id=1886846059]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_09/ArtRoot" unique_id=582922931]
+mesh = ExtResource("148_atqwg")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_09/ArtRoot" unique_id=1921731117]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("149_a0c0s")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_09" unique_id=873762272]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_09/Collision" unique_id=1810783258]
+shape = ExtResource("150_rlyka")
+
+[node name="Block_SantaAna_10" type="Node3D" parent="Manzanas" unique_id=2067678156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 159.687, 7.909, -398.565)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_10" unique_id=1439919968]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_10/ArtRoot" unique_id=262288211]
+mesh = ExtResource("151_rdyip")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_10/ArtRoot" unique_id=1663923879]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("152_w6yba")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_10" unique_id=964214442]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_10/Collision" unique_id=1322759449]
+shape = ExtResource("153_k3i1g")
+
+[node name="Block_SantaAna_11" type="Node3D" parent="Manzanas" unique_id=1683463182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.652, 9.38, -449.803)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_11" unique_id=2010035013]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_11/ArtRoot" unique_id=391780203]
+mesh = ExtResource("154_q0gbn")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_11/ArtRoot" unique_id=1263529223]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("155_8n2aj")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_11" unique_id=767158735]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_11/Collision" unique_id=1665396561]
+shape = ExtResource("156_yk1of")
+
+[node name="Block_SantaAna_12" type="Node3D" parent="Manzanas" unique_id=435794396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 373.658, 8.669, -407.295)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_12" unique_id=587132577]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_12/ArtRoot" unique_id=1824471775]
+mesh = ExtResource("157_0ukt2")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_12/ArtRoot" unique_id=1992362115]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("158_xu0y3")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_12" unique_id=535289806]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_12/Collision" unique_id=230128518]
+shape = ExtResource("159_eimts")
+
+[node name="Block_SantaAna_13" type="Node3D" parent="Manzanas" unique_id=2056834929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -251.929, 4.295, -372.837)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_13" unique_id=1417430316]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_13/ArtRoot" unique_id=1251010264]
+mesh = ExtResource("160_8xnvo")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_13/ArtRoot" unique_id=1741956101]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("161_84xrf")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_13" unique_id=1301700107]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_13/Collision" unique_id=740226958]
+shape = ExtResource("162_dneya")
+
+[node name="Block_SantaAna_14" type="Node3D" parent="Manzanas" unique_id=131141287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 247.396, 6.465, -349.647)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_14" unique_id=1355123246]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_14/ArtRoot" unique_id=295675078]
+mesh = ExtResource("163_3726r")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_14/ArtRoot" unique_id=1020869422]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("164_wu7g5")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_14" unique_id=937548072]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_14/Collision" unique_id=1818777575]
+shape = ExtResource("165_0vmd8")
+
+[node name="Block_SantaAna_15" type="Node3D" parent="Manzanas" unique_id=538502590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150.282, 5.825, -312.445)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_15" unique_id=1597510978]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_15/ArtRoot" unique_id=1227081691]
+mesh = ExtResource("166_s565n")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_15/ArtRoot" unique_id=690372123]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("167_h60qm")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_15" unique_id=559618851]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_15/Collision" unique_id=1546038623]
+shape = ExtResource("168_vj1qf")
+
+[node name="Block_SantaAna_16" type="Node3D" parent="Manzanas" unique_id=144514724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 191.571, 5.353, -301.274)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_16" unique_id=683312195]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_16/ArtRoot" unique_id=60734154]
+mesh = ExtResource("169_wde81")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_16/ArtRoot" unique_id=597225009]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("170_rg18c")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_16" unique_id=494046466]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_16/Collision" unique_id=1665086374]
+shape = ExtResource("171_ceyc8")
+
+[node name="Block_SantaAna_17" type="Node3D" parent="Manzanas" unique_id=508046926]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 346.573, 6.248, -300.898)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_17" unique_id=1452124481]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_17/ArtRoot" unique_id=314498278]
+mesh = ExtResource("172_yjlsp")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_17/ArtRoot" unique_id=865903768]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("173_qwfwf")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_17" unique_id=1733894648]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_17/Collision" unique_id=103197687]
+shape = ExtResource("174_4rhxw")
+
+[node name="Block_SantaAna_18" type="Node3D" parent="Manzanas" unique_id=1318226542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 394.209, 6.249, -238.14)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_18" unique_id=796003190]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_18/ArtRoot" unique_id=1322888844]
+mesh = ExtResource("175_5ke04")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_18/ArtRoot" unique_id=613255159]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("176_ddw5d")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_18" unique_id=1217873120]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_18/Collision" unique_id=1756211376]
+shape = ExtResource("177_0pv6j")
+
+[node name="Block_SantaAna_19" type="Node3D" parent="Manzanas" unique_id=656307799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 372.507, 5.674, -204.628)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_19" unique_id=1987170468]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_19/ArtRoot" unique_id=882634873]
+mesh = ExtResource("178_xbuxo")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_19/ArtRoot" unique_id=63304095]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("179_au2st")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_19" unique_id=130166994]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_19/Collision" unique_id=1836732339]
+shape = ExtResource("180_hccds")
+
+[node name="Block_SantaAna_20" type="Node3D" parent="Manzanas" unique_id=641787457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 378.935, 2.716, 453.092)
+
+[node name="ArtRoot" type="Node3D" parent="Manzanas/Block_SantaAna_20" unique_id=68388711]
+
+[node name="Blockout" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_20/ArtRoot" unique_id=1964963203]
+mesh = ExtResource("181_oy0xu")
+
+[node name="Detalles" type="MeshInstance3D" parent="Manzanas/Block_SantaAna_20/ArtRoot" unique_id=309240907]
+cast_shadow = 0
+visibility_range_end = 110.0
+mesh = ExtResource("182_ojk28")
+
+[node name="Collision" type="StaticBody3D" parent="Manzanas/Block_SantaAna_20" unique_id=1819845675]
+
+[node name="Shape" type="CollisionShape3D" parent="Manzanas/Block_SantaAna_20/Collision" unique_id=772105621]
+shape = ExtResource("183_2a7fp")
+
+[node name="Arbolado" type="Node3D" parent="." unique_id=2096562911]
+
+[node name="ArtRoot" type="Node3D" parent="Arbolado" unique_id=630820470]
+
+[node name="ArbolA_12_10" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=86664928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -283.836, 3.374252, -353.75104)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_socrt")
+
+[node name="ArbolALejos_12_10" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1384613470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -283.836, 3.374252, -353.75104)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_bqhnd")
+
+[node name="ArbolA_11_9" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=414106647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -299.72913, 2.664716, -363.42975)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_tnicm")
+
+[node name="ArbolALejos_11_9" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=2110136221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -299.72913, 2.664716, -363.42975)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_s0o04")
+
+[node name="ArbolA_10_8" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=835189112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -330.407, 1.7709665, -405.15714)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_bptn7")
+
+[node name="ArbolALejos_10_8" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1568467598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -330.407, 1.7709665, -405.15714)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_dseq4")
+
+[node name="ArbolA_10_7" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=336168023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -348.62024, 1.557323, -454.28378)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_pg0ev")
+
+[node name="ArbolALejos_10_7" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1592697993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -348.62024, 1.557323, -454.28378)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_3cir8")
+
+[node name="ArbolA_10_6" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=641244463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -354.47534, 1.2420863, -471.96164)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_iap0y")
+
+[node name="ArbolALejos_10_6" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1560088150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -354.47534, 1.2420863, -471.96164)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_f2cj5")
+
+[node name="ArbolA_29_33" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=2091423304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 352.55957, 1.7812276, 496.99933)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_o78ln")
+
+[node name="ArbolALejos_29_33" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=229455749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 352.55957, 1.7812276, 496.99933)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_43qkb")
+
+[node name="ArbolA_29_32" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=335200735]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 354.003, 2.0473468, 442.7279)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_effyb")
+
+[node name="ArbolALejos_29_32" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1630315714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 354.003, 2.0473468, 442.7279)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_isiwk")
+
+[node name="ArbolA_29_31" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=106602774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 357.14453, 2.3870292, 422.03125)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_581j3")
+
+[node name="ArbolALejos_29_31" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1348422730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 357.14453, 2.3870292, 422.03125)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_qrs88")
+
+[node name="ArbolA_29_30" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1962535323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 355.85284, 1.6924164, 378.61975)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_38yso")
+
+[node name="ArbolALejos_29_30" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=488336941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 355.85284, 1.6924164, 378.61975)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_7lnau")
+
+[node name="ArbolB_9_6" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=2026424597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -363.02234, -0.16629376, -480.49786)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_s2sx3")
+
+[node name="ArbolBLejos_9_6" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=753793272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -363.02234, -0.16629376, -480.49786)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_k30p7")
+
+[node name="ArbolB_12_10" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=449451694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -280.2042, 2.553977, -338.7525)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_noleg")
+
+[node name="ArbolBLejos_12_10" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1370681789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -280.2042, 2.553977, -338.7525)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_0v1mq")
+
+[node name="ArbolB_11_9" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=256409570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -316.71982, 1.2966702, -377.93378)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_6ul2q")
+
+[node name="ArbolBLejos_11_9" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=330883126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -316.71982, 1.2966702, -377.93378)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_fgjnf")
+
+[node name="ArbolB_10_8" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=866582911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -339.3667, 1.5642406, -414.75153)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_5xcht")
+
+[node name="ArbolBLejos_10_8" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=68567678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -339.3667, 1.5642406, -414.75153)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_fdjgj")
+
+[node name="ArbolB_10_7" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=276900409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -344.3767, 1.9308125, -440.64136)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_xarjk")
+
+[node name="ArbolBLejos_10_7" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=618127328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -344.3767, 1.9308125, -440.64136)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_y24ru")
+
+[node name="ArbolB_29_32" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=365565807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 356.2662, 2.276816, 461.69592)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_p4ak1")
+
+[node name="ArbolBLejos_29_32" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1796265972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 356.2662, 2.276816, 461.69592)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_oqf8p")
+
+[node name="ArbolB_29_31" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=768403184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 345.89362, -0.009691608, 407.40417)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_vpyu6")
+
+[node name="ArbolBLejos_29_31" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=813006288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 345.89362, -0.009691608, 407.40417)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_6j75i")
+
+[node name="ArbolB_29_33" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1783164242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.00757, 1.8916651, 479.9708)
+visibility_range_end = 45.0
+multimesh = SubResource("MultiMesh_decv5")
+
+[node name="ArbolBLejos_29_33" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=115840647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.00757, 1.8916651, 479.9708)
+visibility_range_begin = 45.0
+visibility_range_end = 230.0
+multimesh = SubResource("MultiMesh_axavf")
+
+[node name="Collision" type="StaticBody3D" parent="Arbolado" unique_id=1933787751]
+
+[node name="Troncos_0513" type="CollisionShape3D" parent="Arbolado/Collision" unique_id=612840806]
+shape = ExtResource("189_r1kmm")
+
+[node name="Troncos_0611" type="CollisionShape3D" parent="Arbolado/Collision" unique_id=215639631]
+shape = ExtResource("190_xt5rt")
+
+[node name="Troncos_0612" type="CollisionShape3D" parent="Arbolado/Collision" unique_id=211543923]
+shape = ExtResource("191_ku6h5")
+
+[node name="Troncos_1104" type="CollisionShape3D" parent="Arbolado/Collision" unique_id=2083861616]
+shape = ExtResource("192_va7qb")
+
+[node name="Troncos_1105" type="CollisionShape3D" parent="Arbolado/Collision" unique_id=948008186]
+shape = ExtResource("193_hmics")
