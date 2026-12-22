@@ -1375,18 +1375,24 @@ _plantas = [f.planta(q) for c in CALLES_FACHADAS.values() for f, l in c.values()
 PREDIOS_TODOS = unary_union([PREDIOS, *[p.buffer(0.01, join_style="mitre") for p in _plantas]]).buffer(0.05, join_style="mitre").buffer(-0.05, join_style="mitre")
 
 
-def hacer_fachadas(M):
-    """Escribe datos/calle_<nombre>.json de cada calle de fachadas: sitios, plantas, guarnición pintada y postes."""
+def hacer_fachadas(M, tabla=None, banqueta=None, senales=None, postes=None, carpeta=None):
+    """Escribe datos/calle_<nombre>.json de cada calle de fachadas: sitios, plantas, guarnición pintada y postes.
+    M: preparar_mapa (zonas 1-3, tablas de este módulo) o preparar_sector (zonas 4-5, tablas de calles_sector.py)."""
+    tabla, banqueta = CALLES_FACHADAS if tabla is None else tabla, BANQUETA if banqueta is None else banqueta
+    senales, postes, carpeta = SENALES if senales is None else senales, POSTES if postes is None else postes, M.AQUI if carpeta is None else carpeta
     alto = lambda p: float(M.terreno([p[0]], [p[1]])[0])
     giro = lambda f: round(math.atan2(f.dentro[0], -f.dentro[1]), 5)
-    for calle, manzanas in CALLES_FACHADAS.items():
-        sal = {"nombre": calle, "negocios": [], "banqueta": BANQUETA[calle], "senales": [], "postes": [], "guarnicion": []}
+    for calle, manzanas in tabla.items():
+        sal = {"nombre": calle, "negocios": [], "banqueta": banqueta[calle], "senales": [], "postes": [], "guarnicion": []}
         bandas = []
         for tramo, (f, lista) in manzanas.items():
             manzana = tramo.split("/")[0]
             b = next(m for m in M.MANZANAS if m.contains(Point(f.p(f.largo / 2, 1.0))))
             for nombre, q in lista:
                 fuera = f.planta(q).difference(b.buffer(0.15)).area
+                if fuera > 3.0:  # recorta contra la manzana, conservando la fachada como primera arista
+                    q = _recortar_planta(f, q, b)
+                    fuera = f.planta(q).difference(b.buffer(0.15)).area
                 if fuera > 0.3:
                     print("  OJO:", nombre, "se sale de la manzana", round(fuera, 2), "m2")
                 u0 = q[0][0]
@@ -1401,12 +1407,26 @@ def hacer_fachadas(M):
             for v, _ in lista:
                 for tri in v.reshape(-1, 3, 3):
                     sal["guarnicion"].append([[round(float(k), 3) for k in p] for p in tri])
-        for clave, sitios, entra in (("senales", SENALES, 0.48 if calle == "hidalgo" else 0.18), ("postes", POSTES, 0.2)):
+        for clave, sitios, entra in (("senales", senales, 0.48 if calle == "hidalgo" else 0.18), ("postes", postes, 0.2)):
             for f, u in sitios.get(calle, []):
-                q = f.p(u, entra - BANQUETA[calle])
+                q = f.p(u, entra - banqueta[calle])
                 sal[clave].append(dict(p=M.g3(*q, alto(q)), yaw=giro(f)))
-        json.dump(sal, open(M.AQUI + f"calle_{calle}.json", "w"))
+        json.dump(sal, open(carpeta + f"calle_{calle}.json", "w"))
         print("calle", calle, len(sal["negocios"]), "fachadas, desnivel máximo", max(abs(k) for n in sal["negocios"] for k in n["piso"]), "guarnición", len(sal["guarnicion"]))
+
+
+def _recortar_planta(f, q, manzana):
+    g = f.planta(q).intersection(manzana.buffer(0.05))
+    g = max(getattr(g, "geoms", [g]), key=lambda k: k.area).simplify(0.05)
+    ud = [f.ud(p) for p in g.exterior.coords[:-1]]
+    area = lambda v: sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(v, v[1:] + v[:1]))
+    if (area(ud) > 0) != (area(q) > 0):
+        ud.reverse()
+    i = min(range(len(ud)), key=lambda k: math.dist(ud[k], q[0]))
+    ud = ud[i:] + ud[:i]
+    ud[0] = q[0]
+    ud[1] = (q[1][0], 0.0) if abs(ud[1][1]) < 0.3 else ud[1]
+    return [(round(u, 3), round(d, 3)) for u, d in ud]
 
 
 def recortar(predio):

@@ -186,219 +186,45 @@
 [ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_20.res" id="181_oy0xu"]
 [ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_20_detalles.res" id="182_ojk28"]
 [ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/block_santaana_20_col.res" id="183_2a7fp"]
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_arbol_a.res" id="187_v13pm"]
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_arbol_a_lejos.res" id="188_1gll1"]
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_arbol_b.res" id="189_2o7x5"]
 [ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_troncos_0513_col.res" id="189_r1kmm"]
-[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_arbol_b_lejos.res" id="190_w0kmk"]
 [ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_troncos_0611_col.res" id="190_xt5rt"]
 [ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_troncos_0612_col.res" id="191_ku6h5"]
 [ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_troncos_1104_col.res" id="192_va7qb"]
 [ext_resource type="Shape3D" path="res://world/santa_monica/meshes/sector_05_04/santaana_troncos_1105_col.res" id="193_hmics"]
-
-[sub_resource type="MultiMesh" id="MultiMesh_socrt"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("187_v13pm")
-buffer = PackedFloat32Array(-0.33323088, 0, -1.2052828, 0, 0, 1.2504997, 0, 0, 1.2052828, 0, -0.33323088, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_bqhnd"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("188_1gll1")
-buffer = PackedFloat32Array(-0.33323088, 0, -1.2052828, 0, 0, 1.2504997, 0, 0, 1.2052828, 0, -0.33323088, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_tnicm"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("187_v13pm")
-buffer = PackedFloat32Array(-0.78587234, 0, -1.4417961, 0, 0, 1.6420631, 0, 0, 1.4417961, 0, -0.78587234, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_s0o04"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("188_1gll1")
-buffer = PackedFloat32Array(-0.78587234, 0, -1.4417961, 0, 0, 1.6420631, 0, 0, 1.4417961, 0, -0.78587234, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_bptn7"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("187_v13pm")
-buffer = PackedFloat32Array(0.0606096, 0, -1.6965572, 0, 0, 1.6976395, 0, 0, 1.6965572, 0, 0.0606096, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_dseq4"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("188_1gll1")
-buffer = PackedFloat32Array(0.0606096, 0, -1.6965572, 0, 0, 1.6976395, 0, 0, 1.6965572, 0, 0.0606096, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_pg0ev"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("187_v13pm")
-buffer = PackedFloat32Array(0.63956195, 0, 1.8292614, 0, 0, 1.9378433, 0, 0, -1.8292614, 0, 0.63956195, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_3cir8"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("188_1gll1")
-buffer = PackedFloat32Array(0.63956195, 0, 1.8292614, 0, 0, 1.9378433, 0, 0, -1.8292614, 0, 0.63956195, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_iap0y"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("187_v13pm")
-buffer = PackedFloat32Array(-1.4105768, 0, 1.291176, 0, 0, 1.9122925, 0, 0, -1.291176, 0, -1.4105768, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_f2cj5"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("188_1gll1")
-buffer = PackedFloat32Array(-1.4105768, 0, 1.291176, 0, 0, 1.9122925, 0, 0, -1.291176, 0, -1.4105768, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_o78ln"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("187_v13pm")
-buffer = PackedFloat32Array(-0.7739858, 0, 0.8417437, 0, 0, 1.1434975, 0, 0, -0.8417437, 0, -0.7739858, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_43qkb"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("188_1gll1")
-buffer = PackedFloat32Array(-0.7739858, 0, 0.8417437, 0, 0, 1.1434975, 0, 0, -0.8417437, 0, -0.7739858, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_effyb"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("187_v13pm")
-buffer = PackedFloat32Array(-1.531861, 0, -0.8322867, 0, 0, 1.7433586, 0, 0, 0.8322867, 0, -1.531861, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_isiwk"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("188_1gll1")
-buffer = PackedFloat32Array(-1.531861, 0, -0.8322867, 0, 0, 1.7433586, 0, 0, 0.8322867, 0, -1.531861, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_581j3"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("187_v13pm")
-buffer = PackedFloat32Array(0.95658654, 0, -1.701148, 0, 0, 1.9516563, 0, 0, 1.701148, 0, 0.95658654, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_qrs88"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("188_1gll1")
-buffer = PackedFloat32Array(0.95658654, 0, -1.701148, 0, 0, 1.9516563, 0, 0, 1.701148, 0, 0.95658654, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_38yso"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("187_v13pm")
-buffer = PackedFloat32Array(1.691378, 0, -0.45831296, 0, 0, 1.7523727, 0, 0, 0.45831296, 0, 1.691378, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_7lnau"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("188_1gll1")
-buffer = PackedFloat32Array(1.691378, 0, -0.45831296, 0, 0, 1.7523727, 0, 0, 0.45831296, 0, 1.691378, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_s2sx3"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("189_2o7x5")
-buffer = PackedFloat32Array(-1.4059943, 0, 0.6454215, 0, 0, 1.5470581, 0, 0, -0.6454215, 0, -1.4059943, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_k30p7"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("190_w0kmk")
-buffer = PackedFloat32Array(-1.4059943, 0, 0.6454215, 0, 0, 1.5470581, 0, 0, -0.6454215, 0, -1.4059943, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_noleg"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("189_2o7x5")
-buffer = PackedFloat32Array(1.348504, 0, -0.9745394, 0, 0, 1.6637878, 0, 0, 0.9745394, 0, 1.348504, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_0v1mq"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("190_w0kmk")
-buffer = PackedFloat32Array(1.348504, 0, -0.9745394, 0, 0, 1.6637878, 0, 0, 0.9745394, 0, 1.348504, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_6ul2q"]
-transform_format = 1
-instance_count = 2
-mesh = ExtResource("189_2o7x5")
-buffer = PackedFloat32Array(0.56278396, 0, -1.7203088, -5.5646057, 0, 1.8100243, 0, -0.07701254, 1.7203088, 0, 0.56278396, -6.0982666, 0.8129501, 0, -0.94694483, 5.5646057, 0, 1.2480354, 0, 0.07701242, 0.94694483, 0, 0.8129501, 6.0982666)
-
-[sub_resource type="MultiMesh" id="MultiMesh_fgjnf"]
-transform_format = 1
-instance_count = 2
-mesh = ExtResource("190_w0kmk")
-buffer = PackedFloat32Array(0.56278396, 0, -1.7203088, -5.5646057, 0, 1.8100243, 0, -0.07701254, 1.7203088, 0, 0.56278396, -6.0982666, 0.8129501, 0, -0.94694483, 5.5646057, 0, 1.2480354, 0, 0.07701242, 0.94694483, 0, 0.8129501, 6.0982666)
-
-[sub_resource type="MultiMesh" id="MultiMesh_5xcht"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("189_2o7x5")
-buffer = PackedFloat32Array(1.1079736, 0, 0.34493002, 0, 0, 1.1604233, 0, 0, -0.34493002, 0, 1.1079736, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_fdjgj"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("190_w0kmk")
-buffer = PackedFloat32Array(1.1079736, 0, 0.34493002, 0, 0, 1.1604233, 0, 0, -0.34493002, 0, 1.1079736, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_xarjk"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("189_2o7x5")
-buffer = PackedFloat32Array(1.8514774, 0, 0.48486835, 0, 0, 1.9139137, 0, 0, -0.48486835, 0, 1.8514774, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_y24ru"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("190_w0kmk")
-buffer = PackedFloat32Array(1.8514774, 0, 0.48486835, 0, 0, 1.9139137, 0, 0, -0.48486835, 0, 1.8514774, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_p4ak1"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("189_2o7x5")
-buffer = PackedFloat32Array(-1.3529652, 0, 0.55633795, 0, 0, 1.462883, 0, 0, -0.55633795, 0, -1.3529652, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_oqf8p"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("190_w0kmk")
-buffer = PackedFloat32Array(-1.3529652, 0, 0.55633795, 0, 0, 1.462883, 0, 0, -0.55633795, 0, -1.3529652, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_vpyu6"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("189_2o7x5")
-buffer = PackedFloat32Array(-1.9587953, 0, -0.3355241, 0, 0, 1.9873238, 0, 0, 0.3355241, 0, -1.9587953, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_6j75i"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("190_w0kmk")
-buffer = PackedFloat32Array(-1.9587953, 0, -0.3355241, 0, 0, 1.9873238, 0, 0, 0.3355241, 0, -1.9587953, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_decv5"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("189_2o7x5")
-buffer = PackedFloat32Array(-1.3091263, 0, -0.034390543, 0, 0, 1.309578, 0, 0, 0.034390543, 0, -1.3091263, 0)
-
-[sub_resource type="MultiMesh" id="MultiMesh_axavf"]
-transform_format = 1
-instance_count = 1
-mesh = ExtResource("190_w0kmk")
-buffer = PackedFloat32Array(-1.3091263, 0, -0.034390543, 0, 0, 1.309578, 0, 0, 0.034390543, 0, -1.3091263, 0)
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbola_12_10_socrt.tres" id="mm_socrt"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolalejos_12_10_bqhnd.tres" id="mm_bqhnd"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbola_11_9_tnicm.tres" id="mm_tnicm"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolalejos_11_9_s0o04.tres" id="mm_s0o04"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbola_10_8_bptn7.tres" id="mm_bptn7"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolalejos_10_8_dseq4.tres" id="mm_dseq4"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbola_10_7_pg0ev.tres" id="mm_pg0ev"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolalejos_10_7_3cir8.tres" id="mm_3cir8"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbola_10_6_iap0y.tres" id="mm_iap0y"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolalejos_10_6_f2cj5.tres" id="mm_f2cj5"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbola_29_33_o78ln.tres" id="mm_o78ln"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolalejos_29_33_43qkb.tres" id="mm_43qkb"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbola_29_32_effyb.tres" id="mm_effyb"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolalejos_29_32_isiwk.tres" id="mm_isiwk"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbola_29_31_581j3.tres" id="mm_581j3"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolalejos_29_31_qrs88.tres" id="mm_qrs88"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbola_29_30_38yso.tres" id="mm_38yso"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolalejos_29_30_7lnau.tres" id="mm_7lnau"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolb_9_6_s2sx3.tres" id="mm_s2sx3"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolblejos_9_6_k30p7.tres" id="mm_k30p7"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolb_12_10_noleg.tres" id="mm_noleg"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolblejos_12_10_0v1mq.tres" id="mm_0v1mq"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolb_11_9_6ul2q.tres" id="mm_6ul2q"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolblejos_11_9_fgjnf.tres" id="mm_fgjnf"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolb_10_8_5xcht.tres" id="mm_5xcht"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolblejos_10_8_fdjgj.tres" id="mm_fdjgj"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolb_10_7_xarjk.tres" id="mm_xarjk"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolblejos_10_7_y24ru.tres" id="mm_y24ru"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolb_29_32_p4ak1.tres" id="mm_p4ak1"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolblejos_29_32_oqf8p.tres" id="mm_oqf8p"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolb_29_31_vpyu6.tres" id="mm_vpyu6"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolblejos_29_31_6j75i.tres" id="mm_6j75i"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolb_29_33_decv5.tres" id="mm_decv5"]
+[ext_resource type="MultiMesh" path="res://world/santa_monica/multimesh/santa_arbolado_artroot_arbolblejos_29_33_axavf.tres" id="mm_axavf"]
 
 [node name="Zone05SantaAna" type="Node3D" unique_id=1962873419]
 
@@ -1274,189 +1100,189 @@ shape = ExtResource("183_2a7fp")
 [node name="ArbolA_12_10" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=86664928]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -283.836, 3.374252, -353.75104)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_socrt")
+multimesh = ExtResource("mm_socrt")
 
 [node name="ArbolALejos_12_10" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1384613470]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -283.836, 3.374252, -353.75104)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_bqhnd")
+multimesh = ExtResource("mm_bqhnd")
 
 [node name="ArbolA_11_9" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=414106647]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -299.72913, 2.664716, -363.42975)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_tnicm")
+multimesh = ExtResource("mm_tnicm")
 
 [node name="ArbolALejos_11_9" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=2110136221]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -299.72913, 2.664716, -363.42975)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_s0o04")
+multimesh = ExtResource("mm_s0o04")
 
 [node name="ArbolA_10_8" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=835189112]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -330.407, 1.7709665, -405.15714)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_bptn7")
+multimesh = ExtResource("mm_bptn7")
 
 [node name="ArbolALejos_10_8" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1568467598]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -330.407, 1.7709665, -405.15714)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_dseq4")
+multimesh = ExtResource("mm_dseq4")
 
 [node name="ArbolA_10_7" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=336168023]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -348.62024, 1.557323, -454.28378)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_pg0ev")
+multimesh = ExtResource("mm_pg0ev")
 
 [node name="ArbolALejos_10_7" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1592697993]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -348.62024, 1.557323, -454.28378)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_3cir8")
+multimesh = ExtResource("mm_3cir8")
 
 [node name="ArbolA_10_6" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=641244463]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -354.47534, 1.2420863, -471.96164)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_iap0y")
+multimesh = ExtResource("mm_iap0y")
 
 [node name="ArbolALejos_10_6" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1560088150]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -354.47534, 1.2420863, -471.96164)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_f2cj5")
+multimesh = ExtResource("mm_f2cj5")
 
 [node name="ArbolA_29_33" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=2091423304]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 352.55957, 1.7812276, 496.99933)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_o78ln")
+multimesh = ExtResource("mm_o78ln")
 
 [node name="ArbolALejos_29_33" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=229455749]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 352.55957, 1.7812276, 496.99933)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_43qkb")
+multimesh = ExtResource("mm_43qkb")
 
 [node name="ArbolA_29_32" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=335200735]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 354.003, 2.0473468, 442.7279)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_effyb")
+multimesh = ExtResource("mm_effyb")
 
 [node name="ArbolALejos_29_32" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1630315714]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 354.003, 2.0473468, 442.7279)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_isiwk")
+multimesh = ExtResource("mm_isiwk")
 
 [node name="ArbolA_29_31" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=106602774]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 357.14453, 2.3870292, 422.03125)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_581j3")
+multimesh = ExtResource("mm_581j3")
 
 [node name="ArbolALejos_29_31" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1348422730]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 357.14453, 2.3870292, 422.03125)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_qrs88")
+multimesh = ExtResource("mm_qrs88")
 
 [node name="ArbolA_29_30" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1962535323]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 355.85284, 1.6924164, 378.61975)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_38yso")
+multimesh = ExtResource("mm_38yso")
 
 [node name="ArbolALejos_29_30" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=488336941]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 355.85284, 1.6924164, 378.61975)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_7lnau")
+multimesh = ExtResource("mm_7lnau")
 
 [node name="ArbolB_9_6" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=2026424597]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -363.02234, -0.16629376, -480.49786)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_s2sx3")
+multimesh = ExtResource("mm_s2sx3")
 
 [node name="ArbolBLejos_9_6" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=753793272]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -363.02234, -0.16629376, -480.49786)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_k30p7")
+multimesh = ExtResource("mm_k30p7")
 
 [node name="ArbolB_12_10" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=449451694]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -280.2042, 2.553977, -338.7525)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_noleg")
+multimesh = ExtResource("mm_noleg")
 
 [node name="ArbolBLejos_12_10" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1370681789]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -280.2042, 2.553977, -338.7525)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_0v1mq")
+multimesh = ExtResource("mm_0v1mq")
 
 [node name="ArbolB_11_9" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=256409570]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -316.71982, 1.2966702, -377.93378)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_6ul2q")
+multimesh = ExtResource("mm_6ul2q")
 
 [node name="ArbolBLejos_11_9" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=330883126]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -316.71982, 1.2966702, -377.93378)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_fgjnf")
+multimesh = ExtResource("mm_fgjnf")
 
 [node name="ArbolB_10_8" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=866582911]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -339.3667, 1.5642406, -414.75153)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_5xcht")
+multimesh = ExtResource("mm_5xcht")
 
 [node name="ArbolBLejos_10_8" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=68567678]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -339.3667, 1.5642406, -414.75153)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_fdjgj")
+multimesh = ExtResource("mm_fdjgj")
 
 [node name="ArbolB_10_7" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=276900409]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -344.3767, 1.9308125, -440.64136)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_xarjk")
+multimesh = ExtResource("mm_xarjk")
 
 [node name="ArbolBLejos_10_7" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=618127328]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -344.3767, 1.9308125, -440.64136)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_y24ru")
+multimesh = ExtResource("mm_y24ru")
 
 [node name="ArbolB_29_32" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=365565807]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 356.2662, 2.276816, 461.69592)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_p4ak1")
+multimesh = ExtResource("mm_p4ak1")
 
 [node name="ArbolBLejos_29_32" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1796265972]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 356.2662, 2.276816, 461.69592)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_oqf8p")
+multimesh = ExtResource("mm_oqf8p")
 
 [node name="ArbolB_29_31" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=768403184]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 345.89362, -0.009691608, 407.40417)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_vpyu6")
+multimesh = ExtResource("mm_vpyu6")
 
 [node name="ArbolBLejos_29_31" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=813006288]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 345.89362, -0.009691608, 407.40417)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_6j75i")
+multimesh = ExtResource("mm_6j75i")
 
 [node name="ArbolB_29_33" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=1783164242]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.00757, 1.8916651, 479.9708)
 visibility_range_end = 45.0
-multimesh = SubResource("MultiMesh_decv5")
+multimesh = ExtResource("mm_decv5")
 
 [node name="ArbolBLejos_29_33" type="MultiMeshInstance3D" parent="Arbolado/ArtRoot" unique_id=115840647]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.00757, 1.8916651, 479.9708)
 visibility_range_begin = 45.0
 visibility_range_end = 230.0
-multimesh = SubResource("MultiMesh_axavf")
+multimesh = ExtResource("mm_axavf")
 
 [node name="Collision" type="StaticBody3D" parent="Arbolado" unique_id=1933787751]
 

@@ -6,19 +6,19 @@
 [ext_resource type="ArrayOccluder3D" path="res://world/santa_monica/oclusores/zone_04_poniente.res" id="4_reyhg"]
 [ext_resource type="ArrayOccluder3D" path="res://world/santa_monica/oclusores/zone_05_santa_ana.res" id="5_flw6r"]
 
-[node name="Oclusores" type="Node3D" unique_id=1156435177]
+[node name="Oclusores" type="Node3D" unique_id=441239503]
 
-[node name="Zone01Centro" type="OccluderInstance3D" parent="." unique_id=924171281]
+[node name="Zone01Centro" type="OccluderInstance3D" parent="." unique_id=1354048404]
 occluder = ExtResource("1_sdu47")
 
-[node name="Zone02Cuestas" type="OccluderInstance3D" parent="." unique_id=290690889]
+[node name="Zone02Cuestas" type="OccluderInstance3D" parent="." unique_id=1099783132]
 occluder = ExtResource("2_u51in")
 
-[node name="Zone03RiberaPuente" type="OccluderInstance3D" parent="." unique_id=714824283]
+[node name="Zone03RiberaPuente" type="OccluderInstance3D" parent="." unique_id=288669247]
 occluder = ExtResource("3_32pq1")
 
-[node name="Zone04Poniente" type="OccluderInstance3D" parent="." unique_id=950597943]
+[node name="Zone04Poniente" type="OccluderInstance3D" parent="." unique_id=377139819]
 occluder = ExtResource("4_reyhg")
 
-[node name="Zone05SantaAna" type="OccluderInstance3D" parent="." unique_id=1979615837]
+[node name="Zone05SantaAna" type="OccluderInstance3D" parent="." unique_id=1807751518]
 occluder = ExtResource("5_flw6r")

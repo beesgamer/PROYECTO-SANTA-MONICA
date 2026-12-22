@@ -17,7 +17,7 @@ import sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GODOT = os.environ.get("GODOT", "/Applications/Godot.app/Contents/MacOS/Godot")
-ZONAS = ("zone_01_centro", "zone_02_cuestas", "zone_03_ribera_puente")
+ZONAS = ("zone_01_centro", "zone_02_cuestas", "zone_03_ribera_puente", "zone_04_poniente", "zone_05_santa_ana")
 MAPA = os.path.join(RAIZ, "world", "santa_monica")
 PRUEBA = "--prueba" in sys.argv
 

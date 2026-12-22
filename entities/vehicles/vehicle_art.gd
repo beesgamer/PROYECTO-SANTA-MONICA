@@ -8,6 +8,11 @@ extends RefCounted
 ##
 ## Solo mueve nodos visuales: la colisión no se inclina y las ruedas no siguen la
 ## inclinación de la carrocería.
+##
+## Sombra: una sola malla (`ShadowProxy`, solo sombra, hija de ArtRoot para inclinarse con la carrocería)
+## junta la silueta de todas las piezas que proyectaban sombra, y estas dejan de proyectarla. Antes cada
+## pieza y cada superficie era una llamada de dibujo por cascada (~15 por coche); ahora es una. La malla se
+## comparte entre los vehículos con las mismas piezas en el mismo sitio.
 
 const BODY_DISTANCE: float = 175.0
 const SMALL_PART_DISTANCE: float = 85.0
@@ -22,6 +27,7 @@ const ROLL_PER_ACCELERATION: float = 0.008
 const PITCH_PER_ACCELERATION: float = 0.004
 ## Suavizado exponencial: se acerca al objetivo sin pasarse, no rebota.
 const LEAN_SMOOTHING: float = 6.0
+const SHADOW_PROXY_NAME: StringName = &"ShadowProxy"
 
 var _art_root: Node3D
 var _model: VehicleModel
@@ -46,6 +52,8 @@ var _is_wrecked: bool = false
 var _all_meshes: Array[MeshInstance3D] = []
 var _saved_overrides: Array[Material] = []
 
+static var _shadow_meshes: Dictionary[String, ArrayMesh] = {}
+
 
 ## `vehicle` es la raíz del vehículo; debe estar ya en el árbol. Con `model`, las mallas del sedán
 ## se cambian por las suyas antes de buscar las piezas.
@@ -61,7 +69,9 @@ func _init(vehicle: Node3D, art_root: Node3D, taillight_omni: VehicleTaillight, 
 	_taillights = ArtUtils.find_meshes(art_root, "Taillight*")
 	_headlights = ArtUtils.find_meshes(art_root, "Headlight*")
 	_all_meshes = ArtUtils.find_meshes(art_root, "*")
+	_all_meshes = _all_meshes.filter(func(mesh: MeshInstance3D) -> bool: return mesh.name != SHADOW_PROXY_NAME)
 	_set_ranges()
+	_build_shadow_proxy()
 	var to_vehicle: Transform3D = vehicle.global_transform.affine_inverse()
 	var to_art: Transform3D = art_root.global_transform.affine_inverse()
 	for wheel_name: String in WHEEL_NAMES:
@@ -73,6 +83,94 @@ func _init(vehicle: Node3D, art_root: Node3D, taillight_omni: VehicleTaillight, 
 			continue
 		_wheel_rests.append(to_vehicle * wheel.global_transform)
 		_wheel_parent_inverses.append((to_art * wheel.get_parent_node_3d().global_transform).affine_inverse())
+
+
+func _build_shadow_proxy() -> void:
+	var to_art: Transform3D = _art_root.global_transform.affine_inverse()
+	var casters: Array[MeshInstance3D] = []
+	var key: String = ""
+	for mesh: MeshInstance3D in _all_meshes:
+		if mesh.mesh == null or not _shown_in_art(mesh) or mesh.cast_shadow == GeometryInstance3D.SHADOW_CASTING_SETTING_OFF:
+			continue
+		casters.append(mesh)
+		key += "%d %s;" % [mesh.mesh.get_instance_id(), to_art * mesh.global_transform]
+	if casters.is_empty():
+		return
+	var shadow_mesh: ArrayMesh = _shadow_meshes.get(key) as ArrayMesh
+	if shadow_mesh == null:
+		shadow_mesh = _merge_silhouette(casters, to_art)
+		_shadow_meshes[key] = shadow_mesh
+	if shadow_mesh.get_surface_count() == 0:
+		return
+	var proxy: MeshInstance3D = MeshInstance3D.new()
+	proxy.name = SHADOW_PROXY_NAME
+	proxy.mesh = shadow_mesh
+	proxy.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_SHADOWS_ONLY
+	proxy.gi_mode = GeometryInstance3D.GI_MODE_DISABLED
+	proxy.visibility_range_end = BODY_DISTANCE
+	_art_root.add_child(proxy)
+	DetailRanges.soften(proxy)
+	for mesh: MeshInstance3D in casters:
+		mesh.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		mesh.set_meta(&"sombra_en_proxy", true)
+
+
+## Visible dentro de ArtRoot (el vehículo entero puede estar oculto en su pool).
+func _shown_in_art(node: Node3D) -> bool:
+	var current: Node3D = node
+	while current != null and current != _art_root:
+		if not current.visible:
+			return false
+		current = current.get_parent_node_3d()
+	return true
+
+
+static func _merge_silhouette(casters: Array[MeshInstance3D], to_art: Transform3D) -> ArrayMesh:
+	var vertices: PackedVector3Array = PackedVector3Array()
+	var indices: PackedInt32Array = PackedInt32Array()
+	for caster: MeshInstance3D in casters:
+		var xform: Transform3D = to_art * caster.global_transform
+		var mesh: Mesh = caster.mesh
+		for surface: int in mesh.get_surface_count():
+			if not _surface_casts(caster, surface):
+				continue
+			if mesh is ArrayMesh and (mesh as ArrayMesh).surface_get_primitive_type(surface) != Mesh.PRIMITIVE_TRIANGLES:
+				continue
+			var arrays: Array = mesh.surface_get_arrays(surface)
+			var points: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX] as PackedVector3Array
+			var base: int = vertices.size()
+			for point: Vector3 in points:
+				vertices.append(xform * point)
+			var source: Variant = arrays[Mesh.ARRAY_INDEX]
+			if source is PackedInt32Array:
+				for index: int in source as PackedInt32Array:
+					indices.append(base + index)
+			else:
+				for index: int in points.size():
+					indices.append(base + index)
+	var merged: ArrayMesh = ArrayMesh.new()
+	if indices.is_empty():
+		return merged
+	var arrays_out: Array = []
+	arrays_out.resize(Mesh.ARRAY_MAX)
+	arrays_out[Mesh.ARRAY_VERTEX] = vertices
+	arrays_out[Mesh.ARRAY_INDEX] = indices
+	merged.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arrays_out)
+	return merged
+
+
+## Las superficies con mezcla alfa no proyectan sombra en Godot: tampoco entran en la silueta.
+static func _surface_casts(caster: MeshInstance3D, surface: int) -> bool:
+	var material: Material = caster.get_active_material(surface)
+	if material is BaseMaterial3D:
+		return (material as BaseMaterial3D).transparency != BaseMaterial3D.TRANSPARENCY_ALPHA
+	if material is ShaderMaterial and (material as ShaderMaterial).shader != null:
+		var code: String = (material as ShaderMaterial).shader.code
+		if code.contains("depth_draw_never"):
+			return false
+		var writes_alpha: bool = code.contains("ALPHA =") or code.contains("ALPHA=")
+		return not writes_alpha or code.contains("depth_prepass_alpha") or code.contains("ALPHA_SCISSOR")
+	return true
 
 
 ## Nodo fuera de ArtRoot (p. ej. SirenMount) que debe inclinarse con la carrocería.

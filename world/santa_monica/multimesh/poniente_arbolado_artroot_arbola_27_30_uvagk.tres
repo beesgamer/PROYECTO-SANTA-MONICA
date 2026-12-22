@@ -1,0 +1,9 @@
+[gd_resource type="MultiMesh" format=3]
+
+[ext_resource type="ArrayMesh" path="res://world/santa_monica/meshes/plaza_arbol_a.res" id="416_20x3v"]
+
+[resource]
+transform_format = 1
+instance_count = 2
+mesh = ExtResource("416_20x3v")
+buffer = PackedFloat32Array(-1.2661688, 0, 0.032367673, -0.75, 0, 1.2665825, 0, -0.10207081, -0.032367673, 0, -1.2661688, 9.75, -0.09477518, 0, -1.1931106, 0.75, 0, 1.1968689, 0, 0.10207033, 1.1931106, 0, -0.09477518, -9.75)

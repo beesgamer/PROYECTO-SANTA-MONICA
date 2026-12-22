@@ -139,6 +139,18 @@ Meta: 60 FPS a 1080p. Medido a 2912×1489 en la M5, recorriendo el circuito de l
 - Draw calls de cámara: −47 % en el Centro y −56 % en 05_04. El total baja menos (−19 % y −31 %) y el máximo del Centro no cambia, porque lo ponen las sombras, que la oclusión no toca.
 - CPU de render: +0.1 ms (el trazado de rayos del búfer de oclusión). VRAM y RAM: sin cambio.
 - **Comprobado que no desaparece nada:** 104 vistas fijas alrededor de la plaza y los portales y 6 giros de esquina, renderizados sin y con oclusión con la escena congelada y comparados píxel a píxel. 80 vistas salen idénticas; en el resto quedan como mucho 136 píxeles sueltos de ruido temporal en bordes. Los giros dan 0 píxeles distintos salvo cuando la cámara de prueba atraviesa un muro, cosa que en juego impide el brazo de cámara. Capturas: `docs/comparativas/2026-12-21_oclusion_esquinas.jpg`.
+
+**Sombras de coches y personas (21 de diciembre).** Sin población, el Centro hace ~290 llamadas de sombra; con tráfico y peatones, ~680: cada coche eran ~15 llamadas por cascada (una por pieza y superficie: defensas, micas, llantas…) y cada persona 5–6 (una por prenda). Ahora cada coche proyecta su sombra con una sola malla combinada (`VehicleArt`, misma silueta) y las personas dejan de dar sombra con zapatos, pelo y gorra desde 25 m y con la cabeza desde 60 m. Mismo recorrido, código anterior y nuevo en orden antes-después-después-antes tras calentar la máquina:
+
+| Centro | Antes | Después |
+|---|---|---|
+| Draw calls de sombra media / máx | 681 / 1,600 | 508 / 1,133 |
+| Draw calls totales media / p95 / máx | 995 / 1,607 / 1,962 | 822 / 1,294 / 1,472 |
+| GPU media | 12.5 ms | 12.6–13.4 ms (sin diferencia medible: los triángulos son los mismos; la segunda pasada ya iba con la máquina caliente) |
+
+- En 05_04 las llamadas de sombra bajan de 149 a 126.
+- El ahorro es de CPU y del controlador (menos llamadas), no de GPU. Con la máquina caliente tras cinco recorridos seguidos la media bajó a 61 FPS en AUTO (GPU 13.4 ms, todavía por debajo del objetivo de 14.5 ms con el que AUTO baja la escala): conviene medir en Windows y en consola.
+- Comprobado con capturas del código anterior y el nuevo (sedán y patrulla al atardecer): sombras en el suelo idénticas; en la carrocería solo cambian matices en las juntas.
 - El límite es la GPU: conviene pedir siempre que se mida antes y después, con la cámara en movimiento.
 
 ## 6. Qué falta, por secciones
@@ -190,7 +202,7 @@ Actualizado el 21/12/2026 con el análisis del gameplay de GTA VI. Las solucione
 3. Minimapa que se aleja con la velocidad y nombre de la calle al entrar en ella (§8).
 
 **7. Rendimiento y plataformas**
-1. (Hecho 21/12) Oclusión de cámara en las zonas 1–5. **Siguiente:** recortar las llamadas de sombra (~680 por cuadro en el Centro, más de la mitad del total), que la oclusión no reduce: sin sombra en detalles pequeños y cascadas lejanas más baratas.
+1. (Hecho 21/12) Oclusión de cámara en las zonas 1–5 y llamadas de sombra de coches y personas (−25 %). Lo que queda de sombras son los edificios (~160 llamadas en el Centro), ya con su HLOD.
 2. Simulación por niveles e impostores para coches y gente lejanos (§9).
 3. Pruebas en un PC con Windows (Direct3D 12) y en consola: todavía no se ha hecho ninguna.
 4. Conducir de verdad por las tres zonas: ningún lote de calles se ha probado con un vehículo en marcha. Además, 16 posiciones de la red chocan contra `Block_Centro_PlazaPrincipal`.
@@ -279,7 +291,7 @@ Haz una copia de seguridad antes de empezar.
 
 1. (Hecho) Repositorio Git local. Falta una copia fuera de la computadora.
 2. Jugar una partida completa en AUTO, conduciendo por las tres zonas, y anotar fallos.
-3. (Hecho) Oclusión de cámara. Sigue: recortar los draw calls de sombras.
+3. (Hecho) Oclusión de cámara y recorte de las llamadas de sombra.
 4. Tráfico en toda la red y coches estacionados.
 5. Rebote de luz falso y oclusión horneada en las fachadas.
 6. Puntos de escena y grupos de gente.

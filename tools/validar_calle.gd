@@ -7,9 +7,9 @@ func _init() -> void:
 func _run() -> void:
 	var calle: String = OS.get_cmdline_user_args()[0]
 	var bad: int = 0
-	var zone: Node3D = Node3D.new()  # las tres zonas: una calle puede tocar manzanas de varias
+	var zone: Node3D = Node3D.new()  # todas las zonas vestidas: una calle puede tocar manzanas de varias
 	root.add_child(zone)
-	for zone_name: String in ["zone_01_centro", "zone_02_cuestas", "zone_03_ribera_puente"]:
+	for zone_name: String in ["zone_01_centro", "zone_02_cuestas", "zone_03_ribera_puente", "zone_04_poniente", "zone_05_santa_ana"]:
 		var path: String = "res://world/santa_monica/%s.tscn" % zone_name
 		for l: String in FileAccess.get_file_as_string(path).split("\n"):
 			if l.begins_with("[ext_resource"):

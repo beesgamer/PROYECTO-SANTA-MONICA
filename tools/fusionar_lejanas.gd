@@ -7,7 +7,7 @@ extends SceneTree
 ## editando calle por calle. Repetirlo después de exportar o colocar una calle.
 
 const OUT: String = "res://world/santa_monica/meshes/lejanas/"
-const ZONES: PackedStringArray = ["zone_01_centro", "zone_02_cuestas", "zone_03_ribera_puente"]
+const ZONES: PackedStringArray = ["zone_01_centro", "zone_02_cuestas", "zone_03_ribera_puente", "zone_04_poniente", "zone_05_santa_ana"]
 ## Radio máximo del grupo: la malla fusionada aparece a NEAR + radio + margen de su centro.
 const MAX_RADIUS: float = 22.0
 const NEAR: float = 45.0

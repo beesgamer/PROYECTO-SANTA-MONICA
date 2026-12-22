@@ -79,6 +79,14 @@ const SHOE_TONES: Array[Color] = [Color(0.05, 0.05, 0.055), Color(0.7, 0.7, 0.68
 const CAP_TONES: Array[Color] = [Color(0.05, 0.05, 0.06), Color(0.1, 0.14, 0.26), Color(0.42, 0.08, 0.07), Color(0.5, 0.47, 0.4)]
 ## Reparto entre los peatones.
 const FEMALE_SHARE: float = 0.48
+## Sombra por distancia a la cámara: cada prenda es una llamada de dibujo por cascada. De cerca dan sombra
+## todas; desde SHADOW_MID_DISTANCE solo camisa, pantalón y cabeza; desde SHADOW_FAR_DISTANCE solo camisa y
+## pantalón (la silueta del cuerpo, que a esa distancia ocupa pocos texeles del mapa de sombras).
+const SHADOW_MID_DISTANCE: float = 25.0
+const SHADOW_FAR_DISTANCE: float = 60.0
+const SHADOW_HYSTERESIS: float = 3.0
+const SHADOW_MID_PARTS: Array[StringName] = [&"BodyShirt", &"LegsPants", &"HeadSkin"]
+const SHADOW_FAR_PARTS: Array[StringName] = [&"BodyShirt", &"LegsPants"]
 const CAP_SHARE: float = 0.22
 const LONG_SLEEVE_SHARE: float = 0.4
 
@@ -117,6 +125,9 @@ var _acceleration: Vector3 = Vector3.ZERO
 var _yaw_speed: float = 0.0
 var _lean: Vector2 = Vector2.ZERO
 var _pending_delta: float = 0.0
+## Prendas que proyectan sombra de cerca y nivel aplicado (0 cerca, 1 media, 2 lejos).
+var _shadow_parts: Array[MeshInstance3D] = []
+var _shadow_tier: int = 0
 var _air_time: float = 0.0
 var _is_airborne: bool = false
 var _fall_state: FallState = FallState.NONE
@@ -169,6 +180,7 @@ func _process(delta: float) -> void:
 	var camera: Camera3D = get_viewport().get_camera_3d()
 	if camera != null:
 		var away: float = camera.global_position.distance_squared_to(global_position)
+		_update_shadow_tier(away)
 		if away > visibility_end * visibility_end:
 			_pending_delta = 0.0
 			return
@@ -486,12 +498,31 @@ func _build() -> void:
 		_wear("Gorra", "CapMesh", CLOTH, tone, tone.lightened(0.1))
 	else:
 		_drop("Gorra")
+	_shadow_parts.clear()
+	for child: Node in _skeleton.get_children():
+		var part: MeshInstance3D = child as MeshInstance3D
+		if part != null and part.cast_shadow != GeometryInstance3D.SHADOW_CASTING_SETTING_OFF:
+			_shadow_parts.append(part)
 	_build_animation()
 	if outfit == Outfit.POLICE:
 		var chest: BoneAttachment3D = BoneAttachment3D.new()
 		chest.bone_name = "Chest"
 		_skeleton.add_child(chest)
 		_part(chest, "Badge", Vector3(0.055, 0.075, 0.012), Vector3(0.085, 0.12, 0.145), Color(0.85, 0.66, 0.2), 30.0)
+
+
+func _update_shadow_tier(away_squared: float) -> void:
+	var away: float = sqrt(away_squared)
+	# El umbral se aleja al subir de nivel y se acerca al bajar: sin vaivén en el borde.
+	var far_edge: float = SHADOW_FAR_DISTANCE + (SHADOW_HYSTERESIS if _shadow_tier < 2 else -SHADOW_HYSTERESIS)
+	var mid_edge: float = SHADOW_MID_DISTANCE + (SHADOW_HYSTERESIS if _shadow_tier < 1 else -SHADOW_HYSTERESIS)
+	var tier: int = 2 if away > far_edge else (1 if away > mid_edge else 0)
+	if tier == _shadow_tier:
+		return
+	_shadow_tier = tier
+	for part: MeshInstance3D in _shadow_parts:
+		var keeps: bool = tier == 0 or (SHADOW_MID_PARTS if tier == 1 else SHADOW_FAR_PARTS).has(part.name)
+		part.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON if keeps else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 
 
 ## Árbol de animación (a mano: advance() solo cuando toca), retoques y cuerpo físico.

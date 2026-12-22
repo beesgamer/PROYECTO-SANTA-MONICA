@@ -20,6 +20,8 @@ from shapely.ops import unary_union
 AQUI = os.path.dirname(os.path.abspath(__file__)) + "/"
 sys.path.insert(0, AQUI)
 import preparar_ciudad as pc  # noqa: E402
+import calles  # noqa: E402
+import calles_sector  # noqa: E402
 from malla import Malla, triangulos  # noqa: E402
 
 random.seed(504)
@@ -421,7 +423,20 @@ def hacer_manzanas():
             pisos = random.choices([1, 2, 3], [3, 5, 1 if p.area > 60 else 0])[0]
             if p.area > 600 or p.area < 30:
                 pisos = 1
-            edificio(muro, det, p, borde, pisos, random.choice(FACHADAS), random.choice(TECHOS))
+            color, techo = random.choice(FACHADAS), random.choice(TECHOS)
+            queda = calles_sector.recortar(p)  # lo que no tapan los edificios de las calles vestidas
+            if queda is p:
+                edificio(muro, det, p, borde, pisos, color, techo)
+            else:
+                # Mismo consumo de azar que el predio entero: las demás manzanas no cambian al vestir una calle.
+                antes = random.getstate()
+                edificio(Malla(), Malla(), p, borde, pisos, color, techo)
+                despues = random.getstate()
+                random.setstate(antes)
+                for q in polis(queda):
+                    if q.area > 3:
+                        edificio(muro, det, q, borde, pisos, color, techo)
+                random.setstate(despues)
             predios += 1
         cuenta[z] += 1
         nombre = f"Block_{ZONAS[z]}_{cuenta[z]:02d}"
@@ -694,6 +709,7 @@ def main():
     hacer_pintura()
     print("Red de calles: %d puntos, %d enlaces, %d uniones" % hacer_red_calles(mapa["red_calles"]))
     print("Red de banquetas: %d puntos, %d enlaces, %d uniones" % hacer_red_banquetas(mapa["red_banquetas"]))
+    calles.hacer_fachadas(sys.modules[__name__], calles_sector.CALLES, calles_sector.BANQUETA, calles_sector.SENALES, calles_sector.POSTES, AQUI + "datos/")
     with open(AQUI + f"datos/{NOMBRE}.bin", "wb") as f:
         f.write(b"".join(_bin))
     json.dump(SALIDA, open(AQUI + f"datos/{NOMBRE}.json", "w"))
